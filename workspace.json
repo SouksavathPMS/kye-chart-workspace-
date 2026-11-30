@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T15:21:14.614Z",
+  "exportedAt": "2026-11-30T15:22:10.550Z",
   "version": 2,
   "charts": [
     {
@@ -508,7 +508,7 @@
     "shown": true
   },
   "orderFlowParts": {
-    "footprints": false,
+    "footprints": true,
     "imbalances": true,
     "bigTrades": true,
     "deltaStrip": true,
