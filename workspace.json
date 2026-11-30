@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T14:50:36.657Z",
+  "exportedAt": "2026-11-30T14:51:05.986Z",
   "version": 2,
   "charts": [
     {
@@ -21,14 +21,14 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
       "x": 0.5610232527585747
     },
     "2-side": {
-      "x": 0.4132534585465226
+      "x": 0.4340843850714764
     }
   },
   "timeZone": "Asia/Vientiane",
@@ -115,12 +115,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1795766410.484891,
+          "time": 1795766404.2776978,
           "price": 62234.176348318724
         },
         {
-          "time": 1795922446.216594,
-          "price": 58859.702580552424
+          "time": 1796000481.231948,
+          "price": 58206.02004185966
         }
       ],
       "style": {
