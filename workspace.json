@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T14:54:14.082Z",
+  "exportedAt": "2026-11-30T14:54:40.060Z",
   "version": 2,
   "charts": [
     {
@@ -399,8 +399,8 @@
       "kind": "text",
       "points": [
         {
-          "time": 1796033423.1531086,
-          "price": 0.9278908678113083
+          "time": 1796052832.297507,
+          "price": 0.928020855143
         }
       ],
       "style": {
@@ -408,7 +408,7 @@
         "width": 1,
         "dash": "solid"
       },
-      "text": "Text",
+      "text": "Pass thsi and pull back add another position",
       "locked": false,
       "role": null
     }
