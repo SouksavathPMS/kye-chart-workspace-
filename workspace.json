@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T14:43:38.862Z",
+  "exportedAt": "2026-11-30T14:45:02.108Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BTCUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "XRPUSDT",
-      "interval": "30m"
+      "interval": "5m"
     },
     {
       "symbol": "XAUUSDT",
@@ -54,8 +54,8 @@
     "grade": "B+",
     "balance": 959.5951,
     "riskPct": 3,
-    "entry": null,
-    "stopLoss": null,
+    "entry": 0.9362,
+    "stopLoss": 0.9463,
     "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
