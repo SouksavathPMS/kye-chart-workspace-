@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T15:58:32.088Z",
+  "exportedAt": "2026-11-30T15:59:08.214Z",
   "version": 2,
   "charts": [
     {
@@ -55,8 +55,8 @@
     "grade": "B+",
     "balance": 959.5951,
     "riskPct": 3,
-    "entry": 0.9362,
-    "stopLoss": 0.9463,
+    "entry": 0.9284,
+    "stopLoss": 0.9324,
     "takeProfit": 0.8981,
     "leverage": 10,
     "feePct": 0.05,
@@ -375,25 +375,6 @@
       "templateId": "liquidity"
     },
     {
-      "id": "a58010d3-354d-40e8-ad52-ca8b39b9f07e",
-      "symbol": "XRPUSDT",
-      "kind": "text",
-      "points": [
-        {
-          "time": 1796052832.297507,
-          "price": 0.928029951927
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Pass this and pull back add another position",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "37e82c39-1bfe-454f-b844-221eefbb9fa3",
       "symbol": "XRPUSDT",
       "kind": "hsegment",
@@ -442,7 +423,7 @@
         "fillOpacity": 0.11
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     }
   ],
