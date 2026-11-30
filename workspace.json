@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T14:43:02.243Z",
+  "exportedAt": "2026-11-30T14:43:38.862Z",
   "version": 2,
   "charts": [
     {
@@ -116,12 +116,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1795618779.3211753,
-          "price": 0.8980983153454817
+          "time": 1795619068.292466,
+          "price": 0.89807260631
         },
         {
-          "time": 1795938715.4810457,
-          "price": 0.8980983153454817
+          "time": 1796136881.656822,
+          "price": 0.89807260631
         }
       ],
       "style": {
@@ -243,6 +243,67 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
+    },
+    {
+      "id": "a44cb237-baa2-4e4b-8a86-5422ce742801",
+      "symbol": "XRPUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1795767683.4658973,
+          "price": 0.985054623189
+        },
+        {
+          "time": 1795952645.021039,
+          "price": 0.91389112745
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "249c4cad-e4d9-42d6-8356-7915b43d4fff",
+      "symbol": "XRPUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1795791927.1607394,
+          "price": 0.958330081178863
+        },
+        {
+          "time": 1796099604.360314,
+          "price": 0.9496953914513394
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
