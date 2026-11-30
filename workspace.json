@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T14:42:43.516Z",
+  "exportedAt": "2026-11-30T14:43:02.243Z",
   "version": 2,
   "charts": [
     {
@@ -87,29 +87,6 @@
       "templateId": "fvg"
     },
     {
-      "id": "56778905-52ec-4186-9f27-add0e03bce69",
-      "symbol": "XRPUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1795660673.1764622,
-          "price": 0.961993863152
-        },
-        {
-          "time": 1795866200.9249082,
-          "price": 0.956289500103
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "a36e0f41-3783-4218-8de0-80aacb0c46c9",
       "symbol": "XRPUSDT",
       "kind": "hsegment",
@@ -156,43 +133,6 @@
       "locked": false,
       "role": null,
       "templateId": "u-6222e69d-5610-4777-bd57-67ddd33dfa06"
-    },
-    {
-      "id": "b79d3fb8-903e-4dcd-9ce6-c0ac9aeeb8b4",
-      "symbol": "XRPUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1795775632.8710241,
-          "price": 0.985635282461
-        },
-        {
-          "time": 1795853830.8751757,
-          "price": 0.930691929489
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
     },
     {
       "id": "48757089-e62d-4859-8940-60cd30de6b86",
