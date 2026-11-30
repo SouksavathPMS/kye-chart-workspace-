@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T17:38:45.416Z",
+  "exportedAt": "2026-11-30T17:39:01.853Z",
   "version": 2,
   "charts": [
     {
@@ -384,12 +384,36 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796051384.418336,
-          "price": 0.9225619026372623
+          "time": 1796051271.6203783,
+          "price": 0.9224936711254127
         },
         {
           "time": 1796064169.9680226,
           "price": 0.931051136275416
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "f26349cf-3aa4-4247-a599-61044d52d5bb",
+      "symbol": "XRPUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796050635.5577946,
+          "price": 0.9315843957371412
+        },
+        {
+          "time": 1796061606.4557524,
+          "price": 0.9359992700952026
         }
       ],
       "style": {
