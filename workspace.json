@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T16:01:31.338Z",
+  "exportedAt": "2026-11-30T16:15:59.142Z",
   "version": 2,
   "charts": [
     {
@@ -526,6 +526,14 @@
     "ny": false
   },
   "alertLog": [
+    {
+      "at": 1796055349141,
+      "symbol": "XRPUSDT",
+      "kind": "sl",
+      "price": 0.9326,
+      "side": "short",
+      "r": -1
+    },
     {
       "at": 1796054072321,
       "symbol": "XRPUSDT",
