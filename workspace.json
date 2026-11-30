@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T16:16:37.349Z",
+  "exportedAt": "2026-11-30T16:17:23.435Z",
   "version": 2,
   "charts": [
     {
@@ -55,9 +55,9 @@
     "grade": "B+",
     "balance": 959.5951,
     "riskPct": 3,
-    "entry": 0.9284,
-    "stopLoss": 0.9326,
-    "takeProfit": 0.8981,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -379,39 +379,35 @@
       "templateId": "eq"
     },
     {
-      "id": "a08173df-a95c-4c5c-ac48-ffc806122e54",
+      "id": "fddf7bcb-4089-4281-8782-6859acdd781f",
       "symbol": "XRPUSDT",
-      "kind": "short",
+      "kind": "trendline",
       "points": [
         {
-          "time": 1796053800,
-          "price": 0.9284
+          "time": 1796068332.6050186,
+          "price": 0.9283113388535232
         },
         {
-          "time": 1796070447.3788297,
-          "price": 0.9326
-        },
-        {
-          "time": 1796070447.3788297,
-          "price": 0.8981
+          "time": 1796055197.0092945,
+          "price": 0.9283113388535232
         }
       ],
       "style": {
-        "color": "#d1d4dc",
+        "color": "#ffffff",
         "width": 1,
         "dash": "solid",
-        "fillOpacity": 0.11
+        "opacity": 0.66
       },
-      "text": "",
-      "locked": true,
+      "text": "Second Entry",
+      "locked": false,
       "role": null
     }
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#ef5350",
+      "color": "#ffffff",
       "width": 1,
-      "dash": "dashed",
+      "dash": "solid",
       "opacity": 0.66
     },
     "rect": {
