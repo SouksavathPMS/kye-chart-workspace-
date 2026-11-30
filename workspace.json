@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T16:29:05.594Z",
+  "exportedAt": "2026-11-30T16:29:31.677Z",
   "version": 2,
   "charts": [
     {
@@ -384,7 +384,7 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796068332.6050186,
+          "time": 1796070762.3561668,
           "price": 0.9283113388535232
         },
         {
@@ -393,38 +393,19 @@
         }
       ],
       "style": {
-        "color": "#ffffff",
+        "color": "#f5b041",
         "width": 1,
         "dash": "solid",
         "opacity": 0.66
       },
       "text": "Second Entry",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "57f2af0c-b802-4855-9c42-69a59f07f84d",
-      "symbol": "XRPUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796057131.0839562,
-          "price": 0.9310139131004505
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     }
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#ffffff",
+      "color": "#f5b041",
       "width": 1,
       "dash": "solid",
       "opacity": 0.66
