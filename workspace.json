@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T14:45:17.010Z",
+  "exportedAt": "2026-11-30T14:46:14.804Z",
   "version": 2,
   "charts": [
     {
@@ -304,6 +304,34 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "4521996a-3882-4e20-99f0-7fbe430d94bd",
+      "symbol": "XRPUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796049900,
+          "price": 0.9362
+        },
+        {
+          "time": 1796055900,
+          "price": 0.9463
+        },
+        {
+          "time": 1796055900,
+          "price": 0.8981
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -424,6 +452,13 @@
     "ny": false
   },
   "alertLog": [
+    {
+      "at": 1796049964801,
+      "symbol": "XRPUSDT",
+      "kind": "fill",
+      "price": 0.9362,
+      "side": "short"
+    },
     {
       "at": 1795839846568,
       "symbol": "XRPUSDT",
