@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-11-30T15:28:45.237Z",
+  "exportedAt": "2026-11-30T15:51:33.619Z",
   "version": 2,
   "charts": [
     {
@@ -475,6 +475,44 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "56f708dd-37d4-412c-a315-78d1e872dce3",
+      "symbol": "XRPUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796048904.0289183,
+          "price": 0.9390132596199794
+        },
+        {
+          "time": 1796059944.0750852,
+          "price": 0.9232634606449537
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
