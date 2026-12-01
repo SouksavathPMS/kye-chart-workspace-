@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T17:52:40.953Z",
+  "exportedAt": "2026-12-01T18:08:25.875Z",
   "version": 2,
   "charts": [
     {
@@ -58,7 +58,7 @@
     "balance": 879,
     "riskPct": 4,
     "entry": 0.6795,
-    "stopLoss": 0.6867,
+    "stopLoss": 0.6868,
     "takeProfit": 0.6488,
     "leverage": 20,
     "feePct": 0.05,
@@ -506,20 +506,20 @@
       "role": null
     },
     {
-      "id": "1ae4757e-6aee-466e-b913-4a9e68e35211",
+      "id": "a12df676-d6f0-409e-969a-566639e3b92b",
       "symbol": "SUIUSDT",
       "kind": "short",
       "points": [
         {
-          "time": 1796136600,
+          "time": 1796148300,
           "price": 0.6795
         },
         {
-          "time": 1796158240.8889735,
-          "price": 0.6868
+          "time": 1796154300,
+          "price": 0.6867
         },
         {
-          "time": 1796158240.8889735,
+          "time": 1796154300,
           "price": 0.6488
         }
       ],
@@ -530,7 +530,35 @@
         "fillOpacity": 0.11
       },
       "text": "",
-      "locked": true,
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "7071b00f-e720-41be-bede-ac2fd34fd843",
+      "symbol": "SUIUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796148300,
+          "price": 0.6795
+        },
+        {
+          "time": 1796154300,
+          "price": 0.6868
+        },
+        {
+          "time": 1796154300,
+          "price": 0.6488
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
       "role": null
     }
   ],
@@ -653,6 +681,20 @@
     "ny": false
   },
   "alertLog": [
+    {
+      "at": 1796148495874,
+      "symbol": "SUIUSDT",
+      "kind": "fill",
+      "price": 0.6795,
+      "side": "short"
+    },
+    {
+      "at": 1796148489884,
+      "symbol": "SUIUSDT",
+      "kind": "fill",
+      "price": 0.6795,
+      "side": "short"
+    },
     {
       "at": 1796136659973,
       "symbol": "SUIUSDT",
@@ -779,20 +821,6 @@
       "symbol": "XRPUSDT",
       "kind": "fill",
       "price": 0.9519,
-      "side": "short"
-    },
-    {
-      "at": 1795839327885,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9511,
-      "side": "short"
-    },
-    {
-      "at": 1795839257965,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.951,
       "side": "short"
     }
   ],
