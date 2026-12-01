@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:14:47.423Z",
+  "exportedAt": "2026-12-01T14:16:15.120Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BTCUSDT",
-      "interval": "1d"
+      "interval": "2h"
     },
     {
-      "symbol": "XRPUSDT",
-      "interval": "30m"
+      "symbol": "SUIUSDT",
+      "interval": "5m"
     },
     {
       "symbol": "XAUUSDT",
@@ -21,14 +21,14 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
       "x": 0.5610232527585747
     },
     "2-side": {
-      "x": 0.638330356074249
+      "x": 0.49872885133765016
     }
   },
   "timeZone": "Asia/Vientiane",
@@ -61,7 +61,70 @@
     "feePct": 0.05,
     "maintenancePct": 0.4
   },
-  "drawings": [],
+  "drawings": [
+    {
+      "id": "a87d2b12-cd20-4814-b844-d6bd0660a547",
+      "symbol": "SUIUSDT",
+      "kind": "hsegment",
+      "points": [
+        {
+          "time": 1796107542.7993624,
+          "price": 0.673876312353
+        },
+        {
+          "time": 1796134326.3665755,
+          "price": 0.673876312353
+        }
+      ],
+      "style": {
+        "color": "#26a69a",
+        "width": 1,
+        "dash": "dashed"
+      },
+      "text": "CHoCH",
+      "locked": false,
+      "role": null,
+      "templateId": "choch"
+    },
+    {
+      "id": "089f04a3-f2ee-4b98-b5ef-fafe8fdc7122",
+      "symbol": "SUIUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796123376.2670553,
+          "price": 0.6857697713375202
+        },
+        {
+          "time": 1796171655.8885634,
+          "price": 0.6723749338030295
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    }
+  ],
   "drawingStyles": {
     "trendline": {
       "color": "#f5b041",
