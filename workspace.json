@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:50:57.565Z",
+  "exportedAt": "2026-12-01T14:51:09.975Z",
   "version": 2,
   "charts": [
     {
@@ -504,6 +504,34 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "1ae4757e-6aee-466e-b913-4a9e68e35211",
+      "symbol": "SUIUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796136600,
+          "price": 0.6795
+        },
+        {
+          "time": 1796142600,
+          "price": 0.6872
+        },
+        {
+          "time": 1796142600,
+          "price": 0.6488
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -625,6 +653,13 @@
     "ny": false
   },
   "alertLog": [
+    {
+      "at": 1796136659973,
+      "symbol": "SUIUSDT",
+      "kind": "fill",
+      "price": 0.6795,
+      "side": "short"
+    },
     {
       "at": 1796136519981,
       "symbol": "SUIUSDT",
