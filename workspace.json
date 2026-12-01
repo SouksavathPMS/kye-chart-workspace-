@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:25:20.919Z",
+  "exportedAt": "2026-12-01T14:27:13.448Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SOLUSDT",
-      "interval": "30m"
+      "interval": "5m"
     },
     {
       "symbol": "SUIUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "4",
-  "activeChart": 0,
+  "activeChart": 3,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -383,6 +383,102 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "d9f0822e-aab1-404e-9710-cddad3d92095",
+      "symbol": "SOLUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1795932669.2055316,
+          "price": 70.6991030456
+        },
+        {
+          "time": 1796851713.9240105,
+          "price": 69.9843914513
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "c4343180-9075-4e7c-b571-af79007d275c",
+      "symbol": "SOLUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1795581645.8248856,
+          "price": 68.0044113905
+        },
+        {
+          "time": 1797237114.1569386,
+          "price": 66.8879568114
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "468ca560-4ce1-44f7-ad30-b1eee09ec43d",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796050405.186666,
+          "price": 0.652492115448
+        },
+        {
+          "time": 1796311658.1786418,
+          "price": 0.643893424736
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "bb43e61a-dece-4289-bcb5-96b5cc6ef934",
+      "symbol": "XRPUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796056512.4108756,
+          "price": 0.9291944869894598
+        },
+        {
+          "time": 1796208971.3015141,
+          "price": 0.9215955015508345
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
