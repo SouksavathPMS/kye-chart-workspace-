@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:22:56.390Z",
+  "exportedAt": "2026-12-01T14:24:17.865Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
-      "interval": "30m"
+      "symbol": "SOLUSDT",
+      "interval": "5m"
     },
     {
       "symbol": "SUIUSDT",
@@ -17,11 +17,11 @@
     },
     {
       "symbol": "BNBUSDT",
-      "interval": "1h"
+      "interval": "5m"
     }
   ],
   "layout": "4",
-  "activeChart": 0,
+  "activeChart": 3,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -392,7 +392,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator"
   },
   "stayInDrawingMode": false,
@@ -408,8 +408,8 @@
       "brush",
       "fib"
     ],
-    "x": 0.4512310606060606,
-    "y": 0.13095238095238096,
+    "x": 0.5269886363636364,
+    "y": 0.13685344827586207,
     "vertical": true,
     "shown": true
   },
