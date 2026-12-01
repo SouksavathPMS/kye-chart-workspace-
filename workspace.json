@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:24:17.865Z",
+  "exportedAt": "2026-12-01T14:25:20.919Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SOLUSDT",
-      "interval": "5m"
+      "interval": "30m"
     },
     {
       "symbol": "SUIUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "4",
-  "activeChart": 3,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -124,7 +124,7 @@
         ]
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -210,7 +210,7 @@
         ]
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -320,6 +320,68 @@
         ]
       },
       "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "bc73cb1b-a98d-4f55-8cb4-fdb47d120523",
+      "symbol": "BNBUSDT",
+      "kind": "hsegment",
+      "points": [
+        {
+          "time": 1796107301.141363,
+          "price": 560.414841677
+        },
+        {
+          "time": 1796134165.521053,
+          "price": 560.414841677
+        }
+      ],
+      "style": {
+        "color": "#26a69a",
+        "width": 1,
+        "dash": "dashed"
+      },
+      "text": "CHoCH",
+      "locked": false,
+      "role": null,
+      "templateId": "choch"
+    },
+    {
+      "id": "9fc69afa-75ca-4287-9185-c6ab5e5c39e1",
+      "symbol": "BNBUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796115814.1730034,
+          "price": 569.3729727905318
+        },
+        {
+          "time": 1796148626.2057664,
+          "price": 559.4011950186854
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
       "locked": false,
       "role": null
     }
@@ -392,7 +454,7 @@
     }
   ],
   "panel": {
-    "open": false,
+    "open": true,
     "tab": "calculator"
   },
   "stayInDrawingMode": false,
