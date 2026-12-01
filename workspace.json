@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:14:07.607Z",
+  "exportedAt": "2026-12-01T14:14:47.423Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BTCUSDT",
-      "interval": "30m"
+      "interval": "1d"
     },
     {
       "symbol": "XRPUSDT",
@@ -21,14 +21,14 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
       "x": 0.5610232527585747
     },
     "2-side": {
-      "x": 0.4340843850714764
+      "x": 0.638330356074249
     }
   },
   "timeZone": "Asia/Vientiane",
