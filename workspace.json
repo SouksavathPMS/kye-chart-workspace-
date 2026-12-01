@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:17:50.636Z",
+  "exportedAt": "2026-12-01T14:18:02.615Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "HYPEUSDT",
-      "interval": "5m"
+      "interval": "1h"
     },
     {
       "symbol": "XAUUSDT",
