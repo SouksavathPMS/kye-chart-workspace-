@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:49:06.715Z",
+  "exportedAt": "2026-12-01T14:50:57.565Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BTCUSDT",
-      "interval": "30m"
+      "interval": "1h"
     },
     {
       "symbol": "SUIUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "3",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -57,8 +57,8 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 0.6743,
-    "stopLoss": 0.6805,
+    "entry": 0.6795,
+    "stopLoss": 0.6872,
     "takeProfit": 0.6488,
     "leverage": 20,
     "feePct": 0.05,
@@ -425,11 +425,11 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1796122682.9750872,
+          "time": 1796122694.3032122,
           "price": 0.685842914539
         },
         {
-          "time": 1796171927.7102706,
+          "time": 1796171939.0383956,
           "price": 0.669819632145
         }
       ],
@@ -493,34 +493,6 @@
         {
           "time": 1796311658.1786418,
           "price": 0.6438407924352217
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "9e909958-e52b-480c-a48a-c36d1d21bd10",
-      "symbol": "SUIUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796136000,
-          "price": 0.6743
-        },
-        {
-          "time": 1796142000,
-          "price": 0.6805
-        },
-        {
-          "time": 1796142000,
-          "price": 0.6488
         }
       ],
       "style": {
