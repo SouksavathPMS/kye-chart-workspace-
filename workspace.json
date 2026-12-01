@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T18:08:25.875Z",
+  "exportedAt": "2026-12-01T18:45:55.088Z",
   "version": 2,
   "charts": [
     {
@@ -682,6 +682,22 @@
   },
   "alertLog": [
     {
+      "at": 1796150745086,
+      "symbol": "SUIUSDT",
+      "kind": "sl",
+      "price": 0.6868,
+      "side": "short",
+      "r": -1
+    },
+    {
+      "at": 1796150745083,
+      "symbol": "SUIUSDT",
+      "kind": "sl",
+      "price": 0.6867,
+      "side": "short",
+      "r": -1
+    },
+    {
       "at": 1796148495874,
       "symbol": "SUIUSDT",
       "kind": "fill",
@@ -804,20 +820,6 @@
     },
     {
       "at": 1795839400444,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9519,
-      "side": "short"
-    },
-    {
-      "at": 1795839397073,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.952,
-      "side": "short"
-    },
-    {
-      "at": 1795839396300,
       "symbol": "XRPUSDT",
       "kind": "fill",
       "price": 0.9519,
