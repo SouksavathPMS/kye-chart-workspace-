@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:43:59.449Z",
+  "exportedAt": "2026-12-01T14:44:40.433Z",
   "version": 2,
   "charts": [
     {
@@ -425,12 +425,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1796122171.4945157,
-          "price": 0.685732913481
+          "time": 1796122682.9750872,
+          "price": 0.685842914539
         },
         {
-          "time": 1796171812.368569,
-          "price": 0.668332375686
+          "time": 1796171927.7102706,
+          "price": 0.669819632145
         }
       ],
       "style": {
@@ -493,34 +493,6 @@
         {
           "time": 1796311658.1786418,
           "price": 0.6438407924352217
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "9d435727-211e-46dd-b75b-9d02b166944f",
-      "symbol": "SUIUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796136000,
-          "price": 0.6743
-        },
-        {
-          "time": 1796142000,
-          "price": 0.6805
-        },
-        {
-          "time": 1796142000,
-          "price": 0.6488
         }
       ],
       "style": {
