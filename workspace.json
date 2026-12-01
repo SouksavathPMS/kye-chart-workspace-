@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:51:09.975Z",
+  "exportedAt": "2026-12-01T14:52:08.447Z",
   "version": 2,
   "charts": [
     {
@@ -58,7 +58,7 @@
     "balance": 879,
     "riskPct": 4,
     "entry": 0.6795,
-    "stopLoss": 0.6872,
+    "stopLoss": 0.6871,
     "takeProfit": 0.6488,
     "leverage": 20,
     "feePct": 0.05,
@@ -425,12 +425,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1796122694.3032122,
-          "price": 0.685842914539
+          "time": 1796122862.9482367,
+          "price": 0.685879420333
         },
         {
-          "time": 1796171939.0383956,
-          "price": 0.669819632145
+          "time": 1796147485.4997485,
+          "price": 0.668143693482969
         }
       ],
       "style": {
@@ -454,7 +454,7 @@
         ]
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -515,11 +515,11 @@
           "price": 0.6795
         },
         {
-          "time": 1796142600,
-          "price": 0.6872
+          "time": 1796151390.9037328,
+          "price": 0.6871
         },
         {
-          "time": 1796142600,
+          "time": 1796151390.9037328,
           "price": 0.6488
         }
       ],
@@ -530,7 +530,7 @@
         "fillOpacity": 0.11
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     }
   ],
