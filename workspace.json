@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T14:45:00.864Z",
+  "exportedAt": "2026-12-01T14:48:49.983Z",
   "version": 2,
   "charts": [
     {
@@ -653,6 +653,14 @@
     "ny": false
   },
   "alertLog": [
+    {
+      "at": 1796136519981,
+      "symbol": "SUIUSDT",
+      "kind": "sl",
+      "price": 0.6805,
+      "side": "short",
+      "r": -1
+    },
     {
       "at": 1796136213116,
       "symbol": "SUIUSDT",
