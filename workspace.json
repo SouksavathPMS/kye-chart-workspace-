@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T11:52:28.071Z",
+  "exportedAt": "2026-12-03T11:55:01.615Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "XAUUSDT",
-      "interval": "1h"
+      "symbol": "SUIUSDT",
+      "interval": "1d"
     },
     {
-      "symbol": "XAUUSDT",
+      "symbol": "SUIUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "XAUUSDT",
+      "symbol": "SUIUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "XAUUSDT",
+      "symbol": "SUIUSDT",
       "interval": "1h"
     }
   ],
@@ -60,29 +60,6 @@
   },
   "drawings": [
     {
-      "id": "93e40598-6f6d-4222-8703-3f42283c3b4a",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1795235752.8771884,
-          "price": 0.585147636611
-        },
-        {
-          "time": 1796497818.75,
-          "price": 0.670705838250606
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "882080eb-ea18-4810-92cb-09413b954722",
       "symbol": "XAUUSDT",
       "kind": "ray",
@@ -98,7 +75,7 @@
         "dash": "solid"
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -138,11 +115,32 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid",
-        "showEntryBand": true
+        "showEntryBand": true,
+        "showGoldenZone": true
       },
       "text": "",
       "locked": true,
       "role": null
+    },
+    {
+      "id": "5dc811d8-6b50-4766-99de-6fe74155be2e",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1794769783.2743816,
+          "price": 3902.332204698122
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
@@ -150,7 +148,8 @@
       "color": "#d1d4dc",
       "width": 1,
       "dash": "solid",
-      "showEntryBand": true
+      "showEntryBand": true,
+      "showGoldenZone": true
     }
   },
   "magnet": false,
