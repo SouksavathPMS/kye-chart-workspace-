@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:21:56.672Z",
+  "exportedAt": "2026-12-03T13:23:33.220Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SOLUSDT",
-      "interval": "1h"
+      "symbol": "SUIUSDT",
+      "interval": "5m"
     },
     {
-      "symbol": "SOLUSDT",
+      "symbol": "SUIUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "SOLUSDT",
+      "symbol": "SUIUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "SOLUSDT",
+      "symbol": "SUIUSDT",
       "interval": "1h"
     }
   ],
@@ -40,19 +40,17 @@
     "XRPUSDT",
     "ETHUSDT",
     "BNBUSDT",
-    "ZECUSDT",
     "SOLUSDT",
     "ANTUSDT"
   ],
   "focus": [
-    "SUIUSDT",
-    "ZECUSDT"
+    "SUIUSDT"
   ],
   "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
     "grade": "A",
-    "balance": 1011,
+    "balance": 807.82,
     "riskPct": 4,
     "entry": 0.6058,
     "stopLoss": 0.5888,
@@ -61,7 +59,7 @@
     "feePct": 0.05,
     "maintenancePct": 0.4
   },
-  "balanceHidden": false,
+  "balanceHidden": true,
   "drawings": [
     {
       "id": "882080eb-ea18-4810-92cb-09413b954722",
@@ -285,7 +283,7 @@
         "fillOpacity": 0.1
       },
       "text": "",
-      "locked": true,
+      "locked": false,
       "role": null
     }
   ],
