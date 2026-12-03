@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:00:39.863Z",
+  "exportedAt": "2026-12-03T14:01:05.583Z",
   "version": 2,
   "charts": [
     {
@@ -8,8 +8,8 @@
       "interval": "5m"
     },
     {
-      "symbol": "ZECUSDT",
-      "interval": "30m"
+      "symbol": "SUIUSDT",
+      "interval": "5m"
     },
     {
       "symbol": "BTCUSDT",
@@ -45,8 +45,7 @@
     "ANTUSDT"
   ],
   "focus": [
-    "SUIUSDT",
-    "ZECUSDT"
+    "SUIUSDT"
   ],
   "showAutoLevels": false,
   "showSpikes": false,
@@ -54,9 +53,9 @@
     "grade": "A",
     "balance": 807.82,
     "riskPct": 4,
-    "entry": 0.6058,
-    "stopLoss": 0.5888,
-    "takeProfit": 0.664,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -185,34 +184,6 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
-    },
-    {
-      "id": "8576648e-24e3-417e-b53a-89f555e372d1",
-      "symbol": "ZECUSDT",
-      "kind": "long",
-      "points": [
-        {
-          "time": 1796302821.546621,
-          "price": 711.23
-        },
-        {
-          "time": 1796334114.294511,
-          "price": 680.97
-        },
-        {
-          "time": 1796334114.294511,
-          "price": 778.38
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.1
-      },
-      "text": "",
-      "locked": false,
-      "role": null
     },
     {
       "id": "388d76a4-d4d9-456f-9b45-2156ab388db4",
