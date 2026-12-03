@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:29:56.983Z",
+  "exportedAt": "2026-12-03T14:30:34.505Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
-      "interval": "15m"
+      "symbol": "ZECUSDT",
+      "interval": "30m"
     },
     {
       "symbol": "SUIUSDT",
@@ -22,7 +22,7 @@
     }
   ],
   "layout": "3",
-  "activeChart": 2,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
