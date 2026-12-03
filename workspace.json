@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:16:56.930Z",
+  "exportedAt": "2026-12-03T13:20:21.307Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "1h"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "1h"
     }
   ],
@@ -48,7 +48,7 @@
     "SUIUSDT",
     "ZECUSDT"
   ],
-  "showAutoLevels": true,
+  "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
     "grade": "A",
