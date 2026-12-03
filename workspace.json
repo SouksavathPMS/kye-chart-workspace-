@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:10:47.650Z",
+  "exportedAt": "2026-12-03T13:11:01.317Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ANTUSDT",
-      "interval": "15m"
+      "interval": "5m"
     },
     {
       "symbol": "ANTUSDT",
