@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:14:46.705Z",
+  "exportedAt": "2026-12-03T13:16:30.163Z",
   "version": 2,
   "charts": [
     {
@@ -45,6 +45,7 @@
     "ANTUSDT"
   ],
   "focus": [
+    "SUIUSDT",
     "ZECUSDT"
   ],
   "showAutoLevels": true,
@@ -53,9 +54,9 @@
     "grade": null,
     "balance": 1011,
     "riskPct": 4,
-    "entry": 711.27,
-    "stopLoss": 681.01,
-    "takeProfit": 777.71,
+    "entry": 0.6058,
+    "stopLoss": 0.5888,
+    "takeProfit": 0.664,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -230,6 +231,57 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "29933d5e-7ce9-45a1-9fee-f96f208e2684",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796302621.5645137,
+          "price": 0.595190561163
+        },
+        {
+          "time": 1796352045.3018136,
+          "price": 0.605856265958
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "1c915bc8-f28e-4bdd-b415-ca30b7d9bc04",
+      "symbol": "SUIUSDT",
+      "kind": "long",
+      "points": [
+        {
+          "time": 1796303095.6109948,
+          "price": 0.6058
+        },
+        {
+          "time": 1796338149.3709564,
+          "price": 0.5888
+        },
+        {
+          "time": 1796338149.3709564,
+          "price": 0.664
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.1
       },
       "text": "",
       "locked": true,
