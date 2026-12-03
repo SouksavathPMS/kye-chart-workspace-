@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:02:02.688Z",
+  "exportedAt": "2026-12-03T14:02:34.966Z",
   "version": 2,
   "charts": [
     {
@@ -8,7 +8,7 @@
       "interval": "5m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "XAUUSDT",
       "interval": "5m"
     },
     {
@@ -45,6 +45,7 @@
     "ANTUSDT"
   ],
   "focus": [
+    "XAUUSDT",
     "SUIUSDT"
   ],
   "showAutoLevels": false,
@@ -122,7 +123,7 @@
         "showGoldenZone": true
       },
       "text": "",
-      "locked": true,
+      "locked": false,
       "role": null
     },
     {
@@ -183,7 +184,8 @@
       "text": "Liquidity",
       "locked": false,
       "role": null,
-      "templateId": "liquidity"
+      "templateId": "liquidity",
+      "alert": "armed"
     },
     {
       "id": "388d76a4-d4d9-456f-9b45-2156ab388db4",
