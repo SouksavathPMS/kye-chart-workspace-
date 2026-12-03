@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T11:49:30.775Z",
+  "exportedAt": "2026-12-03T11:50:10.951Z",
   "version": 2,
   "charts": [
     {
@@ -81,9 +81,78 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "882080eb-ea18-4810-92cb-09413b954722",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1793831990.6564724,
+          "price": 4153.2844364074135
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "981c923a-af3b-4fdc-9f1b-2aac7eb374b3",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1795605912.210484,
+          "price": 3434.132682198932
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "44846cec-d39f-4e68-ae4e-aca1460290da",
+      "symbol": "XAUUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796251913.862561,
+          "price": 4152.471728512463
+        },
+        {
+          "time": 1797609557.5442116,
+          "price": 3436.4212277436063
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "showEntryBand": true
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
-  "drawingStyles": {},
+  "drawingStyles": {
+    "fib": {
+      "color": "#d1d4dc",
+      "width": 1,
+      "dash": "solid",
+      "showEntryBand": true
+    }
+  },
   "magnet": false,
   "templates": [],
   "panel": {
@@ -94,12 +163,14 @@
   "toolbarSize": "normal",
   "quickBar": {
     "items": [
-      "trendline",
       "hline",
       "rect",
       "long",
       "short",
-      "tpl:bos"
+      "tpl:bos",
+      "trendline",
+      "ray",
+      "fib"
     ],
     "x": 0.5,
     "y": 0,
