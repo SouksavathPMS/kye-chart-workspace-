@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T12:05:06.995Z",
+  "exportedAt": "2026-12-03T12:05:46.133Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SUIUSDT",
-      "interval": "5m"
+      "symbol": "SOLUSDT",
+      "interval": "15m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "SOLUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "SOLUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "SOLUSDT",
       "interval": "1h"
     }
   ],
