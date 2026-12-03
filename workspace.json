@@ -1,10 +1,10 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T15:48:12.668Z",
+  "exportedAt": "2026-12-03T15:48:46.729Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SUIUSDT",
+      "symbol": "XAUUSDT",
       "interval": "5m"
     },
     {
@@ -246,6 +246,66 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "19b27188-3b5e-467e-a125-ba9e170296ae",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796306752.9711254,
+          "price": 3744.396892047219
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "83d18492-e625-4384-8c0b-0f76e5b911de",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796297947.0501664,
+          "price": 3732.9208796109074
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "76cf15ca-fa62-4cd6-a451-93a099437db5",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796303325.1492069,
+          "price": 3786.64609858
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
