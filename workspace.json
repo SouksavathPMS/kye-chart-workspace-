@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:55:50.415Z",
+  "exportedAt": "2026-12-03T14:56:23.659Z",
   "version": 2,
   "charts": [
     {
@@ -8,7 +8,7 @@
       "interval": "5m"
     },
     {
-      "symbol": "ZECUSDT",
+      "symbol": "BTCUSDT",
       "interval": "15m"
     },
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "3",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
