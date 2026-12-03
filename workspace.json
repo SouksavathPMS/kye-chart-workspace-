@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T15:20:45.142Z",
+  "exportedAt": "2026-12-03T15:21:46.514Z",
   "version": 2,
   "charts": [
     {
@@ -8,7 +8,7 @@
       "interval": "5m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SUIUSDT",
       "interval": "15m"
     },
     {
@@ -54,9 +54,9 @@
     "grade": "A",
     "balance": 807.82,
     "riskPct": 4,
-    "entry": 3761.9,
-    "stopLoss": 3794,
-    "takeProfit": 3604.1,
+    "entry": 0.6058,
+    "stopLoss": 0.5888,
+    "takeProfit": 0.664,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -187,6 +187,33 @@
       "templateId": "liquidity"
     },
     {
+      "id": "b84eec15-5b7c-439f-b742-adf88eb6e779",
+      "symbol": "XAUUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796308244.8660295,
+          "price": 3761.9
+        },
+        {
+          "time": 1796327374.8092716,
+          "price": 3794
+        },
+        {
+          "time": 1796327374.8092716,
+          "price": 3604.1
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
       "id": "388d76a4-d4d9-456f-9b45-2156ab388db4",
       "symbol": "SUIUSDT",
       "kind": "rect",
@@ -258,33 +285,6 @@
       },
       "text": "",
       "locked": false,
-      "role": null
-    },
-    {
-      "id": "b84eec15-5b7c-439f-b742-adf88eb6e779",
-      "symbol": "XAUUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796308244.8660295,
-          "price": 3761.9
-        },
-        {
-          "time": 1796327374.8092716,
-          "price": 3794
-        },
-        {
-          "time": 1796327374.8092716,
-          "price": 3604.1
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": true,
       "role": null
     }
   ],
