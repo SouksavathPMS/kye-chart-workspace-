@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:16:30.163Z",
+  "exportedAt": "2026-12-03T13:16:56.930Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SUIUSDT",
-      "interval": "5m"
+      "symbol": "BTCUSDT",
+      "interval": "1h"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "BTCUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "BTCUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "BTCUSDT",
       "interval": "1h"
     }
   ],
@@ -51,7 +51,7 @@
   "showAutoLevels": true,
   "showSpikes": false,
   "calculator": {
-    "grade": null,
+    "grade": "A",
     "balance": 1011,
     "riskPct": 4,
     "entry": 0.6058,
