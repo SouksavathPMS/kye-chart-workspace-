@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:20:21.307Z",
+  "exportedAt": "2026-12-03T13:21:42.252Z",
   "version": 2,
   "charts": [
     {
@@ -61,6 +61,7 @@
     "feePct": 0.05,
     "maintenancePct": 0.4
   },
+  "balanceHidden": false,
   "drawings": [
     {
       "id": "882080eb-ea18-4810-92cb-09413b954722",
