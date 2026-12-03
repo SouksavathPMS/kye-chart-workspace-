@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:09:01.410Z",
+  "exportedAt": "2026-12-03T13:09:17.942Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "XAUUSDT",
+      "symbol": "ZECUSDT",
+      "interval": "5m"
+    },
+    {
+      "symbol": "ZECUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "XAUUSDT",
-      "interval": "30m"
-    },
-    {
-      "symbol": "XAUUSDT",
+      "symbol": "ZECUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "XAUUSDT",
+      "symbol": "ZECUSDT",
       "interval": "1h"
     }
   ],
@@ -44,7 +44,9 @@
     "SOLUSDT",
     "ANTUSDT"
   ],
-  "focus": [],
+  "focus": [
+    "ZECUSDT"
+  ],
   "showAutoLevels": true,
   "showSpikes": false,
   "calculator": {
