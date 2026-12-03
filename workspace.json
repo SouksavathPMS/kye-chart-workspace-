@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:03:42.637Z",
+  "exportedAt": "2026-12-03T13:05:23.665Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "XAUUSDT",
@@ -195,7 +195,7 @@
   "magnet": false,
   "templates": [],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator",
     "width": 394
   },
