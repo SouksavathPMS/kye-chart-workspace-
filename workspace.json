@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T12:06:54.413Z",
+  "exportedAt": "2026-12-03T12:06:56.040Z",
   "version": 2,
   "charts": [
     {
@@ -130,6 +130,46 @@
         {
           "time": 1794769783.2743816,
           "price": 3902.332204698122
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "322211a1-3854-428d-ae1b-cf7012a18bf8",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1795437960.5589542,
+          "price": 3695.5222663078666
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "95afb2f6-1f39-49ea-bab6-b92e8dc105f6",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1795909321.4964542,
+          "price": 3656.259663877873
         }
       ],
       "style": {
