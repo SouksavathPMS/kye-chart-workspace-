@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T16:56:04.629Z",
+  "exportedAt": "2026-12-03T16:56:54.958Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "5m"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
@@ -306,7 +306,7 @@
           "price": 3593.089938604691
         },
         {
-          "time": 1796410386.3227108,
+          "time": 1796679010.506395,
           "price": 3593.089938604691
         }
       ],
