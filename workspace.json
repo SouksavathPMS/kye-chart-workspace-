@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:24:42.493Z",
+  "exportedAt": "2026-12-03T13:28:14.819Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SUIUSDT",
+      "symbol": "ZECUSDT",
       "interval": "5m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "ZECUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "ZECUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "ZECUSDT",
       "interval": "1h"
     }
   ],
@@ -41,7 +41,8 @@
     "ETHUSDT",
     "BNBUSDT",
     "SOLUSDT",
-    "ANTUSDT"
+    "ANTUSDT",
+    "ZECUSDT"
   ],
   "focus": [
     "SUIUSDT"
