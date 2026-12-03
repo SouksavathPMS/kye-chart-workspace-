@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:53:25.731Z",
+  "exportedAt": "2026-12-03T14:54:33.979Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "5m",
+      "interval": "4h",
       "orderFlow": true
     },
     {
@@ -26,7 +26,7 @@
   "linkSymbol": false,
   "dividers": {
     "3": {
-      "x": 0.4843660921362404
+      "x": 0.60417543717203
     },
     "2-side": {
       "x": 0.5089530575502742
