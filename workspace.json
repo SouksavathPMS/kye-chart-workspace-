@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:21:16.261Z",
+  "exportedAt": "2026-12-03T14:26:32.004Z",
   "version": 2,
   "charts": [
     {
@@ -22,7 +22,7 @@
     }
   ],
   "layout": "3",
-  "activeChart": 2,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -185,8 +185,7 @@
       "text": "Liquidity",
       "locked": false,
       "role": null,
-      "templateId": "liquidity",
-      "alert": "armed"
+      "templateId": "liquidity"
     },
     {
       "id": "388d76a4-d4d9-456f-9b45-2156ab388db4",
@@ -359,23 +358,7 @@
     "london": false,
     "ny": false
   },
-  "alertLog": [
-    {
-      "at": 1796306419016,
-      "symbol": "ZECUSDT",
-      "kind": "tp",
-      "price": 778.38,
-      "r": 2.2191011235955056,
-      "side": "long"
-    },
-    {
-      "at": 1796301660019,
-      "symbol": "BTCUSDT",
-      "kind": "fill",
-      "price": 51996.5,
-      "side": "long"
-    }
-  ],
+  "alertLog": [],
   "chartSettings": {
     "verticalGrid": false,
     "horizontalGrid": false,
