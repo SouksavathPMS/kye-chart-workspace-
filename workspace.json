@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T12:06:56.040Z",
+  "exportedAt": "2026-12-03T12:07:19.783Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "30m"
+      "interval": "5m"
     },
     {
       "symbol": "XAUUSDT",
@@ -163,13 +163,13 @@
       "templateId": "liquidity"
     },
     {
-      "id": "95afb2f6-1f39-49ea-bab6-b92e8dc105f6",
+      "id": "171532f3-0abc-4869-aec9-bea1ccc6e33d",
       "symbol": "XAUUSDT",
       "kind": "ray",
       "points": [
         {
-          "time": 1795909321.4964542,
-          "price": 3656.259663877873
+          "time": 1795993302.7464542,
+          "price": 3720.2360607194883
         }
       ],
       "style": {
