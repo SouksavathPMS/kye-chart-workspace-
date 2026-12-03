@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T11:46:24.088Z",
+  "exportedAt": "2026-12-03T11:46:28.919Z",
   "version": 2,
   "charts": [
     {
@@ -71,29 +71,6 @@
         {
           "time": 1796387745.6276588,
           "price": 0.6590926650008093
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "32972941-9efe-4bdc-9c4b-7f06de5708dc",
-      "symbol": "BTCUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1704258361.097381,
-          "price": 73179.66838590564
-        },
-        {
-          "time": 1728089236.097381,
-          "price": 49398.01236504532
         }
       ],
       "style": {
