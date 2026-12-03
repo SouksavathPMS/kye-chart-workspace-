@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T11:50:10.951Z",
+  "exportedAt": "2026-12-03T11:52:28.071Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "4h"
+      "interval": "1h"
     },
     {
       "symbol": "XAUUSDT",
@@ -126,8 +126,8 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1796251913.862561,
-          "price": 4152.471728512463
+          "time": 1793811876.4492602,
+          "price": 4152.931655256049
         },
         {
           "time": 1797609557.5442116,
@@ -141,7 +141,7 @@
         "showEntryBand": true
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     }
   ],
