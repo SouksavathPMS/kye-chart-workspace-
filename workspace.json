@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T13:13:08.150Z",
+  "exportedAt": "2026-12-03T13:14:46.705Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
-      "interval": "4h"
+      "symbol": "SUIUSDT",
+      "interval": "5m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SUIUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SUIUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SUIUSDT",
       "interval": "1h"
     }
   ],
@@ -210,6 +210,29 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "388d76a4-d4d9-456f-9b45-2156ab388db4",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1795238259.9277558,
+          "price": 0.586778865301
+        },
+        {
+          "time": 1796476048.7522488,
+          "price": 0.6059075262772003
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
