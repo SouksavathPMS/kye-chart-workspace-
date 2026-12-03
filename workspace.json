@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:00:35.874Z",
+  "exportedAt": "2026-12-03T14:00:39.863Z",
   "version": 2,
   "charts": [
     {
@@ -364,8 +364,8 @@
       "symbol": "ZECUSDT",
       "kind": "tp",
       "price": 778.38,
-      "side": "long",
-      "r": 2.2191011235955056
+      "r": 2.2191011235955056,
+      "side": "long"
     },
     {
       "at": 1796301660019,
