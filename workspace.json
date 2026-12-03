@@ -1,22 +1,22 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T11:46:28.919Z",
+  "exportedAt": "2026-12-03T11:48:39.873Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
-      "interval": "1d"
+      "symbol": "SOLUSDT",
+      "interval": "15m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "4h"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "SOLUSDT",
       "interval": "1h"
     }
   ],
@@ -65,12 +65,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1795234009.1271884,
-          "price": 0.5852896745508255
+          "time": 1795235752.8771884,
+          "price": 0.585147636611
         },
         {
-          "time": 1796387745.6276588,
-          "price": 0.6590926650008093
+          "time": 1796497818.75,
+          "price": 0.670705838250606
         }
       ],
       "style": {
