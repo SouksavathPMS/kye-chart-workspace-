@@ -1,42 +1,43 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-01T18:47:22.064Z",
+  "exportedAt": "2026-12-03T11:42:23.759Z",
   "version": 2,
   "charts": [
+    {
+      "symbol": "BTCUSDT",
+      "interval": "15m",
+      "orderFlow": true
+    },
     {
       "symbol": "BTCUSDT",
       "interval": "30m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "BTCUSDT",
+      "interval": "4h"
+    },
+    {
+      "symbol": "BTCUSDT",
       "interval": "1h"
-    },
-    {
-      "symbol": "XRPUSDT",
-      "interval": "5m"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "interval": "5m"
     }
   ],
   "layout": "3",
-  "activeChart": 0,
-  "linkSymbol": false,
+  "activeChart": 1,
+  "linkSymbol": true,
   "dividers": {
     "3": {
-      "x": 0.4715441342280756
+      "x": 0.5610232527585747
     },
     "2-side": {
-      "x": 0.49872885133765016
+      "x": 0.6188572170017482
     }
   },
   "timeZone": "Asia/Vientiane",
   "watchlist": [
     "XAUUSDT",
     "BTCUSDT",
-    "XRPUSDT",
     "SUIUSDT",
+    "XRPUSDT",
     "ETHUSDT",
     "BNBUSDT",
     "HYPEUSDT",
@@ -44,297 +45,50 @@
     "SOLUSDT",
     "ANTUSDT"
   ],
-  "focus": [
-    "BTCUSDT",
-    "XRPUSDT",
-    "SUIUSDT",
-    "BNBUSDT",
-    "SOLUSDT"
-  ],
-  "showAutoLevels": false,
-  "showSpikes": false,
+  "focus": [],
+  "showAutoLevels": true,
+  "showSpikes": true,
   "calculator": {
-    "grade": "A",
-    "balance": 879,
+    "grade": null,
+    "balance": 1011,
     "riskPct": 4,
-    "entry": 0.6795,
-    "stopLoss": 0.6868,
-    "takeProfit": 0.6488,
-    "leverage": 20,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
+    "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
   },
   "drawings": [
     {
-      "id": "4a771337-23ea-4407-89cb-2f3771d57d83",
-      "symbol": "SOLUSDT",
-      "kind": "hsegment",
+      "id": "f6175bd3-d63c-4fe6-8009-2c3faa1dba83",
+      "symbol": "BTCUSDT",
+      "kind": "text",
       "points": [
         {
-          "time": 1796107212.0375688,
-          "price": 72.91077208841114
-        },
-        {
-          "time": 1796133696.7395952,
-          "price": 72.91077208841114
-        }
-      ],
-      "style": {
-        "color": "#26a69a",
-        "width": 1,
-        "dash": "dashed"
-      },
-      "text": "CHoCH",
-      "locked": false,
-      "role": null,
-      "templateId": "choch"
-    },
-    {
-      "id": "39b9756b-bd90-48ce-8a10-aa3f68e7fb69",
-      "symbol": "SOLUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796129521.2615652,
-          "price": 74.22560107208554
-        },
-        {
-          "time": 1796152928.4676096,
-          "price": 72.78092521269257
+          "time": 1795759833.8378906,
+          "price": 62214.67151347355
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
+        "dash": "solid"
       },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "bc73cb1b-a98d-4f55-8cb4-fdb47d120523",
-      "symbol": "BNBUSDT",
-      "kind": "hsegment",
-      "points": [
-        {
-          "time": 1796107301.141363,
-          "price": 560.414841677
-        },
-        {
-          "time": 1796134165.521053,
-          "price": 560.414841677
-        }
-      ],
-      "style": {
-        "color": "#26a69a",
-        "width": 1,
-        "dash": "dashed"
-      },
-      "text": "CHoCH",
-      "locked": false,
-      "role": null,
-      "templateId": "choch"
-    },
-    {
-      "id": "9fc69afa-75ca-4287-9185-c6ab5e5c39e1",
-      "symbol": "BNBUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796115814.1730034,
-          "price": 569.3729727905318
-        },
-        {
-          "time": 1796148626.2057664,
-          "price": 559.4011950186854
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "d9f0822e-aab1-404e-9710-cddad3d92095",
-      "symbol": "SOLUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1795932669.2055316,
-          "price": 70.6991030456
-        },
-        {
-          "time": 1796851713.9240105,
-          "price": 69.9843914513
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "c4343180-9075-4e7c-b571-af79007d275c",
-      "symbol": "SOLUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1795581645.8248856,
-          "price": 68.0044113905
-        },
-        {
-          "time": 1797237114.1569386,
-          "price": 66.8879568114
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "b0d3889e-b273-4e53-90f3-3c83e4c11a28",
-      "symbol": "BNBUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796070641.9023185,
-          "price": 548.7862729558295
-        },
-        {
-          "time": 1796243029.811041,
-          "price": 544.9189682658821
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
+      "text": "Sync  from another mac",
       "locked": false,
       "role": null
     }
   ],
-  "drawingStyles": {
-    "trendline": {
-      "color": "#d1d4dc",
-      "width": 1,
-      "dash": "solid",
-      "opacity": 0.66
-    },
-    "rect": {
-      "color": "#d1d4dc",
-      "width": 1,
-      "dash": "solid",
-      "fillOpacity": 0.11
-    },
-    "fib": {
-      "color": "#d1d4dc",
-      "width": 1,
-      "dash": "dotted",
-      "opacity": 0.7,
-      "fillOpacity": 0.11,
-      "showBorder": true,
-      "showEntryBand": true,
-      "showGoldenZone": true,
-      "fibLevels": [
-        0,
-        0.236,
-        0.382,
-        0.5,
-        0.618,
-        0.786,
-        0.886,
-        1
-      ]
-    },
-    "hline": {
-      "color": "#d1d4dc",
-      "width": 1,
-      "dash": "solid",
-      "showLabel": true,
-      "showPrice": true
-    },
-    "short": {
-      "color": "#d1d4dc",
-      "width": 1,
-      "dash": "solid",
-      "fillOpacity": 0.11
-    },
-    "tpl:bos": {
-      "color": "#d1d4dc",
-      "width": 1,
-      "dash": "solid"
-    }
-  },
+  "drawingStyles": {},
   "magnet": false,
-  "templates": [
-    {
-      "id": "u-6222e69d-5610-4777-bd57-67ddd33dfa06",
-      "name": "TP",
-      "kind": "trendline",
-      "style": {
-        "color": "#26a69a",
-        "width": 1,
-        "dash": "dashed"
-      },
-      "text": "TP",
-      "builtIn": false
-    }
-  ],
+  "templates": [],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator"
   },
   "stayInDrawingMode": false,
-  "toolbarSize": "large",
+  "toolbarSize": "normal",
   "quickBar": {
     "items": [
       "trendline",
@@ -342,22 +96,20 @@
       "rect",
       "long",
       "short",
-      "ray",
-      "brush",
-      "fib"
+      "tpl:bos"
     ],
-    "x": 0.5269886363636364,
-    "y": 0.13685344827586207,
-    "vertical": true,
+    "x": 0.5,
+    "y": 0,
+    "vertical": false,
     "shown": true
   },
   "orderFlowParts": {
-    "footprints": false,
+    "footprints": true,
     "imbalances": true,
     "bigTrades": true,
     "deltaStrip": true,
     "sessionProfile": true,
-    "cvd": false
+    "cvd": true
   },
   "tradeAlerts": {
     "sound": true,
@@ -380,157 +132,12 @@
     "london": false,
     "ny": false
   },
-  "alertLog": [
-    {
-      "at": 1796150745086,
-      "symbol": "SUIUSDT",
-      "kind": "sl",
-      "price": 0.6868,
-      "side": "short",
-      "r": -1
-    },
-    {
-      "at": 1796150745083,
-      "symbol": "SUIUSDT",
-      "kind": "sl",
-      "price": 0.6867,
-      "side": "short",
-      "r": -1
-    },
-    {
-      "at": 1796148495874,
-      "symbol": "SUIUSDT",
-      "kind": "fill",
-      "price": 0.6795,
-      "side": "short"
-    },
-    {
-      "at": 1796148489884,
-      "symbol": "SUIUSDT",
-      "kind": "fill",
-      "price": 0.6795,
-      "side": "short"
-    },
-    {
-      "at": 1796136659973,
-      "symbol": "SUIUSDT",
-      "kind": "fill",
-      "price": 0.6795,
-      "side": "short"
-    },
-    {
-      "at": 1796136519981,
-      "symbol": "SUIUSDT",
-      "kind": "sl",
-      "price": 0.6805,
-      "side": "short",
-      "r": -1
-    },
-    {
-      "at": 1796136213116,
-      "symbol": "SUIUSDT",
-      "kind": "fill",
-      "price": 0.6743,
-      "side": "short"
-    },
-    {
-      "at": 1796055349141,
-      "symbol": "XRPUSDT",
-      "kind": "sl",
-      "price": 0.9326,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1796054072321,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9279,
-      "side": "short"
-    },
-    {
-      "at": 1796054030064,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9278,
-      "side": "short"
-    },
-    {
-      "at": 1796049964801,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9362,
-      "side": "short"
-    },
-    {
-      "at": 1795839846568,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9507,
-      "side": "short"
-    },
-    {
-      "at": 1795839588814,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9513,
-      "side": "short"
-    },
-    {
-      "at": 1795839507729,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.952,
-      "side": "short"
-    },
-    {
-      "at": 1795839476850,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.952,
-      "side": "short"
-    },
-    {
-      "at": 1795839466688,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9521,
-      "side": "short"
-    },
-    {
-      "at": 1795839457295,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.952,
-      "side": "short"
-    },
-    {
-      "at": 1795839411320,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.952,
-      "side": "short"
-    },
-    {
-      "at": 1795839401492,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9519,
-      "side": "short"
-    },
-    {
-      "at": 1795839400444,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9519,
-      "side": "short"
-    }
-  ],
+  "alertLog": [],
   "chartSettings": {
     "verticalGrid": false,
     "horizontalGrid": false,
     "background": "#000000"
   },
   "rowSizes": {},
-  "bigTradeMin": 500000
+  "bigTradeMin": 0
 }
