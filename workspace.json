@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T14:06:42.567Z",
+  "exportedAt": "2026-12-03T14:09:09.281Z",
   "version": 2,
   "charts": [
     {
@@ -22,7 +22,7 @@
     }
   ],
   "layout": "3",
-  "activeChart": 0,
+  "activeChart": 2,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -55,14 +55,14 @@
     "grade": "A",
     "balance": 807.82,
     "riskPct": 4,
-    "entry": null,
-    "stopLoss": null,
-    "takeProfit": null,
+    "entry": 3758,
+    "stopLoss": 3792.8,
+    "takeProfit": 3604.1,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
   },
-  "balanceHidden": false,
+  "balanceHidden": true,
   "drawings": [
     {
       "id": "882080eb-ea18-4810-92cb-09413b954722",
@@ -174,7 +174,7 @@
       "points": [
         {
           "time": 1795993302.7464542,
-          "price": 3720.2360607194883
+          "price": 3720.33343521
         }
       ],
       "style": {
@@ -261,6 +261,33 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "d095b6d8-62f9-4b5b-9732-dae6d00b3f95",
+      "symbol": "XAUUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796306692.396616,
+          "price": 3758
+        },
+        {
+          "time": 1796335953.5542288,
+          "price": 3792.8
+        },
+        {
+          "time": 1796335953.5542288,
+          "price": 3604.1
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -281,9 +308,9 @@
   "magnet": false,
   "templates": [],
   "panel": {
-    "open": false,
+    "open": true,
     "tab": "calculator",
-    "width": 394
+    "width": 403
   },
   "stayInDrawingMode": false,
   "toolbarSize": "normal",
