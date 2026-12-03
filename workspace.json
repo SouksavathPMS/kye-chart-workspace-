@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T12:41:16.271Z",
+  "exportedAt": "2026-12-03T12:41:53.143Z",
   "version": 2,
   "charts": [
     {
@@ -51,9 +51,9 @@
     "grade": null,
     "balance": 1011,
     "riskPct": 4,
-    "entry": 51991.5,
-    "stopLoss": 50778.7,
-    "takeProfit": 53909.2,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -181,33 +181,6 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
-    },
-    {
-      "id": "99cac824-9518-4047-8cf7-0de3bddc2fbd",
-      "symbol": "BTCUSDT",
-      "kind": "long",
-      "points": [
-        {
-          "time": 1796301495.053335,
-          "price": 51991.5
-        },
-        {
-          "time": 1796307565.624187,
-          "price": 50778.7
-        },
-        {
-          "time": 1796307565.624187,
-          "price": 53909.2
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
     }
   ],
   "drawingStyles": {
