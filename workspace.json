@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-03T16:54:27.879Z",
+  "exportedAt": "2026-12-03T16:55:07.482Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "5m"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
@@ -255,6 +255,46 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "c03b00c0-02a0-4f23-9129-d4b5b2d8af60",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796306800.188441,
+          "price": 3741.9943578191574
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "aa5a2acc-426e-44cd-988a-5371f7d0a1c4",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796297762.101818,
+          "price": 3729.9852680294903
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
@@ -341,8 +381,8 @@
       "brush",
       "fib"
     ],
-    "x": 0.5269886363636364,
-    "y": 0.13685344827586207,
+    "x": 0.033203125,
+    "y": 0.09610983981693363,
     "vertical": true,
     "shown": true
   },
