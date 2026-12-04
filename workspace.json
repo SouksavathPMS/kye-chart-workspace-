@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:50:46.488Z",
+  "exportedAt": "2026-12-04T12:51:18.242Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -54,9 +54,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 942.93,
-    "stopLoss": 970.38,
-    "takeProfit": 738.07,
+    "entry": 942.9,
+    "stopLoss": 970.52,
+    "takeProfit": 738.04,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1259,16 +1259,16 @@
       "kind": "short",
       "points": [
         {
-          "time": 1796386712.5854492,
-          "price": 942.93
+          "time": 1796386712.3929744,
+          "price": 942.9
         },
         {
-          "time": 1796417293.5352325,
-          "price": 970.38
+          "time": 1796417293.3427577,
+          "price": 970.52
         },
         {
-          "time": 1796417293.5352325,
-          "price": 738.07
+          "time": 1796417293.3427577,
+          "price": 738.04
         }
       ],
       "style": {
@@ -1278,7 +1278,7 @@
         "fillOpacity": 0.11
       },
       "text": "",
-      "locked": true,
+      "locked": false,
       "role": null
     },
     {
