@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:51:18.242Z",
+  "exportedAt": "2026-12-04T12:51:51.845Z",
   "version": 2,
   "charts": [
     {
@@ -55,7 +55,7 @@
     "balance": 879,
     "riskPct": 4,
     "entry": 942.9,
-    "stopLoss": 970.52,
+    "stopLoss": 965.78,
     "takeProfit": 738.04,
     "leverage": 20,
     "feePct": 0.05,
@@ -1152,136 +1152,6 @@
       "role": null
     },
     {
-      "id": "61c18ebf-2c57-4d47-90e1-598b3d0cb7fb",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1793957783.2144182,
-          "price": 1384.914218967039
-        },
-        {
-          "time": 1798577219.1425915,
-          "price": 666.703331471
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.1,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "248cf550-3589-4e20-9428-9d325a833ec7",
-      "symbol": "ZECUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796349796.2635581,
-          "price": 942.106722025
-        },
-        {
-          "time": 1797099708.1764934,
-          "price": 965.8616543652756
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "4c4be602-7b7e-4801-bee6-d724c4197e1e",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796372547.895659,
-          "price": 869.0336359436899
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
-    },
-    {
-      "id": "071e6d16-0fe7-49f8-8fe7-e18ad1cc8d0b",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796337169.2836516,
-          "price": 978.8925354437545
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
-    },
-    {
-      "id": "13ba391f-20e1-4422-a9c7-95dd867045d8",
-      "symbol": "ZECUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796386712.3929744,
-          "price": 942.9
-        },
-        {
-          "time": 1796417293.3427577,
-          "price": 970.52
-        },
-        {
-          "time": 1796417293.3427577,
-          "price": 738.04
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "4417ef7d-077d-4ad5-93fe-b603b3047d53",
       "symbol": "XAUUSDT",
       "kind": "trendline",
@@ -1410,6 +1280,136 @@
           0.886,
           1
         ]
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "61c18ebf-2c57-4d47-90e1-598b3d0cb7fb",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1793957783.2144182,
+          "price": 1384.914218967039
+        },
+        {
+          "time": 1798577219.1425915,
+          "price": 666.703331471
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "248cf550-3589-4e20-9428-9d325a833ec7",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796349796.2635581,
+          "price": 942.106722025
+        },
+        {
+          "time": 1797099708.1764934,
+          "price": 965.8616543652756
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "4c4be602-7b7e-4801-bee6-d724c4197e1e",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796372547.895659,
+          "price": 869.0336359436899
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "071e6d16-0fe7-49f8-8fe7-e18ad1cc8d0b",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796337169.2836516,
+          "price": 978.8925354437545
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "13ba391f-20e1-4422-a9c7-95dd867045d8",
+      "symbol": "ZECUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796386712.5854492,
+          "price": 942.93
+        },
+        {
+          "time": 1796417293.5352325,
+          "price": 970.38
+        },
+        {
+          "time": 1796417293.5352325,
+          "price": 738.07
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": true,
