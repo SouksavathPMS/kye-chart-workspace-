@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:52:43.597Z",
+  "exportedAt": "2026-12-04T12:52:53.983Z",
   "version": 2,
   "charts": [
     {
@@ -1507,15 +1507,15 @@
       "builtIn": false
     },
     {
+      "id": "u-246c99d1-c02d-4bcd-beff-137b06680c79",
+      "name": "SL",
       "kind": "ray",
-      "text": "Liquidity",
       "style": {
         "color": "#ef5350",
         "width": 1,
         "dash": "solid"
       },
-      "name": "SL",
-      "id": "u-246c99d1-c02d-4bcd-beff-137b06680c79",
+      "text": "Liquidity",
       "builtIn": false
     }
   ],
