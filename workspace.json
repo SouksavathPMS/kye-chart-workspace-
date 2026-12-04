@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:16:47.265Z",
+  "exportedAt": "2026-12-04T12:17:14.331Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "ETHUSDT",
-      "interval": "1d"
+      "symbol": "BNBUSDT",
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
@@ -145,44 +145,6 @@
       "locked": false,
       "role": null,
       "templateId": "choch"
-    },
-    {
-      "id": "9fc69afa-75ca-4287-9185-c6ab5e5c39e1",
-      "symbol": "BNBUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796115814.1730034,
-          "price": 569.3729727905318
-        },
-        {
-          "time": 1796148626.2057664,
-          "price": 559.4011950186854
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
     },
     {
       "id": "d9f0822e-aab1-404e-9710-cddad3d92095",
