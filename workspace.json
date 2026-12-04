@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:25:52.503Z",
+  "exportedAt": "2026-12-04T12:26:27.969Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "HYPEUSDT",
-      "interval": "4h"
+      "symbol": "XAUUSDT",
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,9 +53,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 3761.8,
-    "stopLoss": 3792.7,
-    "takeProfit": 3604,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
