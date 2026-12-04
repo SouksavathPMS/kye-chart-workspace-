@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T11:42:02.458Z",
+  "exportedAt": "2026-12-04T12:07:49.183Z",
   "version": 2,
   "charts": [
     {
@@ -51,9 +51,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 0.6795,
-    "stopLoss": 0.6868,
-    "takeProfit": 0.6488,
+    "entry": 3762.5,
+    "stopLoss": 3785.3,
+    "takeProfit": 3740.6,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -318,6 +318,34 @@
         "width": 1,
         "dash": "solid",
         "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "70ece76f-4c37-4660-9907-80116b4c66e7",
+      "symbol": "XAUUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796327679.1139743,
+          "price": 3762.5
+        },
+        {
+          "time": 1796373545.471886,
+          "price": 3785.3
+        },
+        {
+          "time": 1796373545.471886,
+          "price": 3740.6
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
