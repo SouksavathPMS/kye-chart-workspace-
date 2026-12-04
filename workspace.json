@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:09:48.769Z",
+  "exportedAt": "2026-12-04T12:10:26.092Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "15m"
+      "interval": "1h"
     },
     {
       "symbol": "BTCUSDT",
@@ -350,6 +350,26 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "8e15dcaf-ca5b-4689-a1c5-83aa66a346f5",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796301499.8190029,
+          "price": 3792.87250255124
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
