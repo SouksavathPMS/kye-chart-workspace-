@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T13:05:56.450Z",
+  "exportedAt": "2026-12-04T13:06:22.528Z",
   "version": 2,
   "charts": [
     {
@@ -48,7 +48,7 @@
     "SUIUSDT",
     "ZECUSDT"
   ],
-  "showAutoLevels": true,
+  "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
     "grade": "A",
@@ -1585,8 +1585,8 @@
       "tpl:u-6222e69d-5610-4777-bd57-67ddd33dfa06",
       "tpl:u-246c99d1-c02d-4bcd-beff-137b06680c79"
     ],
-    "x": 0.033203125,
-    "y": 0.09610983981693363,
+    "x": 0.013374485596707819,
+    "y": 0.08475894245723173,
     "vertical": true,
     "shown": true
   },
