@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:14:29.873Z",
+  "exportedAt": "2026-12-04T12:15:05.429Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SUIUSDT",
-      "interval": "30m"
+      "symbol": "ETHUSDT",
+      "interval": "1d"
     },
     {
       "symbol": "BTCUSDT",
@@ -51,9 +51,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 3761.9,
-    "stopLoss": 3792.7,
-    "takeProfit": 3604,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1210,6 +1210,30 @@
         "color": "#ef5350",
         "width": 1,
         "dash": "dotted"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "27c115f4-dd9b-458b-ab6a-60bf8ee33018",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796302035.944904,
+          "price": 0.6097957866366883
+        },
+        {
+          "time": 1796530534.6417925,
+          "price": 0.5941894879476793
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
