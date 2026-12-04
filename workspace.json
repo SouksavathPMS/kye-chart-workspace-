@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:15:05.429Z",
+  "exportedAt": "2026-12-04T12:15:22.846Z",
   "version": 2,
   "charts": [
     {
@@ -1237,6 +1237,30 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "dc95ac8c-de0f-44c1-861d-86015e8ad839",
+      "symbol": "ETHUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1655294942.323944,
+          "price": 1014.5922200984022
+        },
+        {
+          "time": 1842674942.323944,
+          "price": 1293.9691615440524
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
