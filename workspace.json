@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T13:33:01.838Z",
+  "exportedAt": "2026-12-04T13:36:57.061Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "XAUUSDT",
-      "interval": "15m"
+      "symbol": "ZECUSDT",
+      "interval": "5m"
     },
     {
       "symbol": "BTCUSDT",
@@ -54,9 +54,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 3761.9,
-    "stopLoss": 3792.7,
-    "takeProfit": 3604,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1252,34 +1252,6 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
-    },
-    {
-      "id": "13ba391f-20e1-4422-a9c7-95dd867045d8",
-      "symbol": "ZECUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796386712.5854492,
-          "price": 942.93
-        },
-        {
-          "time": 1796417293.5352325,
-          "price": 970.38
-        },
-        {
-          "time": 1796417293.5352325,
-          "price": 738.07
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
     },
     {
       "id": "4417ef7d-077d-4ad5-93fe-b603b3047d53",
