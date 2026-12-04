@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:59:00.350Z",
+  "exportedAt": "2026-12-04T13:05:16.654Z",
   "version": 2,
   "charts": [
     {
@@ -48,7 +48,7 @@
     "SUIUSDT",
     "ZECUSDT"
   ],
-  "showAutoLevels": false,
+  "showAutoLevels": true,
   "showSpikes": false,
   "calculator": {
     "grade": "A",
