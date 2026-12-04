@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T13:39:24.750Z",
+  "exportedAt": "2026-12-04T13:40:36.859Z",
   "version": 2,
   "charts": [
     {
@@ -8,8 +8,8 @@
       "interval": "5m"
     },
     {
-      "symbol": "BTCUSDT",
-      "interval": "5m"
+      "symbol": "XAUUSDT",
+      "interval": "1h"
     },
     {
       "symbol": "ZECUSDT",
@@ -54,9 +54,9 @@
     "grade": "A",
     "balance": 852,
     "riskPct": 4,
-    "entry": 936.32,
-    "stopLoss": 963.15,
-    "takeProfit": 749.18,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1321,34 +1321,6 @@
       "role": null
     },
     {
-      "id": "70ece76f-4c37-4660-9907-80116b4c66e7",
-      "symbol": "XAUUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796320749.6368718,
-          "price": 3761.9
-        },
-        {
-          "time": 1796446228.1401427,
-          "price": 3792.7
-        },
-        {
-          "time": 1796446228.1401427,
-          "price": 3604
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "8e15dcaf-ca5b-4689-a1c5-83aa66a346f5",
       "symbol": "XAUUSDT",
       "kind": "ray",
@@ -1367,44 +1339,6 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
-    },
-    {
-      "id": "9b03b64e-aa9c-406f-a276-8499312b5cee",
-      "symbol": "XAUUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1794246037.0547113,
-          "price": 4149.15534341256
-        },
-        {
-          "time": 1797008874.9119027,
-          "price": 3432.1222465700225
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.1,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
     },
     {
       "id": "50e9c3b8-61b7-4cbf-90a6-ebd00bda8c44",
