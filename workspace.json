@@ -1,10 +1,10 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T11:41:14.537Z",
+  "exportedAt": "2026-12-04T11:41:45.031Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BNBUSDT",
+      "symbol": "SOLUSDT",
       "interval": "30m"
     },
     {
