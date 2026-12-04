@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T13:40:36.859Z",
+  "exportedAt": "2026-12-04T13:41:02.538Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "30m"
     },
     {
       "symbol": "XAUUSDT",
@@ -54,9 +54,9 @@
     "grade": "A",
     "balance": 852,
     "riskPct": 4,
-    "entry": null,
-    "stopLoss": null,
-    "takeProfit": null,
+    "entry": 936.32,
+    "stopLoss": 963.15,
+    "takeProfit": 749.18,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1480,7 +1480,7 @@
     }
   ],
   "panel": {
-    "open": false,
+    "open": true,
     "tab": "calculator",
     "width": 381
   },
