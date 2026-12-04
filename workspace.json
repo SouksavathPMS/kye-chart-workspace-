@@ -1,10 +1,10 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T02:43:06.021Z",
+  "exportedAt": "2026-12-04T02:43:40.598Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "ZECUSDT",
+      "symbol": "XAUUSDT",
       "interval": "15m"
     },
     {
@@ -262,8 +262,8 @@
       "kind": "ray",
       "points": [
         {
-          "time": 1796297954.4653718,
-          "price": 3731.63844317
+          "time": 1796275647.554793,
+          "price": 3653.32615055
         }
       ],
       "style": {
@@ -299,6 +299,25 @@
       "locked": false,
       "role": null,
       "templateId": "u-6222e69d-5610-4777-bd57-67ddd33dfa06"
+    },
+    {
+      "id": "3a9c5910-7e04-4ab5-9ee3-2b32e45e4fcb",
+      "symbol": "XAUUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796278628.7910933,
+          "price": 3690.11017397
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
