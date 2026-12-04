@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:27:41.474Z",
+  "exportedAt": "2026-12-04T12:28:31.341Z",
   "version": 2,
   "charts": [
     {
@@ -56,7 +56,7 @@
     "riskPct": 4,
     "entry": 942.93,
     "stopLoss": 970.08,
-    "takeProfit": null,
+    "takeProfit": 738.07,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1365,6 +1365,46 @@
       "text": "",
       "locked": true,
       "role": null
+    },
+    {
+      "id": "4c4be602-7b7e-4801-bee6-d724c4197e1e",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796372547.895659,
+          "price": 869.0336359436899
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
+    },
+    {
+      "id": "071e6d16-0fe7-49f8-8fe7-e18ad1cc8d0b",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796337169.2836516,
+          "price": 978.8925354437545
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
