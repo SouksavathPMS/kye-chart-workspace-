@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:25:25.268Z",
+  "exportedAt": "2026-12-04T12:25:52.503Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SUIUSDT",
-      "interval": "1h"
+      "symbol": "HYPEUSDT",
+      "interval": "4h"
     },
     {
       "symbol": "BTCUSDT",
@@ -44,7 +44,9 @@
     "SOLUSDT",
     "ANTUSDT"
   ],
-  "focus": [],
+  "focus": [
+    "SUIUSDT"
+  ],
   "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
