@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:11:16.964Z",
+  "exportedAt": "2026-12-04T12:12:32.374Z",
   "version": 2,
   "charts": [
     {
@@ -383,6 +383,82 @@
         {
           "time": 1797008874.9119027,
           "price": 3432.1222465700225
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "7b60c308-acb6-4044-9658-238e17479353",
+      "symbol": "BTCUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1667895553.925633,
+          "price": 15504.803032267348
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "0123ef67-c18b-40b3-a7b5-7fb9e05b06fb",
+      "symbol": "BTCUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1759420301.581883,
+          "price": 125936.23909045968
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "7bef8f0d-c9bf-4719-af91-b869d2b89158",
+      "symbol": "BTCUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1811842467.988133,
+          "price": 15259.73265957666
+        },
+        {
+          "time": 1759269713.300633,
+          "price": 125737.3377292016
         }
       ],
       "style": {
