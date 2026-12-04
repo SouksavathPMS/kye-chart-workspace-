@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:57:06.082Z",
+  "exportedAt": "2026-12-04T12:58:13.425Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -54,9 +54,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 942.9,
-    "stopLoss": 965.78,
-    "takeProfit": 738.04,
+    "entry": 3761.9,
+    "stopLoss": 3792.7,
+    "takeProfit": 3604,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1521,7 +1521,8 @@
   ],
   "panel": {
     "open": false,
-    "tab": "calculator"
+    "tab": "calculator",
+    "width": 381
   },
   "stayInDrawingMode": false,
   "toolbarSize": "large",
