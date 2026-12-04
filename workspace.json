@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T13:41:02.538Z",
+  "exportedAt": "2026-12-04T13:44:53.891Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "30m"
+      "interval": "5m"
     },
     {
       "symbol": "XAUUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "ZECUSDT",
@@ -1480,7 +1480,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator",
     "width": 381
   },
