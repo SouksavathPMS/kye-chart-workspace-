@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T12:17:38.938Z",
+  "exportedAt": "2026-12-04T12:18:23.343Z",
   "version": 2,
   "charts": [
     {
@@ -1231,14 +1231,71 @@
       "kind": "ray",
       "points": [
         {
-          "time": 1794737335.434884,
-          "price": 599.9403360800459
+          "time": 1794724429.3557825,
+          "price": 599.669970768
         }
       ],
       "style": {
-        "color": "#ef5350",
+        "color": "#ffffff",
         "width": 1,
         "dash": "dotted"
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "2cdc18fa-018e-4c4b-843a-8e31bcb1a32a",
+      "symbol": "BNBUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1795231388.169638,
+          "price": 503.15664292765
+        }
+      ],
+      "style": {
+        "color": "#ffffff",
+        "width": 1,
+        "dash": "dotted"
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "727e9a5d-0c27-480e-ab3f-742148967c7b",
+      "symbol": "BNBUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1794742163.24288,
+          "price": 600.067140977723
+        },
+        {
+          "time": 1796116803.819052,
+          "price": 504.01209802509135
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
@@ -1297,7 +1354,7 @@
       "dash": "solid"
     },
     "ray": {
-      "color": "#ef5350",
+      "color": "#ffffff",
       "width": 1,
       "dash": "dotted"
     }
