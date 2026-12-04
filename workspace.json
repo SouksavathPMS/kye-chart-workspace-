@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-04T13:07:03.089Z",
+  "exportedAt": "2026-12-04T13:08:37.756Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "15m"
     },
     {
       "symbol": "ZECUSDT",
@@ -1157,12 +1157,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1793957783.2144182,
-          "price": 1384.914218967039
+          "time": 1793958033.9436781,
+          "price": 1384.80598592
         },
         {
-          "time": 1798577219.1425915,
-          "price": 666.703331471
+          "time": 1798577469.8718514,
+          "price": 666.595098421
         }
       ],
       "style": {
