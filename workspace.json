@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T11:35:44.559Z",
+  "exportedAt": "2026-12-05T11:39:51.266Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BTCUSDT",
-      "interval": "1h"
+      "interval": "1d"
     },
     {
       "symbol": "BTCUSDT",
