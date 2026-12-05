@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T16:46:25.046Z",
+  "exportedAt": "2026-12-05T16:46:50.559Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "15m",
+      "interval": "1m",
       "orderFlow": true
     },
     {
@@ -49,13 +49,13 @@
     "BTCUSDT",
     "ZECUSDT"
   ],
-  "showAutoLevels": true,
+  "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
     "grade": "A",
     "balance": 823,
     "riskPct": 4,
-    "entry": 764.08,
+    "entry": 762.46,
     "stopLoss": 749.42,
     "takeProfit": null,
     "leverage": 10,
