@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T15:48:37.395Z",
+  "exportedAt": "2026-12-05T15:49:36.824Z",
   "version": 2,
   "charts": [
     {
@@ -54,8 +54,8 @@
     "grade": "A",
     "balance": 823,
     "riskPct": 4,
-    "entry": 760.38,
-    "stopLoss": 774.96,
+    "entry": 760.5,
+    "stopLoss": 762.34,
     "takeProfit": 950,
     "leverage": 10,
     "feePct": 0.05,
@@ -145,12 +145,12 @@
       "kind": "short",
       "points": [
         {
-          "time": 1796477587.61138,
-          "price": 760.38
+          "time": 1796477591.5731716,
+          "price": 760.5
         },
         {
           "time": 1796528453.3935745,
-          "price": 774.96
+          "price": 762.34
         },
         {
           "time": 1796528453.3935745,
@@ -163,7 +163,7 @@
         "dash": "solid"
       },
       "text": "",
-      "locked": true,
+      "locked": false,
       "role": null
     },
     {
@@ -372,30 +372,6 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "c75948e5-4c1a-400a-bfc5-e258e6b513cc",
-      "symbol": "ZECUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796479710.2516742,
-          "price": 783.9814687708881
-        },
-        {
-          "time": 1796494153.7605453,
-          "price": 773.3495079920099
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
