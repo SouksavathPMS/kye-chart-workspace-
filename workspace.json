@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T16:42:30.053Z",
+  "exportedAt": "2026-12-05T16:46:25.046Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "1m",
+      "interval": "15m",
       "orderFlow": true
     },
     {
@@ -49,7 +49,7 @@
     "BTCUSDT",
     "ZECUSDT"
   ],
-  "showAutoLevels": false,
+  "showAutoLevels": true,
   "showSpikes": false,
   "calculator": {
     "grade": "A",
@@ -300,7 +300,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator",
     "width": 314
   },
