@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T17:10:19.140Z",
+  "exportedAt": "2026-12-05T17:11:32.308Z",
   "version": 2,
   "charts": [
     {
@@ -188,12 +188,12 @@
       "kind": "circle",
       "points": [
         {
-          "time": 1796477691.176787,
-          "price": 756.205831427638
+          "time": 1796488207.1314476,
+          "price": 750.937933822
         },
         {
-          "time": 1796477984.9150198,
-          "price": 757.4603170430415
+          "time": 1796488500.8696804,
+          "price": 752.192419438
         }
       ],
       "style": {
@@ -240,15 +240,100 @@
         ]
       },
       "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "7a39238a-b268-4341-bc3e-0d5c3a163e15",
+      "symbol": "ZECUSDT",
+      "kind": "circle",
+      "points": [
+        {
+          "time": 1796476031.4890928,
+          "price": 743.542880020316
+        },
+        {
+          "time": 1796476947.4852772,
+          "price": 743.0430387715411
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "b638ef9d-3a51-46a6-9b66-df5a7eaee39c",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796488246.6984022,
+          "price": 750.7350402110217
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "99ee042c-1d80-4384-b06b-3eca87f8916c",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796476008.8115175,
+          "price": 742.878318360013
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "0d08c0ce-10ad-4683-b905-c1a71e5cb872",
+      "symbol": "ZECUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796454892.0508177,
+          "price": 856.641370273
+        },
+        {
+          "time": 1796504554.5569475,
+          "price": 795.7041923254287
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#d1d4dc",
+      "color": "#f5b041",
       "width": 1,
-      "dash": "dashed",
+      "dash": "solid",
       "opacity": 0.66
     },
     "rect": {
