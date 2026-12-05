@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T13:41:55.492Z",
+  "exportedAt": "2026-12-05T13:42:43.102Z",
   "version": 2,
   "charts": [
     {
@@ -140,44 +140,6 @@
       "role": null
     },
     {
-      "id": "c3d5f7a9-f4d7-4f93-a8bf-372214f7a5b6",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796541170.207614,
-          "price": 682.4876579855439
-        },
-        {
-          "time": 1796337453.8012714,
-          "price": 979.9571558008004
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
       "id": "46860a3a-44e4-4ca3-a7c9-ad72163cb1f4",
       "symbol": "ZECUSDT",
       "kind": "trendline",
@@ -297,6 +259,44 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "68d7b553-5eda-47eb-8701-00dbdef08be3",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796443648.3695288,
+          "price": 863.416279058
+        },
+        {
+          "time": 1796495916.819646,
+          "price": 744.287237244
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
