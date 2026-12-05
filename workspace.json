@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T16:24:35.047Z",
+  "exportedAt": "2026-12-05T16:25:06.007Z",
   "version": 2,
   "charts": [
     {
@@ -22,7 +22,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -222,12 +222,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796487272.2377665,
-          "price": 767.838170353
+          "time": 1796487281.9624038,
+          "price": 768.174979393
         },
         {
-          "time": 1796490480.4850338,
-          "price": 767.838170353
+          "time": 1796490490.209671,
+          "price": 768.174979393
         }
       ],
       "style": {
@@ -337,7 +337,7 @@
     "shown": true
   },
   "orderFlowParts": {
-    "footprints": true,
+    "footprints": false,
     "imbalances": true,
     "bigTrades": true,
     "deltaStrip": true,
