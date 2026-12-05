@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T14:02:46.619Z",
+  "exportedAt": "2026-12-05T14:03:06.842Z",
   "version": 2,
   "charts": [
     {
@@ -55,7 +55,7 @@
     "balance": 823,
     "riskPct": 4,
     "entry": 760.38,
-    "stopLoss": 762.47,
+    "stopLoss": 756.36,
     "takeProfit": 950,
     "leverage": 10,
     "feePct": 0.05,
@@ -173,7 +173,7 @@
         },
         {
           "time": 1796528450.3915694,
-          "price": 739.84
+          "price": 756.36
         },
         {
           "time": 1796528450.3915694,
