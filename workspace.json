@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T13:18:23.936Z",
+  "exportedAt": "2026-12-05T13:19:25.775Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "30m"
+      "interval": "1h"
     },
     {
       "symbol": "XRPUSDT",
@@ -183,18 +183,18 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796476236.9221482,
-          "price": 760.868931024
+          "time": 1796475849.93876,
+          "price": 760.792733511
         },
         {
-          "time": 1796488602.2915328,
-          "price": 760.868931024
+          "time": 1796488215.3081446,
+          "price": 760.792733511
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "solid",
+        "dash": "dashed",
         "opacity": 0.66
       },
       "text": "",
@@ -254,7 +254,7 @@
     "trendline": {
       "color": "#d1d4dc",
       "width": 1,
-      "dash": "solid",
+      "dash": "dashed",
       "opacity": 0.66
     },
     "rect": {
