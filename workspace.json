@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T15:01:51.840Z",
+  "exportedAt": "2026-12-05T15:04:41.193Z",
   "version": 2,
   "charts": [
     {
@@ -55,7 +55,7 @@
     "balance": 823,
     "riskPct": 4,
     "entry": 760.38,
-    "stopLoss": 756.36,
+    "stopLoss": 772.41,
     "takeProfit": 950,
     "leverage": 10,
     "feePct": 0.05,
@@ -142,7 +142,7 @@
     {
       "id": "6087e653-faec-4508-bfce-ac3d8b52e6e5",
       "symbol": "ZECUSDT",
-      "kind": "long",
+      "kind": "short",
       "points": [
         {
           "time": 1796477584.609375,
@@ -150,7 +150,7 @@
         },
         {
           "time": 1796528450.3915694,
-          "price": 756.36
+          "price": 772.41
         },
         {
           "time": 1796528450.3915694,
