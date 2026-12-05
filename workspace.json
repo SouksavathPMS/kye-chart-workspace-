@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T16:39:52.996Z",
+  "exportedAt": "2026-12-05T16:42:04.944Z",
   "version": 2,
   "charts": [
     {
@@ -55,7 +55,7 @@
     "grade": "A",
     "balance": 823,
     "riskPct": 4,
-    "entry": 757.62,
+    "entry": null,
     "stopLoss": 749.42,
     "takeProfit": null,
     "leverage": 10,
@@ -179,44 +179,6 @@
       "role": null
     },
     {
-      "id": "204bff2f-441d-4b81-944b-fa04e033daf2",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796491522.8677957,
-          "price": 742.3301997406893
-        },
-        {
-          "time": 1796479372.432336,
-          "price": 825.9455610911467
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "152b74c7-3c4d-4768-9edc-f27b2fcde82f",
       "symbol": "ZECUSDT",
       "kind": "trendline",
@@ -239,26 +201,6 @@
       "text": "",
       "locked": false,
       "role": null
-    },
-    {
-      "id": "440a2757-48a8-4e36-bca5-b3eabf37d498",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796476190.950017,
-          "price": 742.0562351472361
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
     },
     {
       "id": "d2843378-9f1b-46a6-bfef-09fbd7c84699",
