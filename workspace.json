@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T11:44:34.067Z",
+  "exportedAt": "2026-12-05T11:45:11.470Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "4h"
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
@@ -445,7 +445,7 @@
     "notify": true
   },
   "sessions": {
-    "pdhl": false,
+    "pdhl": true,
     "pwhl": false,
     "asia": false,
     "london": false,
