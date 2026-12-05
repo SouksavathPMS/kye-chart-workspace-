@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T11:42:14.944Z",
+  "exportedAt": "2026-12-05T11:42:40.832Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XRPUSDT",
-      "interval": "4h"
+      "interval": "1d"
     },
     {
       "symbol": "BTCUSDT",
@@ -51,9 +51,9 @@
     "grade": "A",
     "balance": 879,
     "riskPct": 4,
-    "entry": 0.6795,
-    "stopLoss": 0.6868,
-    "takeProfit": 0.6488,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -293,6 +293,44 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "3c6ee306-cf78-4532-aa37-fecd114bf6c7",
+      "symbol": "XRPUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1766886949.579085,
+          "price": 0.3742013353401522
+        },
+        {
+          "time": 1730416960.14955,
+          "price": 3.4223977274031347
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -364,7 +402,7 @@
   ],
   "panel": {
     "open": true,
-    "tab": "backtest"
+    "tab": "calculator"
   },
   "stayInDrawingMode": false,
   "toolbarSize": "large",
