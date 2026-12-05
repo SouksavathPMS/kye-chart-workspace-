@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T17:40:14.508Z",
+  "exportedAt": "2026-12-05T17:43:15.546Z",
   "version": 2,
   "charts": [
     {
@@ -20,7 +20,7 @@
       "interval": "5m"
     }
   ],
-  "layout": "2-stack",
+  "layout": "1",
   "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
@@ -403,9 +403,9 @@
     }
   ],
   "panel": {
-    "open": false,
+    "open": true,
     "tab": "calculator",
-    "width": 314
+    "width": 374
   },
   "stayInDrawingMode": false,
   "toolbarSize": "large",
