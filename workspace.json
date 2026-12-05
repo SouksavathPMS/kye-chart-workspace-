@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T12:00:03.320Z",
+  "exportedAt": "2026-12-05T12:00:23.234Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "ZECUSDT",
-      "interval": "15m"
+      "symbol": "SOLUSDT",
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
@@ -64,116 +64,6 @@
   },
   "balanceHidden": false,
   "drawings": [
-    {
-      "id": "4a771337-23ea-4407-89cb-2f3771d57d83",
-      "symbol": "SOLUSDT",
-      "kind": "hsegment",
-      "points": [
-        {
-          "time": 1796107212.0375688,
-          "price": 72.91077208841114
-        },
-        {
-          "time": 1796133696.7395952,
-          "price": 72.91077208841114
-        }
-      ],
-      "style": {
-        "color": "#26a69a",
-        "width": 1,
-        "dash": "dashed"
-      },
-      "text": "CHoCH",
-      "locked": false,
-      "role": null,
-      "templateId": "choch"
-    },
-    {
-      "id": "39b9756b-bd90-48ce-8a10-aa3f68e7fb69",
-      "symbol": "SOLUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796129521.2615652,
-          "price": 74.22560107208554
-        },
-        {
-          "time": 1796152928.4676096,
-          "price": 72.78092521269257
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "d9f0822e-aab1-404e-9710-cddad3d92095",
-      "symbol": "SOLUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1795932669.2055316,
-          "price": 70.6991030456
-        },
-        {
-          "time": 1796851713.9240105,
-          "price": 69.9843914513
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "c4343180-9075-4e7c-b571-af79007d275c",
-      "symbol": "SOLUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1795581645.8248856,
-          "price": 68.0044113905
-        },
-        {
-          "time": 1797237114.1569386,
-          "price": 66.8879568114
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
     {
       "id": "ad30059a-2ee4-424a-bad6-a13d99732e7a",
       "symbol": "BTCUSDT",
