@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T14:34:27.761Z",
+  "exportedAt": "2026-12-05T14:44:44.663Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
@@ -353,6 +353,30 @@
         "fontSize": 32
       },
       "text": "🎯",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "87b35553-ab4f-498c-9f9c-9b6b85460438",
+      "symbol": "ZECUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796446308.5843487,
+          "price": 873.694543756
+        },
+        {
+          "time": 1796508080.8951573,
+          "price": 759.342284486
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
       "locked": false,
       "role": null
     }
