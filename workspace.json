@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T12:55:10.125Z",
+  "exportedAt": "2026-12-05T12:55:27.053Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "30m"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
@@ -165,11 +165,11 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1796468575.0473912,
-          "price": 683.0765497386475
+          "time": 1796541170.207614,
+          "price": 682.4876579855439
         },
         {
-          "time": 1796337450.0856833,
+          "time": 1796337453.8012714,
           "price": 979.9571558008004
         }
       ],
