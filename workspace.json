@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T12:53:28.367Z",
+  "exportedAt": "2026-12-05T12:54:07.246Z",
   "version": 2,
   "charts": [
     {
@@ -8,7 +8,7 @@
       "interval": "30m"
     },
     {
-      "symbol": "BTCUSDT",
+      "symbol": "HYPEUSDT",
       "interval": "30m"
     },
     {
@@ -45,6 +45,7 @@
     "ANTUSDT"
   ],
   "focus": [
+    "BTCUSDT",
     "ZECUSDT"
   ],
   "showAutoLevels": false,
@@ -227,7 +228,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator"
   },
   "stayInDrawingMode": false,
