@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T16:15:47.663Z",
+  "exportedAt": "2026-12-05T16:16:26.959Z",
   "version": 2,
   "charts": [
     {
@@ -175,6 +175,68 @@
       },
       "text": "",
       "locked": true,
+      "role": null
+    },
+    {
+      "id": "204bff2f-441d-4b81-944b-fa04e033daf2",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796491535.4136724,
+          "price": 742.3301997406893
+        },
+        {
+          "time": 1796479384.9782128,
+          "price": 825.9455610911467
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "152b74c7-3c4d-4768-9edc-f27b2fcde82f",
+      "symbol": "ZECUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796486481.8946729,
+          "price": 780.1592873295084
+        },
+        {
+          "time": 1796489690.14194,
+          "price": 780.1592873295084
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
       "role": null
     }
   ],
