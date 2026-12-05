@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T13:11:15.288Z",
+  "exportedAt": "2026-12-05T13:12:00.038Z",
   "version": 2,
   "charts": [
     {
@@ -184,11 +184,59 @@
       "points": [
         {
           "time": 1796475622.3262134,
-          "price": 765.059510734
+          "price": 765.116828303
         },
         {
-          "time": 1796481541.3263896,
-          "price": 765.059510734
+          "time": 1796487987.695598,
+          "price": 765.116828303
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "7d6601fd-9eba-4c9f-9d09-d6dfdb6ccdcd",
+      "symbol": "ZECUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796466655.1046982,
+          "price": 777.0320821879591
+        },
+        {
+          "time": 1796490328.803255,
+          "price": 777.0320821879591
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "46860a3a-44e4-4ca3-a7c9-ad72163cb1f4",
+      "symbol": "ZECUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796474290.622009,
+          "price": 787.5707429418844
+        },
+        {
+          "time": 1796491939.4215713,
+          "price": 787.5707429418844
         }
       ],
       "style": {
@@ -278,7 +326,6 @@
   "toolbarSize": "large",
   "quickBar": {
     "items": [
-      "trendline",
       "hline",
       "rect",
       "long",
