@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T21:37:23.822Z",
+  "exportedAt": "2026-12-05T21:38:34.399Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "30m"
+      "interval": "5m"
     },
     {
       "symbol": "BTCUSDT",
@@ -288,44 +288,6 @@
       },
       "text": "",
       "locked": true,
-      "role": null
-    },
-    {
-      "id": "4f0cd5b6-e4b8-4d96-a693-8465fe3ec6f3",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796499673.9452045,
-          "price": 750.3666094903347
-        },
-        {
-          "time": 1796490797.0252345,
-          "price": 842.0510017448682
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
       "role": null
     }
   ],
