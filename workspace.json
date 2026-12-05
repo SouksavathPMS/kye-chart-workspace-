@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T13:25:48.113Z",
+  "exportedAt": "2026-12-05T13:27:50.817Z",
   "version": 2,
   "charts": [
     {
@@ -54,7 +54,7 @@
     "grade": "A",
     "balance": 823,
     "riskPct": 4,
-    "entry": 756.62,
+    "entry": 760.41,
     "stopLoss": 739.87,
     "takeProfit": null,
     "leverage": 10,
@@ -254,12 +254,12 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1796478539.632609,
-          "price": 752.1711980418013
+          "time": 1796478465.335734,
+          "price": 758.987952207
         },
         {
-          "time": 1796476312.6364603,
-          "price": 756.6098144032119
+          "time": 1796476238.3395853,
+          "price": 763.426568568
         }
       ],
       "style": {
