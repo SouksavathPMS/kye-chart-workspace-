@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T14:45:06.712Z",
+  "exportedAt": "2026-12-05T14:47:09.565Z",
   "version": 2,
   "charts": [
     {
@@ -140,29 +140,6 @@
       "role": null
     },
     {
-      "id": "258eb0c8-0f42-49b1-bcb5-233845bdfd44",
-      "symbol": "ZECUSDT",
-      "kind": "circle",
-      "points": [
-        {
-          "time": 1796476160.2371533,
-          "price": 742.5236254396244
-        },
-        {
-          "time": 1796476461.6537254,
-          "price": 742.6491003861084
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "6087e653-faec-4508-bfce-ac3d8b52e6e5",
       "symbol": "ZECUSDT",
       "kind": "long",
@@ -214,44 +191,6 @@
       "role": null
     },
     {
-      "id": "68d7b553-5eda-47eb-8701-00dbdef08be3",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796468764.8308382,
-          "price": 862.6353082981065
-        },
-        {
-          "time": 1796495002.363465,
-          "price": 742.037166619
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
       "id": "0853768a-0906-449e-98ed-3b90f2df0607",
       "symbol": "ZECUSDT",
       "kind": "ray",
@@ -292,26 +231,6 @@
         "fillOpacity": 0.11
       },
       "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "d8368918-48bb-46cd-b7c2-a3845e8d4ab8",
-      "symbol": "ZECUSDT",
-      "kind": "text",
-      "points": [
-        {
-          "time": 1796478916.121595,
-          "price": 745.499122733
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fontSize": 32
-      },
-      "text": "💀",
       "locked": false,
       "role": null
     },
