@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T11:45:58.864Z",
+  "exportedAt": "2026-12-05T11:46:33.360Z",
   "version": 2,
   "charts": [
     {
@@ -44,7 +44,9 @@
     "SOLUSDT",
     "ANTUSDT"
   ],
-  "focus": [],
+  "focus": [
+    "ETHUSDT"
+  ],
   "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
@@ -445,7 +447,7 @@
     "notify": true
   },
   "sessions": {
-    "pdhl": false,
+    "pdhl": true,
     "pwhl": false,
     "asia": false,
     "london": false,
