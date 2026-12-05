@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T14:15:38.099Z",
+  "exportedAt": "2026-12-05T14:17:15.725Z",
   "version": 2,
   "charts": [
     {
@@ -270,6 +270,30 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
+    },
+    {
+      "id": "da17ee29-908a-4e28-917e-34939fca96de",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796445509.250502,
+          "price": 837.7755503566723
+        },
+        {
+          "time": 1796506502.9686644,
+          "price": 858.3587236768298
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
