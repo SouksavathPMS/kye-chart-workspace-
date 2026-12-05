@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T17:43:15.546Z",
+  "exportedAt": "2026-12-05T17:50:48.239Z",
   "version": 2,
   "charts": [
     {
@@ -448,7 +448,7 @@
     "notify": true
   },
   "sessions": {
-    "pdhl": true,
+    "pdhl": false,
     "pwhl": false,
     "asia": false,
     "london": false,
