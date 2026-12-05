@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T17:09:50.632Z",
+  "exportedAt": "2026-12-05T17:10:19.140Z",
   "version": 2,
   "charts": [
     {
@@ -140,44 +140,6 @@
       "role": null
     },
     {
-      "id": "6c627f81-c9cf-4b0c-9b59-4da3a4fb9e6a",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796552373.3273191,
-          "price": 684.213786599559
-        },
-        {
-          "time": 1796333717.916301,
-          "price": 979.7312530627246
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
       "id": "62bbb7ac-94a9-49a6-b808-2d3eeeea5058",
       "symbol": "ZECUSDT",
       "kind": "trendline",
@@ -238,6 +200,44 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "9d96ff24-796e-4a96-9057-ca8dbda9fe41",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796513960.6348445,
+          "price": 750.2494917771727
+        },
+        {
+          "time": 1796489752.4612043,
+          "price": 814.2578432718919
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
