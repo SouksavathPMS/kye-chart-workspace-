@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T12:54:07.246Z",
+  "exportedAt": "2026-12-05T12:55:10.125Z",
   "version": 2,
   "charts": [
     {
@@ -8,7 +8,7 @@
       "interval": "30m"
     },
     {
-      "symbol": "HYPEUSDT",
+      "symbol": "BTCUSDT",
       "interval": "30m"
     },
     {
@@ -158,6 +158,44 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
+    },
+    {
+      "id": "c3d5f7a9-f4d7-4f93-a8bf-372214f7a5b6",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796468575.0473912,
+          "price": 683.0765497386475
+        },
+        {
+          "time": 1796337450.0856833,
+          "price": 979.9571558008004
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
