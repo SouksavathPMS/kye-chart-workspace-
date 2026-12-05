@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T14:28:33.031Z",
+  "exportedAt": "2026-12-05T14:29:10.747Z",
   "version": 2,
   "charts": [
     {
@@ -294,6 +294,26 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "d8368918-48bb-46cd-b7c2-a3845e8d4ab8",
+      "symbol": "ZECUSDT",
+      "kind": "text",
+      "points": [
+        {
+          "time": 1796478909.219924,
+          "price": 745.499122733
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fontSize": 32
+      },
+      "text": "💀",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -346,6 +366,12 @@
       "color": "#d1d4dc",
       "width": 1,
       "dash": "solid"
+    },
+    "text": {
+      "color": "#d1d4dc",
+      "width": 1,
+      "dash": "solid",
+      "fontSize": 32
     }
   },
   "magnet": false,
