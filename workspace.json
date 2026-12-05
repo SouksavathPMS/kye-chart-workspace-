@@ -1,11 +1,12 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-05T15:13:49.722Z",
+  "exportedAt": "2026-12-05T15:14:32.639Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "1m"
+      "interval": "1m",
+      "orderFlow": true
     },
     {
       "symbol": "BTCUSDT",
@@ -55,7 +56,7 @@
     "balance": 823,
     "riskPct": 4,
     "entry": 760.38,
-    "stopLoss": 772.41,
+    "stopLoss": 774.96,
     "takeProfit": 950,
     "leverage": 10,
     "feePct": 0.05,
@@ -150,7 +151,7 @@
         },
         {
           "time": 1796528450.3915694,
-          "price": 772.41
+          "price": 774.96
         },
         {
           "time": 1796528450.3915694,
