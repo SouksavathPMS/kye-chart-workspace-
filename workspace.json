@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T14:24:34.406Z",
+  "exportedAt": "2026-12-06T14:47:03.816Z",
   "version": 2,
   "charts": [
     {
@@ -54,8 +54,8 @@
     "grade": "B+",
     "balance": 666.5,
     "riskPct": 3,
-    "entry": null,
-    "stopLoss": null,
+    "entry": 844.62,
+    "stopLoss": 861.38,
     "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
