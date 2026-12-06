@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T14:16:36.534Z",
+  "exportedAt": "2026-12-06T14:17:06.361Z",
   "version": 2,
   "charts": [
     {
@@ -54,9 +54,9 @@
     "grade": "B+",
     "balance": 688,
     "riskPct": 3,
-    "entry": 824.76,
-    "stopLoss": 834.02,
-    "takeProfit": 797.33,
+    "entry": 824.78,
+    "stopLoss": 834.04,
+    "takeProfit": 797.43,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -224,6 +224,34 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "d7e94054-2aa5-4cf5-9e18-1df26027531d",
+      "symbol": "ZECUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1796566560,
+          "price": 824.78
+        },
+        {
+          "time": 1796570396.1486173,
+          "price": 834.04
+        },
+        {
+          "time": 1796570396.1486173,
+          "price": 797.43
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -365,6 +393,13 @@
   },
   "alertLog": [
     {
+      "at": 1796566607219,
+      "symbol": "ZECUSDT",
+      "kind": "fill",
+      "price": 824.76,
+      "side": "short"
+    },
+    {
       "at": 1796566333678,
       "symbol": "ZECUSDT",
       "kind": "sl",
@@ -503,13 +538,6 @@
       "symbol": "XRPUSDT",
       "kind": "fill",
       "price": 0.9279,
-      "side": "short"
-    },
-    {
-      "at": 1796054030064,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9278,
       "side": "short"
     }
   ],
