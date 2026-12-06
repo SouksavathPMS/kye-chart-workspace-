@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T07:49:17.387Z",
+  "exportedAt": "2026-12-06T07:50:03.654Z",
   "version": 2,
   "charts": [
     {
@@ -56,7 +56,7 @@
     "riskPct": 5,
     "entry": 819.43,
     "stopLoss": 806.84,
-    "takeProfit": 844.73,
+    "takeProfit": 1016.7,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -408,18 +408,19 @@
           "price": 819.43
         },
         {
-          "time": 1796546732.015081,
+          "time": 1796942676.7878098,
           "price": 806.84
         },
         {
-          "time": 1796546732.015081,
-          "price": 844.73
+          "time": 1796942676.7878098,
+          "price": 1016.7
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "solid"
+        "dash": "solid",
+        "fillOpacity": 0.05
       },
       "text": "",
       "locked": true,
@@ -487,6 +488,12 @@
       "color": "#ffffff",
       "width": 1,
       "dash": "dashed"
+    },
+    "long": {
+      "color": "#d1d4dc",
+      "width": 1,
+      "dash": "solid",
+      "fillOpacity": 0.05
     }
   },
   "magnet": false,
