@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T15:05:04.494Z",
+  "exportedAt": "2026-12-06T15:08:23.443Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "15m"
+      "interval": "1m"
     },
     {
       "symbol": "XRPUSDT",
@@ -207,12 +207,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796566557.9603472,
-          "price": 821.426637299
+          "time": 1796566582.17676,
+          "price": 821.286481854
         },
         {
-          "time": 1796568916.0128582,
-          "price": 821.426637299
+          "time": 1796568940.229271,
+          "price": 821.286481854
         }
       ],
       "style": {
@@ -275,6 +275,44 @@
         {
           "time": 1797024524.256254,
           "price": 0.49499219446196585
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "b62d3483-ff22-49c9-a425-6c3f3f00493d",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796567632.960255,
+          "price": 854.4196790372953
+        },
+        {
+          "time": 1796572693.4389546,
+          "price": 815.6376142937082
         }
       ],
       "style": {
