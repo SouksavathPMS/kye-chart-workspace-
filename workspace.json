@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T15:01:40.798Z",
+  "exportedAt": "2026-12-06T15:02:43.513Z",
   "version": 2,
   "charts": [
     {
@@ -8,8 +8,8 @@
       "interval": "30m"
     },
     {
-      "symbol": "SOLUSDT",
-      "interval": "30m"
+      "symbol": "ZECUSDT",
+      "interval": "1h"
     },
     {
       "symbol": "XRPUSDT",
@@ -220,6 +220,44 @@
         "width": 1,
         "dash": "dashed",
         "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "81228948-c026-4f79-aa93-f7b301122990",
+      "symbol": "SOLUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796335310.4235485,
+          "price": 70.84488204944716
+        },
+        {
+          "time": 1796682290.2240567,
+          "price": 51.753019132207314
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
