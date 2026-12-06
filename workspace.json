@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T14:07:49.831Z",
+  "exportedAt": "2026-12-06T14:09:30.124Z",
   "version": 2,
   "charts": [
     {
@@ -54,9 +54,9 @@
     "grade": "B",
     "balance": 688,
     "riskPct": 2,
-    "entry": null,
-    "stopLoss": null,
-    "takeProfit": null,
+    "entry": 829.66,
+    "stopLoss": 831.3,
+    "takeProfit": 812.68,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -164,38 +164,28 @@
       "role": null
     },
     {
-      "id": "bdaf9322-671c-443c-b31e-91ede18bb5da",
+      "id": "811b86c1-24bf-409a-b822-09f187e0ba84",
       "symbol": "ZECUSDT",
-      "kind": "fib",
+      "kind": "short",
       "points": [
         {
-          "time": 1796568404.4301028,
-          "price": 790.4783081961667
+          "time": 1796566140,
+          "price": 829.66
         },
         {
-          "time": 1796565440.4145846,
-          "price": 829.8203949093967
+          "time": 1796567425.5296695,
+          "price": 831.3
+        },
+        {
+          "time": 1796567425.5296695,
+          "price": 812.68
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
@@ -289,7 +279,7 @@
   "panel": {
     "open": true,
     "tab": "calculator",
-    "width": 374
+    "width": 373
   },
   "stayInDrawingMode": false,
   "toolbarSize": "large",
@@ -340,6 +330,13 @@
     "ny": false
   },
   "alertLog": [
+    {
+      "at": 1796566144768,
+      "symbol": "ZECUSDT",
+      "kind": "fill",
+      "price": 829.66,
+      "side": "short"
+    },
     {
       "at": 1796565898431,
       "symbol": "ZECUSDT",
@@ -478,13 +475,6 @@
       "symbol": "XRPUSDT",
       "kind": "fill",
       "price": 0.9362,
-      "side": "short"
-    },
-    {
-      "at": 1795839846568,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9507,
       "side": "short"
     }
   ],
