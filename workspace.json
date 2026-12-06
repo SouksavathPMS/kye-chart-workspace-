@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T09:16:04.997Z",
+  "exportedAt": "2026-12-06T09:16:41.669Z",
   "version": 2,
   "charts": [
     {
@@ -306,44 +306,6 @@
       "role": null
     },
     {
-      "id": "d47d6eb8-5db1-402f-b0b3-db8cb40e0e8b",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796552503.450873,
-          "price": 796.7784685939848
-        },
-        {
-          "time": 1796542096.2890625,
-          "price": 827.7901908494105
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
       "id": "ba89be73-9a95-4a9d-9bfb-d25e740178f9",
       "symbol": "ZECUSDT",
       "kind": "long",
@@ -377,12 +339,36 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1796540155.5318708,
-          "price": 808.597620514
+          "time": 1796540086.1542323,
+          "price": 808.844601921
         },
         {
-          "time": 1796551849.9132602,
-          "price": 804.853608413583
+          "time": 1796551780.5356216,
+          "price": 805.10058982
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "648fdf30-ad30-4c27-9bf7-5eb7d628020c",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796542069.1172802,
+          "price": 803.515661237722
+        },
+        {
+          "time": 1796554111.2010467,
+          "price": 800.1442821579291
         }
       ],
       "style": {
