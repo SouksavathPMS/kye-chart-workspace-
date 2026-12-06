@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T16:09:14.948Z",
+  "exportedAt": "2026-12-06T16:16:54.265Z",
   "version": 2,
   "charts": [
     {
@@ -507,6 +507,13 @@
   },
   "alertLog": [
     {
+      "at": 1796573804261,
+      "symbol": "ZECUSDT",
+      "kind": "fill",
+      "price": 835.18,
+      "side": "short"
+    },
+    {
       "at": 1796566781114,
       "symbol": "ZECUSDT",
       "kind": "sl",
@@ -645,14 +652,6 @@
       "symbol": "SUIUSDT",
       "kind": "fill",
       "price": 0.6743,
-      "side": "short"
-    },
-    {
-      "at": 1796055349141,
-      "symbol": "XRPUSDT",
-      "kind": "sl",
-      "price": 0.9326,
-      "r": -1,
       "side": "short"
     }
   ],
