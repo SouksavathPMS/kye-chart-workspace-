@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T06:54:13.539Z",
+  "exportedAt": "2026-12-06T06:54:47.660Z",
   "version": 2,
   "charts": [
     {
@@ -140,90 +140,6 @@
       "role": null
     },
     {
-      "id": "dd5772cd-70aa-40c4-a5ac-6f50bb5b1efa",
-      "symbol": "ZECUSDT",
-      "kind": "circle",
-      "points": [
-        {
-          "time": 1796488207.1314476,
-          "price": 750.937933822
-        },
-        {
-          "time": 1796488500.8696804,
-          "price": 752.192419438
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "7a39238a-b268-4341-bc3e-0d5c3a163e15",
-      "symbol": "ZECUSDT",
-      "kind": "circle",
-      "points": [
-        {
-          "time": 1796476031.4890928,
-          "price": 743.542880020316
-        },
-        {
-          "time": 1796476947.4852772,
-          "price": 743.0430387715411
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "b638ef9d-3a51-46a6-9b66-df5a7eaee39c",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796488246.6984022,
-          "price": 750.7350402110217
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "99ee042c-1d80-4384-b06b-3eca87f8916c",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796475983.3446157,
-          "price": 741.900272524
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "00069b5d-0f90-4c4d-9e15-7d9c6d692502",
       "symbol": "ZECUSDT",
       "kind": "hsegment",
@@ -246,6 +162,68 @@
       "locked": false,
       "role": null,
       "templateId": "choch"
+    },
+    {
+      "id": "35d22459-74a0-4a27-84df-d434f2a04de1",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796458750.912894,
+          "price": 682.420449855112
+        },
+        {
+          "time": 1796329651.3095663,
+          "price": 980.625149568654
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "bf03f8da-5f64-42b7-8d46-917906cfd296",
+      "symbol": "ZECUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796476340.2822452,
+          "price": 743.3277944711515
+        },
+        {
+          "time": 1796566526.3132958,
+          "price": 743.3277944711515
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
