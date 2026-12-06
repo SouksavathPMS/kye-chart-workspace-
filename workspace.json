@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T06:56:09.161Z",
+  "exportedAt": "2026-12-06T06:56:34.985Z",
   "version": 2,
   "charts": [
     {
@@ -210,6 +210,53 @@
       "locked": false,
       "role": null,
       "templateId": "choch"
+    },
+    {
+      "id": "cff1c3b9-dec7-435d-aad7-e4aea262336e",
+      "symbol": "ZECUSDT",
+      "kind": "circle",
+      "points": [
+        {
+          "time": 1796475904.6469865,
+          "price": 743.901326322
+        },
+        {
+          "time": 1796479820.5980647,
+          "price": 741.326226243
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "f43df708-a33f-4f76-85c6-f73f40cedf18",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796475780.724484,
+          "price": 758.370936291
+        },
+        {
+          "time": 1796530722.2425811,
+          "price": 743.411796611
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
+      "role": null
     }
   ],
   "drawingStyles": {
