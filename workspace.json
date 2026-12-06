@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T06:55:19.805Z",
+  "exportedAt": "2026-12-06T06:56:09.161Z",
   "version": 2,
   "charts": [
     {
@@ -186,6 +186,30 @@
       "text": "Pull back 78.6 on higher timeframe",
       "locked": true,
       "role": null
+    },
+    {
+      "id": "5e722fc4-e8f3-417a-a40d-e8fa0b328683",
+      "symbol": "ZECUSDT",
+      "kind": "hsegment",
+      "points": [
+        {
+          "time": 1796497424.277624,
+          "price": 804.611700404
+        },
+        {
+          "time": 1796539458.7790053,
+          "price": 804.611700404
+        }
+      ],
+      "style": {
+        "color": "#ffffff",
+        "width": 1,
+        "dash": "dashed"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "choch"
     }
   ],
   "drawingStyles": {
@@ -244,6 +268,11 @@
       "width": 1,
       "dash": "solid",
       "fontSize": 32
+    },
+    "tpl:choch": {
+      "color": "#ffffff",
+      "width": 1,
+      "dash": "dashed"
     }
   },
   "magnet": false,
