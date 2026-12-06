@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T08:36:28.899Z",
+  "exportedAt": "2026-12-06T08:37:52.855Z",
   "version": 2,
   "charts": [
     {
@@ -193,12 +193,12 @@
       "kind": "hsegment",
       "points": [
         {
-          "time": 1796499215.2564468,
-          "price": 804.5702346601889
+          "time": 1796499395.545969,
+          "price": 806.676532136
         },
         {
-          "time": 1796539458.7790053,
-          "price": 804.5702346601889
+          "time": 1796539639.0685275,
+          "price": 806.676532136
         }
       ],
       "style": {
@@ -300,6 +300,44 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "d47d6eb8-5db1-402f-b0b3-db8cb40e0e8b",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796552503.450873,
+          "price": 796.7784685939848
+        },
+        {
+          "time": 1796541967.6257472,
+          "price": 827.5629520496699
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
