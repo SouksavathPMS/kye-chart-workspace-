@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T07:12:29.657Z",
+  "exportedAt": "2026-12-06T07:14:07.540Z",
   "version": 2,
   "charts": [
     {
@@ -9,8 +9,7 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "1m",
-      "orderFlow": true
+      "interval": "1m"
     },
     {
       "symbol": "XRPUSDT",
