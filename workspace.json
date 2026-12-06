@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T15:23:32.891Z",
+  "exportedAt": "2026-12-06T15:50:53.245Z",
   "version": 2,
   "charts": [
     {
@@ -483,8 +483,8 @@
       "symbol": "ZECUSDT",
       "kind": "sl",
       "price": 834.04,
-      "side": "short",
-      "r": -1
+      "r": -1,
+      "side": "short"
     },
     {
       "at": 1796566607219,
@@ -498,8 +498,8 @@
       "symbol": "ZECUSDT",
       "kind": "sl",
       "price": 831.3,
-      "side": "short",
-      "r": -1
+      "r": -1,
+      "side": "short"
     },
     {
       "at": 1796566144768,
@@ -513,8 +513,8 @@
       "symbol": "ZECUSDT",
       "kind": "sl",
       "price": 819.35,
-      "side": "short",
-      "r": -1
+      "r": -1,
+      "side": "short"
     },
     {
       "at": 1796565511069,
