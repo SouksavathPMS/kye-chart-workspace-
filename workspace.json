@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T09:02:05.073Z",
+  "exportedAt": "2026-12-06T09:08:18.504Z",
   "version": 2,
   "charts": [
     {
@@ -522,8 +522,8 @@
       "symbol": "ZECUSDT",
       "kind": "sl",
       "price": 806.84,
-      "side": "long",
-      "r": -1
+      "r": -1,
+      "side": "long"
     },
     {
       "at": 1796543241705,
@@ -660,7 +660,8 @@
   "chartSettings": {
     "verticalGrid": false,
     "horizontalGrid": false,
-    "background": "#000000"
+    "background": "#000000",
+    "highLowPrice": true
   },
   "rowSizes": {},
   "bigTradeMin": 500000
