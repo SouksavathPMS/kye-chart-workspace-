@@ -1,16 +1,16 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T07:04:23.278Z",
+  "exportedAt": "2026-12-06T07:06:30.792Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "ZECUSDT",
-      "interval": "1m",
+      "symbol": "BTCUSDT",
+      "interval": "15m",
       "orderFlow": true
     },
     {
-      "symbol": "BTCUSDT",
-      "interval": "30m"
+      "symbol": "ZECUSDT",
+      "interval": "1m"
     },
     {
       "symbol": "XRPUSDT",
@@ -21,8 +21,8 @@
       "interval": "5m"
     }
   ],
-  "layout": "1",
-  "activeChart": 0,
+  "layout": "2-side",
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
