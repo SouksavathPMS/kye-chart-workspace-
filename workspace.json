@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T14:15:49.932Z",
+  "exportedAt": "2026-12-06T14:16:25.917Z",
   "version": 2,
   "charts": [
     {
@@ -54,9 +54,9 @@
     "grade": "B",
     "balance": 688,
     "riskPct": 2,
-    "entry": null,
-    "stopLoss": null,
-    "takeProfit": null,
+    "entry": 824.76,
+    "stopLoss": 834.02,
+    "takeProfit": 797.33,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -158,6 +158,68 @@
         "width": 1,
         "dash": "dashed",
         "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "b926892b-349a-4cef-b833-ad79b21fa296",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796561218.0464249,
+          "price": 859.017268514
+        },
+        {
+          "time": 1796568935.3523521,
+          "price": 790.54056711
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "15346596-a63f-4acc-9f7e-4ecf0faa30ed",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796566326.1415503,
+          "price": 832.5984292643417
+        },
+        {
+          "time": 1796571322.8352191,
+          "price": 826.6306277084112
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
