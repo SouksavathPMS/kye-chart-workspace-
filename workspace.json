@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T14:16:25.917Z",
+  "exportedAt": "2026-12-06T14:16:36.534Z",
   "version": 2,
   "charts": [
     {
@@ -51,9 +51,9 @@
   "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
-    "grade": "B",
+    "grade": "B+",
     "balance": 688,
-    "riskPct": 2,
+    "riskPct": 3,
     "entry": 824.76,
     "stopLoss": 834.02,
     "takeProfit": 797.33,
