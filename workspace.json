@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T09:08:24.875Z",
+  "exportedAt": "2026-12-06T09:09:51.067Z",
   "version": 2,
   "charts": [
     {
@@ -340,7 +340,7 @@
         ]
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
