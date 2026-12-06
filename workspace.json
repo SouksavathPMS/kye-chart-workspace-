@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T07:50:03.654Z",
+  "exportedAt": "2026-12-06T07:50:32.486Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "30m"
+      "interval": "15m"
     },
     {
       "symbol": "XRPUSDT",
@@ -253,99 +253,6 @@
         "width": 1,
         "dash": "solid",
         "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "afbd3603-dce1-4ea6-a837-8f881fa47a68",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796569619.5610325,
-          "price": 743.1552301978205
-        },
-        {
-          "time": 1796505976.4710095,
-          "price": 867.0211318311144
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "8297f6b6-d0ab-462e-bd1c-6699ba4a0cfb",
-      "symbol": "ZECUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1796506403.1180758,
-          "price": 866.9255599769165
-        },
-        {
-          "time": 1796546895.0111146,
-          "price": 804.6041506243319
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 1,
-        "dash": "solid",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "361970c6-51ce-4ec4-bbb3-95cb658a794c",
-      "symbol": "ZECUSDT",
-      "kind": "path",
-      "points": [
-        {
-          "time": 1796506545.681837,
-          "price": 867.335944394
-        },
-        {
-          "time": 1796523094.2544787,
-          "price": 807.592916425
-        },
-        {
-          "time": 1796530726.9891326,
-          "price": 835.264684898
-        },
-        {
-          "time": 1796539149.3842351,
-          "price": 796.5398187717149
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
       },
       "text": "",
       "locked": false,
