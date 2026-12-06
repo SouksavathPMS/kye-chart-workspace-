@@ -1,11 +1,12 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T06:59:16.942Z",
+  "exportedAt": "2026-12-06T07:00:11.209Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "1m"
+      "interval": "1m",
+      "orderFlow": true
     },
     {
       "symbol": "BTCUSDT",
@@ -55,7 +56,7 @@
     "balance": 823,
     "riskPct": 4,
     "entry": null,
-    "stopLoss": null,
+    "stopLoss": 795.71,
     "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
@@ -326,20 +327,20 @@
       "kind": "path",
       "points": [
         {
-          "time": 1796506539.041212,
-          "price": 867.3221831718381
+          "time": 1796506545.681837,
+          "price": 867.335944394
         },
         {
-          "time": 1796523087.6138537,
-          "price": 807.5791552031887
+          "time": 1796523094.2544787,
+          "price": 807.592916425
         },
         {
-          "time": 1796530720.3485076,
-          "price": 835.2509236767232
+          "time": 1796530726.9891326,
+          "price": 835.264684898
         },
         {
-          "time": 1796539570.301146,
-          "price": 795.4638298193579
+          "time": 1796539149.3842351,
+          "price": 796.5398187717149
         }
       ],
       "style": {
@@ -370,6 +371,67 @@
         "width": 1,
         "dash": "solid",
         "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "9c0ee572-7536-4d9f-8d6c-37f4d4817f7c",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796545604.2056367,
+          "price": 796.3528757411478
+        },
+        {
+          "time": 1796540093.4866261,
+          "price": 816.3037317939738
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "a8565f73-1a0c-4adb-bd8a-367df93debf1",
+      "symbol": "ZECUSDT",
+      "kind": "circle",
+      "points": [
+        {
+          "time": 1796539175.605102,
+          "price": 796.890376561
+        },
+        {
+          "time": 1796539502.0313435,
+          "price": 796.443408684
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
       },
       "text": "",
       "locked": false,
