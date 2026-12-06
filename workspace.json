@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T07:27:00.121Z",
+  "exportedAt": "2026-12-06T07:31:49.030Z",
   "version": 2,
   "charts": [
     {
@@ -54,8 +54,8 @@
     "grade": "A+",
     "balance": 823,
     "riskPct": 5,
-    "entry": 806.4,
-    "stopLoss": 795.71,
+    "entry": null,
+    "stopLoss": null,
     "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
@@ -397,26 +397,6 @@
       "text": "",
       "locked": false,
       "role": null
-    },
-    {
-      "id": "7f600e43-d07e-4cc4-bff3-a50ad745a5bb",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796540222.58958,
-          "price": 807.470300080868
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
