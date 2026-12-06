@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T06:56:46.310Z",
+  "exportedAt": "2026-12-06T06:57:53.779Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "1m"
     },
     {
       "symbol": "BTCUSDT",
@@ -193,12 +193,12 @@
       "kind": "hsegment",
       "points": [
         {
-          "time": 1796497424.277624,
-          "price": 804.611700404
+          "time": 1796499215.2564468,
+          "price": 804.5702346601889
         },
         {
           "time": 1796539458.7790053,
-          "price": 804.611700404
+          "price": 804.5702346601889
         }
       ],
       "style": {
@@ -240,12 +240,12 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1796475780.724484,
-          "price": 758.370936291
+          "time": 1796475886.7512088,
+          "price": 758.340140916
         },
         {
-          "time": 1796530722.2425811,
-          "price": 743.411796611
+          "time": 1796503433.2920501,
+          "price": 743.4090265661906
         }
       ],
       "style": {
@@ -253,6 +253,44 @@
         "width": 1,
         "dash": "solid",
         "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "afbd3603-dce1-4ea6-a837-8f881fa47a68",
+      "symbol": "ZECUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796569619.5610325,
+          "price": 743.1552301978205
+        },
+        {
+          "time": 1796505976.4710095,
+          "price": 867.0211318311144
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": true,
