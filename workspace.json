@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-06T14:09:30.124Z",
+  "exportedAt": "2026-12-06T14:12:39.739Z",
   "version": 2,
   "charts": [
     {
@@ -54,9 +54,9 @@
     "grade": "B",
     "balance": 688,
     "riskPct": 2,
-    "entry": 829.66,
-    "stopLoss": 831.3,
-    "takeProfit": 812.68,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -145,12 +145,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796562361.5685468,
-          "price": 816.494453847
+          "time": 1796559008.8848212,
+          "price": 812.922208017
         },
         {
-          "time": 1796565652.1947112,
-          "price": 816.494453847
+          "time": 1796562299.5109856,
+          "price": 812.922208017
         }
       ],
       "style": {
@@ -158,34 +158,6 @@
         "width": 1,
         "dash": "dashed",
         "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "811b86c1-24bf-409a-b822-09f187e0ba84",
-      "symbol": "ZECUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796566140,
-          "price": 829.66
-        },
-        {
-          "time": 1796567425.5296695,
-          "price": 831.3
-        },
-        {
-          "time": 1796567425.5296695,
-          "price": 812.68
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
@@ -331,6 +303,14 @@
   },
   "alertLog": [
     {
+      "at": 1796566333678,
+      "symbol": "ZECUSDT",
+      "kind": "sl",
+      "price": 831.3,
+      "side": "short",
+      "r": -1
+    },
+    {
       "at": 1796566144768,
       "symbol": "ZECUSDT",
       "kind": "fill",
@@ -468,13 +448,6 @@
       "symbol": "XRPUSDT",
       "kind": "fill",
       "price": 0.9278,
-      "side": "short"
-    },
-    {
-      "at": 1796049964801,
-      "symbol": "XRPUSDT",
-      "kind": "fill",
-      "price": 0.9362,
       "side": "short"
     }
   ],
