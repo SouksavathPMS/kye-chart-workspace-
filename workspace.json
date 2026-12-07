@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:21:55.444Z",
+  "exportedAt": "2026-12-07T14:23:35.513Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,8 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "1m"
+      "interval": "1m",
+      "orderFlow": true
     },
     {
       "symbol": "ZECUSDT",
