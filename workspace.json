@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:21:33.817Z",
+  "exportedAt": "2026-12-07T14:21:55.444Z",
   "version": 2,
   "charts": [
     {
@@ -9,8 +9,7 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "1m",
-      "orderFlow": true
+      "interval": "1m"
     },
     {
       "symbol": "ZECUSDT",
@@ -1924,44 +1923,6 @@
         "fillOpacity": 0.11,
         "showLabel": false,
         "showBorder": false
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "5cee52e7-fd51-4c95-80cf-773989ffaa1e",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796656307.2808404,
-          "price": 773.5461647281413
-        },
-        {
-          "time": 1796652969.143796,
-          "price": 783.6656671552329
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.1,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
       },
       "text": "",
       "locked": false,
