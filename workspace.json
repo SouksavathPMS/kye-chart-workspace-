@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T13:43:08.611Z",
+  "exportedAt": "2026-12-07T13:43:45.758Z",
   "version": 2,
   "charts": [
     {
@@ -8,7 +8,7 @@
       "interval": "5m"
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "ZECUSDT",
       "interval": "5m"
     },
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
