@@ -1,10 +1,10 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:35:20.815Z",
+  "exportedAt": "2026-12-07T12:35:44.482Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SOLUSDT",
+      "symbol": "XAUUSDT",
       "interval": "5m"
     },
     {
@@ -45,6 +45,7 @@
     "ANTUSDT"
   ],
   "focus": [
+    "XAUUSDT",
     "SUIUSDT",
     "ZECUSDT",
     "SOLUSDT"
