@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:37:53.857Z",
+  "exportedAt": "2026-12-07T12:38:04.907Z",
   "version": 2,
   "charts": [
     {
@@ -20,7 +20,7 @@
       "interval": "5m"
     }
   ],
-  "layout": "1",
+  "layout": "2-stack",
   "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
