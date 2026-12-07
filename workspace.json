@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:16:15.698Z",
+  "exportedAt": "2026-12-07T14:16:41.162Z",
   "version": 2,
   "charts": [
     {
@@ -58,7 +58,7 @@
     "balance": 649,
     "riskPct": 2,
     "entry": null,
-    "stopLoss": null,
+    "stopLoss": 771.1,
     "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
@@ -1857,26 +1857,6 @@
       "role": null
     },
     {
-      "id": "9a42496b-a57a-4bc5-a493-89684e42abc1",
-      "symbol": "ZECUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1796652476.1320305,
-          "price": 773.499395691
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
-    },
-    {
       "id": "fe431839-6882-4d1e-b36e-bc8b0d1c05e7",
       "symbol": "ZECUSDT",
       "kind": "trendline",
@@ -1895,6 +1875,55 @@
         "width": 1,
         "dash": "dashed",
         "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "c92c2c38-7eca-43e1-a51f-513a93012b22",
+      "symbol": "ZECUSDT",
+      "kind": "circle",
+      "points": [
+        {
+          "time": 1796652457.021532,
+          "price": 773.8175316127797
+        },
+        {
+          "time": 1796652717.951535,
+          "price": 773.1524185889623
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "6d79ec39-bb4a-4314-a552-261f17f5c6e2",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796652512.7414155,
+          "price": 776.5274613896216
+        },
+        {
+          "time": 1796656342.368119,
+          "price": 774.2544214966987
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11,
+        "showLabel": false,
+        "showBorder": false
       },
       "text": "",
       "locked": false,
