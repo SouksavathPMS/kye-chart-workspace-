@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T13:15:53.851Z",
+  "exportedAt": "2026-12-07T13:19:10.287Z",
   "version": 2,
   "charts": [
     {
@@ -51,7 +51,7 @@
     "ZECUSDT",
     "SOLUSDT"
   ],
-  "showAutoLevels": true,
+  "showAutoLevels": false,
   "showSpikes": false,
   "calculator": {
     "grade": "B+",
@@ -878,44 +878,6 @@
       "role": null
     },
     {
-      "id": "972a9fe4-c1ca-43ee-b7e1-5d9156e24e86",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796101982.841124,
-          "price": 0.691015479071754
-        },
-        {
-          "time": 1797324267.216124,
-          "price": 0.4961110027524677
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.1,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "d1337fd7-31d7-4309-909f-62fc433ac0b6",
       "symbol": "XAUUSDT",
       "kind": "fib",
@@ -1629,56 +1591,6 @@
       "role": null
     },
     {
-      "id": "859a8bed-8f5e-4dba-b8ce-3a2e2d1b4821",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1796597775.5949423,
-          "price": 0.580185228768
-        },
-        {
-          "time": 1796670367.227295,
-          "price": 0.580185228768
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "6b8f1661-da03-48ff-852a-627614ddb1c6",
-      "symbol": "SUIUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796543372.531872,
-          "price": 0.603870289206
-        },
-        {
-          "time": 1796709800.1731923,
-          "price": 0.59703117287
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11,
-        "showLabel": false,
-        "showBorder": false
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "6fc87600-d528-4f73-81ee-b73bee99d792",
       "symbol": "ZECUSDT",
       "kind": "circle",
@@ -1833,6 +1745,94 @@
         {
           "time": 1796668171.268326,
           "price": 782.3833721442302
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11,
+        "showLabel": false,
+        "showBorder": false
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "972a9fe4-c1ca-43ee-b7e1-5d9156e24e86",
+      "symbol": "SUIUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796101982.841124,
+          "price": 0.691015479071754
+        },
+        {
+          "time": 1797324267.216124,
+          "price": 0.4961110027524677
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "859a8bed-8f5e-4dba-b8ce-3a2e2d1b4821",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1796597775.5949423,
+          "price": 0.580185228768
+        },
+        {
+          "time": 1796670367.227295,
+          "price": 0.580185228768
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "6b8f1661-da03-48ff-852a-627614ddb1c6",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796543372.531872,
+          "price": 0.603870289206
+        },
+        {
+          "time": 1796709800.1731923,
+          "price": 0.59703117287
         }
       ],
       "style": {
