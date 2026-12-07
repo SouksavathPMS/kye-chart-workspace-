@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:10:20.227Z",
+  "exportedAt": "2026-12-07T14:11:07.585Z",
   "version": 2,
   "charts": [
     {
@@ -1879,6 +1879,52 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "fa2aae15-b754-420f-a4f2-497b54550548",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796652210.1038768,
+          "price": 777.9043479353962
+        },
+        {
+          "time": 1796656969.778895,
+          "price": 779.4300187013824
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11,
+        "showLabel": false,
+        "showBorder": false
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "9a42496b-a57a-4bc5-a493-89684e42abc1",
+      "symbol": "ZECUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1796652476.1320305,
+          "price": 773.499395691
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
