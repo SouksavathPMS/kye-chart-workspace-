@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:38:06.586Z",
+  "exportedAt": "2026-12-07T14:49:42.522Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -2181,6 +2181,8 @@
     "background": "#000000",
     "highLowPrice": true
   },
-  "rowSizes": {},
+  "rowSizes": {
+    "SUIUSDT": 0.001
+  },
   "bigTradeMin": 500000
 }
