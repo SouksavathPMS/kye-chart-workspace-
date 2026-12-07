@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:25:23.817Z",
+  "exportedAt": "2026-12-07T14:27:06.676Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "1m"
     },
     {
       "symbol": "ZECUSDT",
@@ -1856,23 +1856,24 @@
       "role": null
     },
     {
-      "id": "c92c2c38-7eca-43e1-a51f-513a93012b22",
+      "id": "d81ecfe5-3688-4f71-82ef-b3a73fa1daaf",
       "symbol": "ZECUSDT",
-      "kind": "circle",
+      "kind": "trendline",
       "points": [
         {
-          "time": 1796652457.021532,
-          "price": 773.8175316127797
+          "time": 1796652113.776926,
+          "price": 782.6184714697282
         },
         {
-          "time": 1796652717.951535,
-          "price": 773.1524185889623
+          "time": 1796656994.2230856,
+          "price": 782.6184714697282
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "solid"
+        "dash": "dashed",
+        "opacity": 0.66
       },
       "text": "",
       "locked": false,
