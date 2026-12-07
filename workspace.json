@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:11:47.854Z",
+  "exportedAt": "2026-12-07T14:12:26.756Z",
   "version": 2,
   "charts": [
     {
@@ -1857,56 +1857,6 @@
       "role": null
     },
     {
-      "id": "5b02952d-038f-4f40-9010-48700096a20c",
-      "symbol": "ZECUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1796651883.432758,
-          "price": 783.154457334
-        },
-        {
-          "time": 1796655833.0825126,
-          "price": 783.154457334
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "fa2aae15-b754-420f-a4f2-497b54550548",
-      "symbol": "ZECUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796652210.1038768,
-          "price": 777.9043479353962
-        },
-        {
-          "time": 1796656969.778895,
-          "price": 779.4300187013824
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11,
-        "showLabel": false,
-        "showBorder": false
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "9a42496b-a57a-4bc5-a493-89684e42abc1",
       "symbol": "ZECUSDT",
       "kind": "ray",
@@ -1925,6 +1875,32 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
+    },
+    {
+      "id": "34308764-4383-4545-9757-37bf295fcdbc",
+      "symbol": "ZECUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1796652205.9889834,
+          "price": 782.9432054652068
+        },
+        {
+          "time": 1796654371.8258145,
+          "price": 781.4080855813381
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11,
+        "showLabel": false,
+        "showBorder": false
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
