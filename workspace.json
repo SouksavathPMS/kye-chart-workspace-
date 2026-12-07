@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:24:23.897Z",
+  "exportedAt": "2026-12-07T12:24:36.115Z",
   "version": 2,
   "charts": [
     {
@@ -1629,6 +1629,44 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "550fe117-667b-45ce-8449-6bb2fcc69745",
+      "symbol": "SOLUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796185461.1407003,
+          "price": 74.1155698647372
+        },
+        {
+          "time": 1797772070.6133566,
+          "price": 51.644148959707984
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
