@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:15:07.864Z",
+  "exportedAt": "2026-12-07T14:15:48.439Z",
   "version": 2,
   "charts": [
     {
@@ -22,7 +22,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -1886,7 +1886,7 @@
           "price": 783.291735665
         },
         {
-          "time": 1796655683.3809364,
+          "time": 1796653903.0549705,
           "price": 783.291735665
         }
       ],
