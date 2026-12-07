@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:35:59.196Z",
+  "exportedAt": "2026-12-07T12:36:44.858Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "1m"
     },
     {
       "symbol": "BTCUSDT",
@@ -1788,56 +1788,6 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "f3e3179c-ea30-453c-96af-2843b21aab7d",
-      "symbol": "ZECUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1796643591.0651953,
-          "price": 807.1834167482153
-        },
-        {
-          "time": 1796646554.8023562,
-          "price": 807.1834167482153
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "28ab57c1-60f1-4ebe-b53d-0e0a21417a1c",
-      "symbol": "ZECUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796645357.5649307,
-          "price": 791.770094599
-        },
-        {
-          "time": 1796654276.5707622,
-          "price": 796.069610636
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11,
-        "showLabel": false,
-        "showBorder": false
       },
       "text": "",
       "locked": false,
