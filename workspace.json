@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:38:04.907Z",
+  "exportedAt": "2026-12-07T12:39:31.341Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "SOLUSDT",
-      "interval": "1m"
+      "symbol": "ZECUSDT",
+      "interval": "5m"
     },
     {
-      "symbol": "BTCUSDT",
-      "interval": "15m"
+      "symbol": "SUIUSDT",
+      "interval": "5m"
     },
     {
       "symbol": "ZECUSDT",
@@ -57,7 +57,7 @@
     "balance": 668.74,
     "riskPct": 3,
     "entry": 796.1,
-    "stopLoss": 782.2,
+    "stopLoss": 782.11,
     "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
@@ -1618,11 +1618,11 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1796143626.7959867,
+          "time": 1796149851.0290923,
           "price": 74.0799047509
         },
         {
-          "time": 1797730236.268643,
+          "time": 1797736460.5017486,
           "price": 51.6084838458
         }
       ],
@@ -1887,9 +1887,9 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator",
-    "width": 381
+    "width": 380
   },
   "stayInDrawingMode": false,
   "toolbarSize": "large",
