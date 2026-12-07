@@ -1,12 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T13:40:08.355Z",
+  "exportedAt": "2026-12-07T13:41:03.566Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "1m",
-      "orderFlow": true
+      "interval": "5m"
     },
     {
       "symbol": "SUIUSDT",
@@ -55,11 +54,11 @@
   "showSpikes": false,
   "calculator": {
     "grade": "B+",
-    "balance": 668.74,
+    "balance": 649,
     "riskPct": 3,
-    "entry": 793.03,
-    "stopLoss": 779.52,
-    "takeProfit": 828.05,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 20,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -1704,33 +1703,6 @@
       },
       "text": "",
       "locked": false,
-      "role": null
-    },
-    {
-      "id": "c464912a-f3e3-45c2-9287-661fda41d139",
-      "symbol": "ZECUSDT",
-      "kind": "long",
-      "points": [
-        {
-          "time": 1796648896.6600065,
-          "price": 793.03
-        },
-        {
-          "time": 1796684395.2500134,
-          "price": 779.52
-        },
-        {
-          "time": 1796684395.2500134,
-          "price": 828.05
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "",
-      "locked": true,
       "role": null
     },
     {
