@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:19:09.907Z",
+  "exportedAt": "2026-12-07T12:19:23.838Z",
   "version": 2,
   "charts": [
     {
@@ -1167,6 +1167,44 @@
         {
           "time": 1797324267.216124,
           "price": 0.4961110027524677
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "d1337fd7-31d7-4309-909f-62fc433ac0b6",
+      "symbol": "XAUUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796919458.3515093,
+          "price": 3637.9265063569073
+        },
+        {
+          "time": 1796392529.4452593,
+          "price": 3828.8498910757066
         }
       ],
       "style": {
