@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T14:13:54.801Z",
+  "exportedAt": "2026-12-07T14:14:37.534Z",
   "version": 2,
   "charts": [
     {
@@ -1750,12 +1750,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1796597775.5949423,
-          "price": 0.580185228768
+          "time": 1796594559.5321772,
+          "price": 0.580363260117
         },
         {
-          "time": 1796670367.227295,
-          "price": 0.580185228768
+          "time": 1796667151.1645298,
+          "price": 0.580363260117
         }
       ],
       "style": {
@@ -1877,26 +1877,24 @@
       "templateId": "liquidity"
     },
     {
-      "id": "34308764-4383-4545-9757-37bf295fcdbc",
+      "id": "fe431839-6882-4d1e-b36e-bc8b0d1c05e7",
       "symbol": "ZECUSDT",
-      "kind": "rect",
+      "kind": "trendline",
       "points": [
         {
-          "time": 1796652205.9889834,
-          "price": 782.9432054652068
+          "time": 1796652146.5664203,
+          "price": 783.291735665
         },
         {
-          "time": 1796654371.8258145,
-          "price": 781.4080855813381
+          "time": 1796655683.3809364,
+          "price": 783.291735665
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11,
-        "showLabel": false,
-        "showBorder": false
+        "dash": "dashed",
+        "opacity": 0.66
       },
       "text": "",
       "locked": false,
@@ -2015,8 +2013,8 @@
       "tpl:u-246c99d1-c02d-4bcd-beff-137b06680c79",
       "trendline"
     ],
-    "x": 0.013374485596707819,
-    "y": 0.08475894245723173,
+    "x": 0.00823045267489712,
+    "y": 0.8130217028380634,
     "vertical": true,
     "shown": true
   },
