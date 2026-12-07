@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-07T12:20:20.517Z",
+  "exportedAt": "2026-12-07T12:20:45.738Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "15m"
+      "interval": "5m"
     },
     {
       "symbol": "BTCUSDT",
@@ -1205,6 +1205,44 @@
         {
           "time": 1796392529.4452593,
           "price": 3828.8498910757066
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.1,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "b0d41e26-4ed6-4bdd-bee6-0af596e1876e",
+      "symbol": "XAUUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1796602924.677374,
+          "price": 3829.589100589733
+        },
+        {
+          "time": 1796683611.35045,
+          "price": 3756.3404615959557
         }
       ],
       "style": {
