@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-12T14:39:04.014Z",
+  "exportedAt": "2026-12-12T14:39:23.963Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "5m"
+      "interval": "30m"
     },
     {
       "symbol": "SOLUSDT",
@@ -345,15 +345,15 @@
       "kind": "short",
       "points": [
         {
-          "time": 1796573340,
+          "time": 1796573311.3448186,
           "price": 835.18
         },
         {
-          "time": 1796574540,
+          "time": 1796574511.3448186,
           "price": 842.86
         },
         {
-          "time": 1796574540,
+          "time": 1796574511.3448186,
           "price": 799.13
         }
       ],
