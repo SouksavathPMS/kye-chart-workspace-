@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-12T14:39:23.963Z",
+  "exportedAt": "2026-12-12T14:40:20.475Z",
   "version": 2,
   "charts": [
     {
       "symbol": "ZECUSDT",
-      "interval": "30m"
+      "interval": "5m"
     },
     {
       "symbol": "SOLUSDT",
@@ -54,9 +54,9 @@
     "grade": "A+",
     "balance": 666.5,
     "riskPct": 5,
-    "entry": 835.18,
-    "stopLoss": 842.86,
-    "takeProfit": 799.13,
+    "entry": 739.62,
+    "stopLoss": 746.28,
+    "takeProfit": 702.73,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -355,6 +355,34 @@
         {
           "time": 1796574511.3448186,
           "price": 799.13
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "15d3e856-9886-41f6-ae0a-6be7070037e6",
+      "symbol": "ZECUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1797086065.748789,
+          "price": 739.62
+        },
+        {
+          "time": 1797113858.7971177,
+          "price": 746.28
+        },
+        {
+          "time": 1797113858.7971177,
+          "price": 702.73
         }
       ],
       "style": {
