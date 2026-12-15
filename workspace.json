@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:24:38.316Z",
+  "exportedAt": "2026-12-15T14:25:43.397Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
-      "interval": "1d"
+      "symbol": "ZECUSDT",
+      "interval": "4h"
     },
     {
       "symbol": "SOLUSDT",
@@ -54,9 +54,9 @@
     "grade": "A+",
     "balance": 666.5,
     "riskPct": 5,
-    "entry": 739.62,
-    "stopLoss": 749.57,
-    "takeProfit": 702.73,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -210,186 +210,6 @@
           0.886,
           1
         ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "ada70d1a-b521-4400-8212-35c658c242b8",
-      "symbol": "ZECUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1796439678.2430704,
-          "price": 850.949889123
-        },
-        {
-          "time": 1796623177.1602373,
-          "price": 878.0816970896187
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "1981ba2c-60dd-49ca-b83f-6d10b6f7ec39",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796582900.952403,
-          "price": 742.116449366
-        },
-        {
-          "time": 1796502936.5359154,
-          "price": 868.080045425
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "96e0e8db-f8f5-4727-ba98-e8990230ca15",
-      "symbol": "ZECUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1796566582.17676,
-          "price": 821.286481854
-        },
-        {
-          "time": 1796568940.229271,
-          "price": 821.286481854
-        }
-      ],
-      "style": {
-        "color": "#ffffff",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "b62d3483-ff22-49c9-a425-6c3f3f00493d",
-      "symbol": "ZECUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796567632.960255,
-          "price": 854.4196790372953
-        },
-        {
-          "time": 1796572693.4389546,
-          "price": 815.6376142937082
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "5d4cd054-0d50-4b03-a7cc-1400e59b8ed1",
-      "symbol": "ZECUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1796573311.3448186,
-          "price": 835.18
-        },
-        {
-          "time": 1796574511.3448186,
-          "price": 842.86
-        },
-        {
-          "time": 1796574511.3448186,
-          "price": 799.13
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "15d3e856-9886-41f6-ae0a-6be7070037e6",
-      "symbol": "ZECUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1797086065.748789,
-          "price": 739.62
-        },
-        {
-          "time": 1797113858.7971177,
-          "price": 749.57
-        },
-        {
-          "time": 1797113858.7971177,
-          "price": 702.73
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
