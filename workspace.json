@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:35:37.360Z",
+  "exportedAt": "2026-12-15T14:36:40.418Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "HYPEUSDT",
-      "interval": "4h"
+      "symbol": "SOLUSDT",
+      "interval": "1h"
     },
     {
       "symbol": "SOLUSDT",
