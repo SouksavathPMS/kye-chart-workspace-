@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:47:14.235Z",
+  "exportedAt": "2026-12-15T14:49:02.357Z",
   "version": 2,
   "charts": [
     {
@@ -541,6 +541,14 @@
   },
   "alertLog": [
     {
+      "at": 1797346132354,
+      "symbol": "XAUUSDT",
+      "kind": "sl",
+      "price": 3698,
+      "side": "short",
+      "r": -1
+    },
+    {
       "at": 1797345910052,
       "symbol": "XAUUSDT",
       "kind": "fill",
@@ -676,13 +684,6 @@
     },
     {
       "at": 1796148489884,
-      "symbol": "SUIUSDT",
-      "kind": "fill",
-      "price": 0.6795,
-      "side": "short"
-    },
-    {
-      "at": 1796136659973,
       "symbol": "SUIUSDT",
       "kind": "fill",
       "price": 0.6795,
