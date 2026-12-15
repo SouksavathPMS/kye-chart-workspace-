@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:34:07.548Z",
+  "exportedAt": "2026-12-15T14:35:06.667Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BNBUSDT",
-      "interval": "5m"
+      "interval": "1d"
     },
     {
       "symbol": "SOLUSDT",
@@ -276,6 +276,30 @@
       },
       "text": "",
       "locked": true,
+      "role": null
+    },
+    {
+      "id": "9ab61466-d949-4e71-abe1-81076e24057d",
+      "symbol": "BNBUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797292292.927741,
+          "price": 436.427169761
+        },
+        {
+          "time": 1797341152.4804683,
+          "price": 436.427169761
+        }
+      ],
+      "style": {
+        "color": "#ffffff",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
       "role": null
     }
   ],
