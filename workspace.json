@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:31:37.083Z",
+  "exportedAt": "2026-12-15T14:32:12.565Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "1d"
+      "interval": "4h"
     },
     {
       "symbol": "SOLUSDT",
@@ -251,6 +251,30 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "40051519-b716-488f-8580-b30067f12300",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1791488691.7222264,
+          "price": 1.16661652823
+        },
+        {
+          "time": 1798323915.4690707,
+          "price": 0.476953135778
+        }
+      ],
+      "style": {
+        "color": "#ffffff",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
