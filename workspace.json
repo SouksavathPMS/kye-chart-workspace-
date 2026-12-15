@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:56:40.418Z",
+  "exportedAt": "2026-12-15T15:00:03.850Z",
   "version": 2,
   "charts": [
     {
       "symbol": "XAUUSDT",
-      "interval": "5m",
+      "interval": "1m",
       "orderFlow": true
     },
     {
@@ -464,7 +464,7 @@
     "shown": true
   },
   "orderFlowParts": {
-    "footprints": false,
+    "footprints": true,
     "imbalances": true,
     "bigTrades": true,
     "deltaStrip": true,
