@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:39:25.125Z",
+  "exportedAt": "2026-12-15T14:41:00.712Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -297,6 +297,30 @@
         "width": 1,
         "dash": "dashed",
         "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "25941522-1a7c-40e9-a557-e69eb80fd8bf",
+      "symbol": "BNBUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797339092.3925395,
+          "price": 434.13187686824557
+        },
+        {
+          "time": 1797354491.2494755,
+          "price": 433.18509025063236
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
