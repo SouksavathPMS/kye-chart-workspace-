@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:51:54.184Z",
+  "exportedAt": "2026-12-15T14:54:18.800Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BNBUSDT",
-      "interval": "1m"
+      "symbol": "BTCUSDT",
+      "interval": "15m"
     },
     {
       "symbol": "XAUUSDT",
@@ -55,9 +55,9 @@
     "grade": "B",
     "balance": 563,
     "riskPct": 2,
-    "entry": 3709.8,
-    "stopLoss": 3719.1,
-    "takeProfit": 3683.2,
+    "entry": 3709.9,
+    "stopLoss": 3719.5,
+    "takeProfit": 3664.5,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -307,7 +307,7 @@
         "width": 1,
         "dash": "dotted",
         "opacity": 0.7,
-        "fillOpacity": 0.11,
+        "fillOpacity": 0.2,
         "showBorder": true,
         "showEntryBand": true,
         "showGoldenZone": true,
@@ -323,7 +323,7 @@
         ]
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -332,23 +332,23 @@
       "kind": "short",
       "points": [
         {
-          "time": 1797346260,
-          "price": 3709.8
+          "time": 1797346216.6383579,
+          "price": 3709.9
         },
         {
-          "time": 1797351529.4847672,
-          "price": 3719.1
+          "time": 1797363193.2346373,
+          "price": 3719.5
         },
         {
-          "time": 1797351529.4847672,
-          "price": 3683.2
+          "time": 1797363193.2346373,
+          "price": 3664.5
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid",
-        "fillOpacity": 0.11
+        "fillOpacity": 0.09
       },
       "text": "",
       "locked": false,
@@ -373,7 +373,7 @@
       "width": 1,
       "dash": "dotted",
       "opacity": 0.7,
-      "fillOpacity": 0.11,
+      "fillOpacity": 0.2,
       "showBorder": true,
       "showEntryBand": true,
       "showGoldenZone": true,
@@ -399,7 +399,7 @@
       "color": "#d1d4dc",
       "width": 1,
       "dash": "solid",
-      "fillOpacity": 0.11
+      "fillOpacity": 0.09
     },
     "tpl:bos": {
       "color": "#d1d4dc",
