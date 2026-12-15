@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:38:24.234Z",
+  "exportedAt": "2026-12-15T14:38:52.499Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -56,7 +56,7 @@
     "balance": 580,
     "riskPct": 2,
     "entry": null,
-    "stopLoss": 3719.6,
+    "stopLoss": null,
     "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
