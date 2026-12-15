@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:46:23.555Z",
+  "exportedAt": "2026-12-15T14:47:14.235Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "XAUUSDT",
-      "interval": "15m"
+      "interval": "1m"
     },
     {
       "symbol": "XRPUSDT",
