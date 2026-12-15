@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:44:16.347Z",
+  "exportedAt": "2026-12-15T14:45:20.055Z",
   "version": 2,
   "charts": [
     {
@@ -57,7 +57,7 @@
     "riskPct": 2,
     "entry": 3690.4,
     "stopLoss": 3698,
-    "takeProfit": null,
+    "takeProfit": 3675.2,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -373,6 +373,34 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "748c4358-9242-4d41-b07b-0d579ec41dfa",
+      "symbol": "XAUUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1797345900,
+          "price": 3690.4
+        },
+        {
+          "time": 1797347100,
+          "price": 3698
+        },
+        {
+          "time": 1797347100,
+          "price": 3675.2
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -513,6 +541,13 @@
   },
   "alertLog": [
     {
+      "at": 1797345910052,
+      "symbol": "XAUUSDT",
+      "kind": "fill",
+      "price": 3690.4,
+      "side": "short"
+    },
+    {
       "at": 1796574159657,
       "symbol": "ZECUSDT",
       "kind": "sl",
@@ -651,14 +686,6 @@
       "symbol": "SUIUSDT",
       "kind": "fill",
       "price": 0.6795,
-      "side": "short"
-    },
-    {
-      "at": 1796136519981,
-      "symbol": "SUIUSDT",
-      "kind": "sl",
-      "price": 0.6805,
-      "r": -1,
       "side": "short"
     }
   ],
