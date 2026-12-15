@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:49:36.117Z",
+  "exportedAt": "2026-12-15T14:49:54.740Z",
   "version": 2,
   "charts": [
     {
@@ -217,44 +217,6 @@
       "role": null
     },
     {
-      "id": "43b2183b-1580-4c48-b093-2b1413c90114",
-      "symbol": "XAUUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1797339923.367569,
-          "price": 3717.8536807921814
-        },
-        {
-          "time": 1797368557.3334055,
-          "price": 3677.565507069882
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.11,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "40051519-b716-488f-8580-b30067f12300",
       "symbol": "SUIUSDT",
       "kind": "trendline",
@@ -321,6 +283,44 @@
         "width": 1,
         "dash": "solid",
         "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "43b2183b-1580-4c48-b093-2b1413c90114",
+      "symbol": "XAUUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1797339923.367569,
+          "price": 3717.8536807921814
+        },
+        {
+          "time": 1797368557.3334055,
+          "price": 3677.565507069882
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.11,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
