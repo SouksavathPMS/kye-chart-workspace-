@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:49:02.357Z",
+  "exportedAt": "2026-12-15T14:49:36.117Z",
   "version": 2,
   "charts": [
     {
@@ -53,11 +53,11 @@
   "showSpikes": false,
   "calculator": {
     "grade": "B",
-    "balance": 580,
+    "balance": 563,
     "riskPct": 2,
-    "entry": 3690.4,
-    "stopLoss": 3698,
-    "takeProfit": 3600.1,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -314,82 +314,6 @@
         {
           "time": 1797354491.2494755,
           "price": 433.18509025063236
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "d397d257-7bb8-4638-a6ff-2104f32d4326",
-      "symbol": "XAUUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1797344853.7095218,
-          "price": 3684.67869232
-        },
-        {
-          "time": 1797346915.7916982,
-          "price": 3684.67869232
-        }
-      ],
-      "style": {
-        "color": "#ffffff",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "c642aa5f-e4d3-4fec-ac23-6df344bc31e9",
-      "symbol": "XAUUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797345362.3326573,
-          "price": 3691.81158266
-        },
-        {
-          "time": 1797347958.1123238,
-          "price": 3689.6092599675676
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "748c4358-9242-4d41-b07b-0d579ec41dfa",
-      "symbol": "XAUUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1797345900,
-          "price": 3690.4
-        },
-        {
-          "time": 1797481162.5,
-          "price": 3698
-        },
-        {
-          "time": 1797481162.5,
-          "price": 3600.1
         }
       ],
       "style": {
