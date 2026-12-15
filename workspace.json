@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:50:40.836Z",
+  "exportedAt": "2026-12-15T14:51:54.184Z",
   "version": 2,
   "charts": [
     {
@@ -56,8 +56,8 @@
     "balance": 563,
     "riskPct": 2,
     "entry": 3709.8,
-    "stopLoss": 3719,
-    "takeProfit": null,
+    "stopLoss": 3719.1,
+    "takeProfit": 3683.2,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -325,6 +325,34 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "34d58466-e73e-420f-b45f-643236f2bd8c",
+      "symbol": "XAUUSDT",
+      "kind": "short",
+      "points": [
+        {
+          "time": 1797346260,
+          "price": 3709.8
+        },
+        {
+          "time": 1797351529.4847672,
+          "price": 3719.1
+        },
+        {
+          "time": 1797351529.4847672,
+          "price": 3683.2
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -465,6 +493,13 @@
   },
   "alertLog": [
     {
+      "at": 1797346292306,
+      "symbol": "XAUUSDT",
+      "kind": "fill",
+      "price": 3709.8,
+      "side": "short"
+    },
+    {
       "at": 1797346132354,
       "symbol": "XAUUSDT",
       "kind": "sl",
@@ -601,13 +636,6 @@
     },
     {
       "at": 1796148495874,
-      "symbol": "SUIUSDT",
-      "kind": "fill",
-      "price": 0.6795,
-      "side": "short"
-    },
-    {
-      "at": 1796148489884,
       "symbol": "SUIUSDT",
       "kind": "fill",
       "price": 0.6795,
