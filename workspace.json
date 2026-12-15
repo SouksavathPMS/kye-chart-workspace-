@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:37:27.326Z",
+  "exportedAt": "2026-12-15T14:38:06.801Z",
   "version": 2,
   "charts": [
     {
@@ -8,8 +8,8 @@
       "interval": "5m"
     },
     {
-      "symbol": "SOLUSDT",
-      "interval": "15m"
+      "symbol": "XAUUSDT",
+      "interval": "5m"
     },
     {
       "symbol": "XRPUSDT",
@@ -20,8 +20,8 @@
       "interval": "5m"
     }
   ],
-  "layout": "1",
-  "activeChart": 0,
+  "layout": "2-side",
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
