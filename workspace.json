@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T14:45:38.487Z",
+  "exportedAt": "2026-12-15T14:46:23.555Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "XAUUSDT",
-      "interval": "5m"
+      "interval": "15m"
     },
     {
       "symbol": "XRPUSDT",
@@ -57,7 +57,7 @@
     "riskPct": 2,
     "entry": 3690.4,
     "stopLoss": 3698,
-    "takeProfit": 3675.2,
+    "takeProfit": 3600.1,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -384,12 +384,12 @@
           "price": 3690.4
         },
         {
-          "time": 1797347100,
+          "time": 1797481162.5,
           "price": 3698
         },
         {
-          "time": 1797347100,
-          "price": 3675.2
+          "time": 1797481162.5,
+          "price": 3600.1
         }
       ],
       "style": {
