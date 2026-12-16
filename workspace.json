@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-16T14:17:18.783Z",
+  "exportedAt": "2026-12-16T14:18:10.942Z",
   "version": 2,
   "charts": [
     {
       "symbol": "BTCUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "SUIUSDT",
@@ -70,12 +70,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1669356620.087794,
-          "price": 15631.07483
+          "time": 1673027945.087794,
+          "price": 16928.4092675
         },
         {
-          "time": 1823013155.6986852,
-          "price": 125945.25130210166
+          "time": 1826684480.6986852,
+          "price": 127242.58574
         }
       ],
       "style": {
@@ -373,7 +373,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator",
     "width": 373
   },
