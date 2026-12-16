@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-16T14:21:44.434Z",
+  "exportedAt": "2026-12-16T14:23:23.234Z",
   "version": 2,
   "charts": [
     {
@@ -348,6 +348,30 @@
         {
           "time": 1797461194.7781608,
           "price": 0.5135777395
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "14b18d60-b60e-4f29-93e9-824eeec06c20",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797325256.258712,
+          "price": 0.529745486204
+        },
+        {
+          "time": 1797499185.4375997,
+          "price": 0.529745486204
         }
       ],
       "style": {
