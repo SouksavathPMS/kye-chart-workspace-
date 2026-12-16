@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-15T17:54:44.074Z",
+  "exportedAt": "2026-12-16T01:18:44.979Z",
   "version": 2,
   "charts": [
     {
@@ -521,8 +521,8 @@
       "symbol": "XAUUSDT",
       "kind": "sl",
       "price": 3720,
-      "side": "short",
-      "r": -1
+      "r": -1,
+      "side": "short"
     },
     {
       "at": 1797346292306,
