@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-16T01:18:44.979Z",
+  "exportedAt": "2026-12-16T14:17:18.783Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "XAUUSDT",
-      "interval": "5m"
+      "symbol": "BTCUSDT",
+      "interval": "1h"
     },
     {
-      "symbol": "BTCUSDT",
-      "interval": "15m"
+      "symbol": "SUIUSDT",
+      "interval": "1h"
     },
     {
       "symbol": "XRPUSDT",
@@ -20,8 +20,8 @@
       "interval": "5m"
     }
   ],
-  "layout": "1",
-  "activeChart": 0,
+  "layout": "2-side",
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -55,9 +55,9 @@
     "grade": "B",
     "balance": 563,
     "riskPct": 2,
-    "entry": 3709.7,
-    "stopLoss": 3720,
-    "takeProfit": 3663,
+    "entry": null,
+    "stopLoss": null,
+    "takeProfit": null,
     "leverage": 10,
     "feePct": 0.05,
     "maintenancePct": 0.4
@@ -276,96 +276,6 @@
         {
           "time": 1797354491.2494755,
           "price": 433.18509025063236
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "43b2183b-1580-4c48-b093-2b1413c90114",
-      "symbol": "XAUUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1797339923.367569,
-          "price": 3717.8536807921814
-        },
-        {
-          "time": 1797368557.3334055,
-          "price": 3677.565507069882
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.2,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "34d58466-e73e-420f-b45f-643236f2bd8c",
-      "symbol": "XAUUSDT",
-      "kind": "short",
-      "points": [
-        {
-          "time": 1797346127.8206239,
-          "price": 3709.7
-        },
-        {
-          "time": 1797364066.2109375,
-          "price": 3720
-        },
-        {
-          "time": 1797364066.2109375,
-          "price": 3663
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.09
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "afe812ae-85db-4c8f-b59d-0706b0779401",
-      "symbol": "XAUUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797343734.7663877,
-          "price": 3685.6739859751156
-        },
-        {
-          "time": 1797362984.55223,
-          "price": 3678.3013044968284
         }
       ],
       "style": {
