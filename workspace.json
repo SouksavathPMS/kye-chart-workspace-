@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-16T14:34:59.531Z",
+  "exportedAt": "2026-12-16T14:35:13.019Z",
   "version": 2,
   "charts": [
     {
@@ -217,30 +217,6 @@
       "role": null
     },
     {
-      "id": "40051519-b716-488f-8580-b30067f12300",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1791488691.7222264,
-          "price": 1.16661652823
-        },
-        {
-          "time": 1798323915.4690707,
-          "price": 0.476953135778
-        }
-      ],
-      "style": {
-        "color": "#ffffff",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
       "id": "9ab61466-d949-4e71-abe1-81076e24057d",
       "symbol": "BNBUSDT",
       "kind": "trendline",
@@ -286,6 +262,30 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "40051519-b716-488f-8580-b30067f12300",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1791488691.7222264,
+          "price": 1.16661652823
+        },
+        {
+          "time": 1798323915.4690707,
+          "price": 0.476953135778
+        }
+      ],
+      "style": {
+        "color": "#ffffff",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": true,
       "role": null
     },
     {
