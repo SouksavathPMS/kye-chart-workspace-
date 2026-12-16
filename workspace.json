@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-16T14:21:00.746Z",
+  "exportedAt": "2026-12-16T14:21:44.434Z",
   "version": 2,
   "charts": [
     {
@@ -311,11 +311,59 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "3bbed0f3-7d9e-4872-82a0-5c1074b1120f",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797332220.9399035,
+          "price": 0.5633256081528828
+        },
+        {
+          "time": 1797447899.759352,
+          "price": 0.5188654009866351
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "1adf0340-5386-40d4-b2cd-c11f5b56cfea",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797299335.0193527,
+          "price": 0.536927497181
+        },
+        {
+          "time": 1797461194.7781608,
+          "price": 0.5135777395
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#ffffff",
+      "color": "#f5b041",
       "width": 1,
       "dash": "dashed",
       "opacity": 0.66
