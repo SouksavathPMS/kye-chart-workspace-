@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-17T14:16:33.816Z",
+  "exportedAt": "2026-12-17T14:18:49.079Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "15m"
+      "interval": "30m"
     },
     {
       "symbol": "XRPUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -342,11 +342,11 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1797327199.0732026,
+          "time": 1797327055.2614527,
           "price": 0.539389289403
         },
         {
-          "time": 1797566808.984375,
+          "time": 1797566665.172625,
           "price": 0.539389289403
         }
       ],
@@ -445,11 +445,83 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "0bcceb14-acba-4275-ba70-125226d49668",
+      "symbol": "BTCUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797338999.0255592,
+          "price": 45697.35880847362
+        },
+        {
+          "time": 1797783406.0050154,
+          "price": 46182.45915193024
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "2844395b-07a5-42c1-ab51-1f031d0a6279",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797338893.0995615,
+          "price": 0.550612280977
+        },
+        {
+          "time": 1797630743.6458457,
+          "price": 0.5555839769140498
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "ed71796f-2101-45fb-98d4-22ed9dd7d348",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797490120.5962539,
+          "price": 0.5488163801999029
+        },
+        {
+          "time": 1797598098.8455284,
+          "price": 0.5488163801999029
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 1
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#f5b041",
+      "color": "#d1d4dc",
       "width": 1,
       "dash": "solid",
       "opacity": 1
