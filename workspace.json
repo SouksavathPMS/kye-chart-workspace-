@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-17T14:24:16.569Z",
+  "exportedAt": "2026-12-17T14:24:41.631Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "30m"
+      "interval": "1h"
     },
     {
       "symbol": "XRPUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -516,6 +516,30 @@
       },
       "text": "",
       "locked": true,
+      "role": null
+    },
+    {
+      "id": "57366ece-d7b5-4156-9588-5c049fd93cf0",
+      "symbol": "BTCUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797314233.5575094,
+          "price": 43582.9222468
+        },
+        {
+          "time": 1797608968.7549589,
+          "price": 44147.70698699013
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
       "role": null
     }
   ],
