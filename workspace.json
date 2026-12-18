@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-18T15:07:28.380Z",
+  "exportedAt": "2026-12-18T17:05:21.856Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "15m"
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "15m"
+      "interval": "30m"
     },
     {
       "symbol": "XRPUSDT",
@@ -270,12 +270,12 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1797338999.0255592,
-          "price": 45697.35880847362
+          "time": 1797335209.7851462,
+          "price": 45820.0129731
         },
         {
-          "time": 1797783406.0050154,
-          "price": 46182.45915193024
+          "time": 1797779616.7646024,
+          "price": 46305.1133166
         }
       ],
       "style": {
