@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-17T14:24:41.631Z",
+  "exportedAt": "2026-12-18T13:57:08.129Z",
   "version": 2,
   "charts": [
     {
@@ -21,14 +21,14 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
       "x": 0.4715441342280756
     },
     "2-side": {
-      "x": 0.5582684338681514
+      "x": 0.5243907657722966
     }
   },
   "timeZone": "Asia/Vientiane",
@@ -528,8 +528,8 @@
           "price": 43582.9222468
         },
         {
-          "time": 1797608968.7549589,
-          "price": 44147.70698699013
+          "time": 1797666608.380692,
+          "price": 44098.35653117882
         }
       ],
       "style": {
