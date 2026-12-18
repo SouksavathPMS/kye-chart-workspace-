@@ -1,15 +1,15 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-18T14:51:11.816Z",
+  "exportedAt": "2026-12-18T14:55:28.745Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "30m"
+      "interval": "15m"
     },
     {
       "symbol": "XRPUSDT",
