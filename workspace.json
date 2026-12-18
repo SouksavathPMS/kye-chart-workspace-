@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-18T14:55:28.745Z",
+  "exportedAt": "2026-12-18T15:07:28.380Z",
   "version": 2,
   "charts": [
     {
@@ -265,6 +265,54 @@
       "role": null
     },
     {
+      "id": "0bcceb14-acba-4275-ba70-125226d49668",
+      "symbol": "BTCUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797338999.0255592,
+          "price": 45697.35880847362
+        },
+        {
+          "time": 1797783406.0050154,
+          "price": 46182.45915193024
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "57366ece-d7b5-4156-9588-5c049fd93cf0",
+      "symbol": "BTCUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797314233.5575094,
+          "price": 43582.9222468
+        },
+        {
+          "time": 1797666608.380692,
+          "price": 44098.35653117882
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
       "id": "40051519-b716-488f-8580-b30067f12300",
       "symbol": "SUIUSDT",
       "kind": "trendline",
@@ -419,7 +467,7 @@
         "fillOpacity": 0.11
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -434,30 +482,6 @@
         {
           "time": 1797977833.5132525,
           "price": 0.615400971188
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "0bcceb14-acba-4275-ba70-125226d49668",
-      "symbol": "BTCUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797338999.0255592,
-          "price": 45697.35880847362
-        },
-        {
-          "time": 1797783406.0050154,
-          "price": 46182.45915193024
         }
       ],
       "style": {
@@ -516,30 +540,6 @@
       },
       "text": "",
       "locked": true,
-      "role": null
-    },
-    {
-      "id": "57366ece-d7b5-4156-9588-5c049fd93cf0",
-      "symbol": "BTCUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797314233.5575094,
-          "price": 43582.9222468
-        },
-        {
-          "time": 1797666608.380692,
-          "price": 44098.35653117882
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
       "role": null
     },
     {
