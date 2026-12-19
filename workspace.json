@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-19T04:34:52.155Z",
+  "exportedAt": "2026-12-19T04:35:10.950Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "4h"
+      "interval": "2h"
     },
     {
       "symbol": "XRPUSDT",
@@ -252,54 +252,6 @@
         {
           "time": 1797354491.2494755,
           "price": 433.18509025063236
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "0bcceb14-acba-4275-ba70-125226d49668",
-      "symbol": "BTCUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797335209.7851462,
-          "price": 45820.0129731
-        },
-        {
-          "time": 1797779616.7646024,
-          "price": 46305.1133166
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "57366ece-d7b5-4156-9588-5c049fd93cf0",
-      "symbol": "BTCUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797314233.5575094,
-          "price": 43582.9222468
-        },
-        {
-          "time": 1797666608.380692,
-          "price": 44098.35653117882
         }
       ],
       "style": {
@@ -669,8 +621,8 @@
       "circle",
       "trendline"
     ],
-    "x": 0.026748971193415638,
-    "y": 0.1970260223048327,
+    "x": 0.5076754385964912,
+    "y": 0.1027542372881356,
     "vertical": true,
     "shown": true
   },
