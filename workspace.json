@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:48:13.014Z",
+  "exportedAt": "2026-12-20T16:49:25.835Z",
   "version": 2,
   "charts": [
     {
@@ -585,7 +585,7 @@
   },
   "volumeProfile": {
     "enabled": true,
-    "rows": 48,
+    "rows": 200,
     "valueAreaPct": 70,
     "widthPct": 22,
     "placement": "right",
