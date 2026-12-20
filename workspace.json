@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:42:56.266Z",
+  "exportedAt": "2026-12-20T16:44:52.146Z",
   "version": 2,
   "charts": [
     {
@@ -504,6 +504,14 @@
       "width": 1,
       "dash": "solid",
       "fillOpacity": 0.05
+    },
+    "vprange": {
+      "color": "#d1d4dc",
+      "width": 1,
+      "dash": "solid",
+      "opacity": 1,
+      "showLabel": true,
+      "extendRight": false
     }
   },
   "magnet": false,
@@ -538,12 +546,13 @@
       "brush",
       "fib",
       "circle",
-      "trendline"
+      "trendline",
+      "vprange"
     ],
-    "x": 0.9907407407407407,
-    "y": 0.4872372372372372,
+    "x": 0.933240611961057,
+    "y": 0.08922558922558922,
     "vertical": true,
-    "shown": false
+    "shown": true
   },
   "orderFlowParts": {
     "footprints": false,
