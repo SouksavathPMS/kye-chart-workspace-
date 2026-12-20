@@ -1,10 +1,10 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:47:31.219Z",
+  "exportedAt": "2026-12-20T14:49:32.621Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BTCUSDT",
+      "symbol": "XAUUSDT",
       "interval": "1h"
     },
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
