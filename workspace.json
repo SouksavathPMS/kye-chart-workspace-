@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:42:01.160Z",
+  "exportedAt": "2026-12-20T16:42:37.870Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m",
+      "interval": "1h",
       "orderFlow": true
     },
     {
@@ -50,7 +50,7 @@
     "BTCUSDT",
     "BNBUSDT"
   ],
-  "showAutoLevels": false,
+  "showAutoLevels": true,
   "showSpikes": false,
   "calculator": {
     "grade": "B",
