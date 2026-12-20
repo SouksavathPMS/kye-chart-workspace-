@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:45:27.991Z",
+  "exportedAt": "2026-12-20T14:46:02.997Z",
   "version": 2,
   "charts": [
     {
@@ -410,6 +410,30 @@
         "dash": "solid"
       },
       "text": "This have to hold 🫡🎯",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "da51a38e-5b7a-4797-b43f-0077672748f4",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797769916.1291034,
+          "price": 0.606756958436
+        },
+        {
+          "time": 1797848052.3894832,
+          "price": 0.606756958436
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 1
+      },
+      "text": "Break this or CHOC",
       "locked": false,
       "role": null
     }
