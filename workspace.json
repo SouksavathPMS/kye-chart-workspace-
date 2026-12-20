@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:52:13.957Z",
+  "exportedAt": "2026-12-20T16:52:28.282Z",
   "version": 2,
   "charts": [
     {
@@ -436,32 +436,6 @@
       "text": "Break this or CHOC for bullish",
       "locked": false,
       "role": null
-    },
-    {
-      "id": "52008ed2-5f4d-430e-a1bb-4671cd2882ef",
-      "symbol": "SUIUSDT",
-      "kind": "vprange",
-      "points": [
-        {
-          "time": 1797440822.3489783,
-          "price": 0.510978061241
-        },
-        {
-          "time": 1797784652.1252728,
-          "price": 0.623521102536
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "opacity": 1,
-        "showLabel": true,
-        "extendRight": false
-      },
-      "text": "",
-      "locked": false,
-      "role": null
     }
   ],
   "drawingStyles": {
@@ -610,7 +584,7 @@
     "ny": false
   },
   "volumeProfile": {
-    "enabled": false,
+    "enabled": true,
     "rows": 200,
     "valueAreaPct": 70,
     "widthPct": 22,
