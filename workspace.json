@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:41:41.971Z",
+  "exportedAt": "2026-12-20T16:41:53.160Z",
   "version": 2,
   "charts": [
     {
@@ -574,6 +574,19 @@
     "asia": false,
     "london": false,
     "ny": false
+  },
+  "volumeProfile": {
+    "enabled": false,
+    "rows": 48,
+    "valueAreaPct": 70,
+    "widthPct": 22,
+    "placement": "right",
+    "mode": "upDown",
+    "showPoc": true,
+    "showVa": true,
+    "showLabels": true,
+    "pocColor": "#f5c542",
+    "vaColor": "#2962ff"
   },
   "alertLog": [
     {
