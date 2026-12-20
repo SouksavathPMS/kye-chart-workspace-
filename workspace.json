@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:24:49.457Z",
+  "exportedAt": "2026-12-20T14:25:13.935Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "SUIUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "XRPUSDT",
@@ -372,44 +372,6 @@
         {
           "time": 1798114080.6459699,
           "price": 42502.47311363017
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.09,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "f39e88ed-b0e2-44ad-b255-5fca1353623e",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1796156629.0402277,
-          "price": 0.689040168126
-        },
-        {
-          "time": 1798993196.560099,
-          "price": 0.495876822623
         }
       ],
       "style": {
