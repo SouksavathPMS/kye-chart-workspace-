@@ -1,11 +1,12 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:39:58.677Z",
+  "exportedAt": "2026-12-20T16:41:17.774Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m"
+      "interval": "30m",
+      "orderFlow": true
     },
     {
       "symbol": "SUIUSDT",
@@ -522,7 +523,7 @@
     }
   ],
   "panel": {
-    "open": false,
+    "open": true,
     "tab": "calculator",
     "width": 373
   },
