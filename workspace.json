@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:41:11.593Z",
+  "exportedAt": "2026-12-20T14:41:29.289Z",
   "version": 2,
   "charts": [
     {
@@ -389,7 +389,7 @@
         "width": 1,
         "dash": "solid"
       },
-      "text": "Liquidity",
+      "text": "Liquidity (If this break trend is changing)",
       "locked": false,
       "role": null,
       "templateId": "liquidity"
