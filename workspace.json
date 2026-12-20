@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T17:03:38.129Z",
+  "exportedAt": "2026-12-20T17:05:07.900Z",
   "version": 2,
   "charts": [
     {
@@ -49,7 +49,7 @@
     "BTCUSDT",
     "BNBUSDT"
   ],
-  "showAutoLevels": false,
+  "showAutoLevels": true,
   "showSpikes": false,
   "calculator": {
     "grade": "B",
@@ -597,158 +597,7 @@
     "pocColor": "#ef5350",
     "vaColor": "#2962ff"
   },
-  "alertLog": [
-    {
-      "at": 1797357274072,
-      "symbol": "XAUUSDT",
-      "kind": "sl",
-      "price": 3720,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1797346292306,
-      "symbol": "XAUUSDT",
-      "kind": "fill",
-      "price": 3709.8,
-      "side": "short"
-    },
-    {
-      "at": 1797346132354,
-      "symbol": "XAUUSDT",
-      "kind": "sl",
-      "price": 3698,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1797345910052,
-      "symbol": "XAUUSDT",
-      "kind": "fill",
-      "price": 3690.4,
-      "side": "short"
-    },
-    {
-      "at": 1796574159657,
-      "symbol": "ZECUSDT",
-      "kind": "sl",
-      "price": 842.86,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1796573804261,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 835.18,
-      "side": "short"
-    },
-    {
-      "at": 1796566781114,
-      "symbol": "ZECUSDT",
-      "kind": "sl",
-      "price": 834.04,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1796566607219,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 824.76,
-      "side": "short"
-    },
-    {
-      "at": 1796566333678,
-      "symbol": "ZECUSDT",
-      "kind": "sl",
-      "price": 831.3,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1796566144768,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 829.66,
-      "side": "short"
-    },
-    {
-      "at": 1796565898431,
-      "symbol": "ZECUSDT",
-      "kind": "sl",
-      "price": 819.35,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1796565511069,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 811.49,
-      "side": "short"
-    },
-    {
-      "at": 1796546306955,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 812.85,
-      "side": "long"
-    },
-    {
-      "at": 1796545023390,
-      "symbol": "ZECUSDT",
-      "kind": "sl",
-      "price": 806.84,
-      "r": -1,
-      "side": "long"
-    },
-    {
-      "at": 1796543241705,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 819.43,
-      "side": "long"
-    },
-    {
-      "at": 1796477608117,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 760.41,
-      "side": "long"
-    },
-    {
-      "at": 1796474950249,
-      "symbol": "ZECUSDT",
-      "kind": "sl",
-      "price": 764.88,
-      "r": -1,
-      "side": "long"
-    },
-    {
-      "at": 1796472253433,
-      "symbol": "ZECUSDT",
-      "kind": "fill",
-      "price": 803,
-      "side": "long"
-    },
-    {
-      "at": 1796150745086,
-      "symbol": "SUIUSDT",
-      "kind": "sl",
-      "price": 0.6868,
-      "r": -1,
-      "side": "short"
-    },
-    {
-      "at": 1796150745083,
-      "symbol": "SUIUSDT",
-      "kind": "sl",
-      "price": 0.6867,
-      "r": -1,
-      "side": "short"
-    }
-  ],
+  "alertLog": [],
   "chartSettings": {
     "verticalGrid": false,
     "horizontalGrid": false,
