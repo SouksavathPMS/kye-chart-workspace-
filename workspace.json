@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T05:28:27.252Z",
+  "exportedAt": "2026-12-20T14:05:01.908Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -659,8 +659,8 @@
       "circle",
       "trendline"
     ],
-    "x": 0.5076754385964912,
-    "y": 0.1027542372881356,
+    "x": 0.5077262693156733,
+    "y": 0.9723502304147466,
     "vertical": true,
     "shown": true
   },
