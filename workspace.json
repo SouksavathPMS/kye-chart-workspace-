@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:35:06.670Z",
+  "exportedAt": "2026-12-20T14:36:10.841Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "SUIUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "XRPUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-stack",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -337,27 +337,41 @@
       "role": null
     },
     {
-      "id": "50343b57-e319-419d-94e3-722b686030f0",
+      "id": "bb4b5fcc-8ff7-4b94-b282-b6408b6600b8",
       "symbol": "SUIUSDT",
-      "kind": "rect",
+      "kind": "fib",
       "points": [
         {
-          "time": 1796968030.3929615,
-          "price": 0.582587211679
+          "time": 1797853895.6234791,
+          "price": 0.5566581302576772
         },
         {
-          "time": 1797974702.186889,
-          "price": 0.59271182725
+          "time": 1797622168.4404225,
+          "price": 0.6245623320606012
         }
       ],
       "style": {
         "color": "#d1d4dc",
         "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.09,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
-      "locked": true,
+      "locked": false,
       "role": null
     }
   ],
@@ -450,7 +464,7 @@
     "width": 373
   },
   "stayInDrawingMode": false,
-  "toolbarSize": "large",
+  "toolbarSize": "normal",
   "quickBar": {
     "items": [
       "hline",
@@ -466,7 +480,7 @@
     "x": 0.9907407407407407,
     "y": 0.4872372372372372,
     "vertical": true,
-    "shown": true
+    "shown": false
   },
   "orderFlowParts": {
     "footprints": false,
