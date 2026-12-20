@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:46:59.189Z",
+  "exportedAt": "2026-12-20T14:47:11.067Z",
   "version": 2,
   "charts": [
     {
@@ -433,7 +433,7 @@
         "dash": "solid",
         "fillOpacity": 0.11
       },
-      "text": "Break this or CHOC",
+      "text": "Break this or CHOC for bullish",
       "locked": false,
       "role": null
     }
