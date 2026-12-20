@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T16:44:52.146Z",
+  "exportedAt": "2026-12-20T16:46:39.426Z",
   "version": 2,
   "charts": [
     {
@@ -592,6 +592,7 @@
     "mode": "upDown",
     "showPoc": true,
     "showVa": true,
+    "showDevPoc": false,
     "showLabels": true,
     "pocColor": "#f5c542",
     "vaColor": "#2962ff"
