@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-20T14:41:01.152Z",
+  "exportedAt": "2026-12-20T14:41:11.593Z",
   "version": 2,
   "charts": [
     {
@@ -373,6 +373,26 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "3985d72f-6f66-4742-8879-feb93afc9431",
+      "symbol": "SUIUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1797599588.0940216,
+          "price": 0.5554816799848528
+        }
+      ],
+      "style": {
+        "color": "#ef5350",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "Liquidity",
+      "locked": false,
+      "role": null,
+      "templateId": "liquidity"
     }
   ],
   "drawingStyles": {
