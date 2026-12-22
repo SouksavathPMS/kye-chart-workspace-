@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-22T14:02:37.066Z",
+  "exportedAt": "2026-12-22T14:04:34.154Z",
   "version": 2,
   "charts": [
     {
@@ -412,6 +412,30 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
+    },
+    {
+      "id": "17a0e4cf-5d37-4887-8436-e66412df2054",
+      "symbol": "BTCUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797904356.262207,
+          "price": 45653.4075354182
+        },
+        {
+          "time": 1798020907.03125,
+          "price": 45885.54955073256
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -503,7 +527,7 @@
     "width": 390
   },
   "stayInDrawingMode": false,
-  "toolbarSize": "normal",
+  "toolbarSize": "large",
   "quickBar": {
     "items": [
       "hline",
@@ -516,8 +540,8 @@
       "circle",
       "trendline"
     ],
-    "x": 0.015994436717663423,
-    "y": 0.39316239316239315,
+    "x": 0.47911338448422847,
+    "y": 0.22033898305084745,
     "vertical": true,
     "shown": true
   },
