@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T14:29:24.859Z",
+  "exportedAt": "2026-12-23T14:31:56.811Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -1187,8 +1187,8 @@
       "kind": "ray",
       "points": [
         {
-          "time": 1797929280.9928894,
-          "price": 0.56311588728
+          "time": 1797928058.8857808,
+          "price": 0.560049768482
         }
       ],
       "style": {
