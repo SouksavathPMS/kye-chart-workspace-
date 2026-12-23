@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T00:23:06.289Z",
+  "exportedAt": "2026-12-23T00:23:34.899Z",
   "version": 2,
   "charts": [
     {
@@ -508,6 +508,54 @@
           0.886,
           1
         ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "c75bbb20-e63a-4373-b469-dba6de519479",
+      "symbol": "BTCUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797532464.7494426,
+          "price": 46427.977817104314
+        },
+        {
+          "time": 1797637996.712846,
+          "price": 46427.977817104314
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 1
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "56022590-a46d-4b7c-a325-59c443475616",
+      "symbol": "BTCUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797667379.4044013,
+          "price": 47442.93733764699
+        },
+        {
+          "time": 1797974952.0734327,
+          "price": 47442.93733764699
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "opacity": 1
       },
       "text": "",
       "locked": false,
