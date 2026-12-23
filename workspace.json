@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T00:30:50.586Z",
+  "exportedAt": "2026-12-23T00:31:13.533Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "1h"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -370,11 +370,11 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1797667379.4044013,
+          "time": 1797667770.2656982,
           "price": 47442.93733764699
         },
         {
-          "time": 1797974952.0734327,
+          "time": 1798162215.8437238,
           "price": 47442.93733764699
         }
       ],
