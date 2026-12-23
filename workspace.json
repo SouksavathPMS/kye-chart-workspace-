@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T00:27:49.122Z",
+  "exportedAt": "2026-12-23T00:28:43.318Z",
   "version": 2,
   "charts": [
     {
@@ -21,14 +21,14 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
       "x": 0.4715441342280756
     },
     "2-side": {
-      "x": 0.5243907657722966
+      "x": 0.5014757173969151
     }
   },
   "timeZone": "Asia/Vientiane",
@@ -690,7 +690,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "calculator",
     "width": 390
   },
@@ -708,8 +708,8 @@
       "circle",
       "trendline"
     ],
-    "x": 0.47911338448422847,
-    "y": 0.22033898305084745,
+    "x": 0.5233918128654971,
+    "y": 0.04449152542372881,
     "vertical": true,
     "shown": true
   },
