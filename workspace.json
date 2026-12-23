@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T14:27:04.517Z",
+  "exportedAt": "2026-12-23T14:27:23.914Z",
   "version": 2,
   "charts": [
     {
@@ -1247,6 +1247,44 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "72243af4-c060-436d-bc2b-67f1a31a87b7",
+      "symbol": "SUIUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1798084942.6289797,
+          "price": 0.544469469830374
+        },
+        {
+          "time": 1797959342.4296556,
+          "price": 0.5963698700094252
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.09,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": true,
       "role": null
     }
   ],
