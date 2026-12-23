@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T14:26:24.766Z",
+  "exportedAt": "2026-12-23T14:27:04.517Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "15m"
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
@@ -1220,67 +1220,6 @@
         "width": 1,
         "dash": "solid",
         "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "23dc68f4-8cce-4f91-a08c-50bbac8baa0e",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1797977623.637922,
-          "price": 0.596341935910619
-        },
-        {
-          "time": 1798061679.5170097,
-          "price": 0.5533482759030374
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.09,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "2c79e42c-916d-4630-9647-2673c1646591",
-      "symbol": "SUIUSDT",
-      "kind": "vprange",
-      "points": [
-        {
-          "time": 1797964190.316251,
-          "price": 0.559815149634
-        },
-        {
-          "time": 1798071264.0680718,
-          "price": 0.600386820335
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
       },
       "text": "",
       "locked": false,
