@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T00:28:57.864Z",
+  "exportedAt": "2026-12-23T00:29:17.814Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m"
+      "interval": "15m"
     },
     {
       "symbol": "BTCUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -224,179 +224,6 @@
       },
       "text": "",
       "locked": false,
-      "role": null
-    },
-    {
-      "id": "40051519-b716-488f-8580-b30067f12300",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1791488691.7222264,
-          "price": 1.16661652823
-        },
-        {
-          "time": 1798323915.4690707,
-          "price": 0.476953135778
-        }
-      ],
-      "style": {
-        "color": "#ffffff",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "3bbed0f3-7d9e-4872-82a0-5c1074b1120f",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1797332281.1879451,
-          "price": 0.562830603021
-        },
-        {
-          "time": 1797446892.8701239,
-          "price": 0.5186471988708937
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "1adf0340-5386-40d4-b2cd-c11f5b56cfea",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1797294194.4176753,
-          "price": 0.536994889979
-        },
-        {
-          "time": 1797457828.6119852,
-          "price": 0.5141577617908304
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 0.66
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "bb4b5fcc-8ff7-4b94-b282-b6408b6600b8",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1798431720.8541076,
-          "price": 0.512446303683
-        },
-        {
-          "time": 1797570777.9010775,
-          "price": 0.624098600189
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.09,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "6dc91fdc-514c-42bb-b5b7-bdd0708fc1af",
-      "symbol": "SUIUSDT",
-      "kind": "text",
-      "points": [
-        {
-          "time": 1797652911.7592187,
-          "price": 0.585438263877
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "This have to hold 🫡🎯",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "9724ce0d-6695-4875-a7cb-c95303b9a35a",
-      "symbol": "SUIUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797881584.272528,
-          "price": 0.562103624463
-        },
-        {
-          "time": 1798040125.6570473,
-          "price": 0.565982395118
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "9bfe7c5c-ea54-4a97-b7f7-b1159dba12b0",
-      "symbol": "SUIUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1797929280.9928894,
-          "price": 0.56311588728
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 1,
-        "dash": "dashed",
-        "showPrice": true
-      },
-      "text": "Entry",
-      "locked": true,
       "role": null
     },
     {
@@ -1280,6 +1107,179 @@
       },
       "text": "",
       "locked": false,
+      "role": null
+    },
+    {
+      "id": "40051519-b716-488f-8580-b30067f12300",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1791488691.7222264,
+          "price": 1.16661652823
+        },
+        {
+          "time": 1798323915.4690707,
+          "price": 0.476953135778
+        }
+      ],
+      "style": {
+        "color": "#ffffff",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "3bbed0f3-7d9e-4872-82a0-5c1074b1120f",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797332281.1879451,
+          "price": 0.562830603021
+        },
+        {
+          "time": 1797446892.8701239,
+          "price": 0.5186471988708937
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "1adf0340-5386-40d4-b2cd-c11f5b56cfea",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1797294194.4176753,
+          "price": 0.536994889979
+        },
+        {
+          "time": 1797457828.6119852,
+          "price": 0.5141577617908304
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 0.66
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "bb4b5fcc-8ff7-4b94-b282-b6408b6600b8",
+      "symbol": "SUIUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1798431720.8541076,
+          "price": 0.512446303683
+        },
+        {
+          "time": 1797570777.9010775,
+          "price": 0.624098600189
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.09,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": true,
+      "role": null
+    },
+    {
+      "id": "6dc91fdc-514c-42bb-b5b7-bdd0708fc1af",
+      "symbol": "SUIUSDT",
+      "kind": "text",
+      "points": [
+        {
+          "time": 1797652911.7592187,
+          "price": 0.585438263877
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "This have to hold 🫡🎯",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "9724ce0d-6695-4875-a7cb-c95303b9a35a",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797881584.272528,
+          "price": 0.562103624463
+        },
+        {
+          "time": 1798040125.6570473,
+          "price": 0.565982395118
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "9bfe7c5c-ea54-4a97-b7f7-b1159dba12b0",
+      "symbol": "SUIUSDT",
+      "kind": "ray",
+      "points": [
+        {
+          "time": 1797929280.9928894,
+          "price": 0.56311588728
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed",
+        "showPrice": true
+      },
+      "text": "Entry",
+      "locked": true,
       "role": null
     }
   ],
