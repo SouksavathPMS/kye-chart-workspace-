@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T00:27:16.530Z",
+  "exportedAt": "2026-12-23T00:27:49.122Z",
   "version": 2,
   "charts": [
     {
@@ -504,12 +504,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1798437328.9351623,
-          "price": 0.5123853183012983
+          "time": 1798431720.8541076,
+          "price": 0.512446303683
         },
         {
-          "time": 1797576385.9821322,
-          "price": 0.624037614807
+          "time": 1797570777.9010775,
+          "price": 0.624098600189
         }
       ],
       "style": {
@@ -533,7 +533,7 @@
         ]
       },
       "text": "",
-      "locked": false,
+      "locked": true,
       "role": null
     },
     {
@@ -585,18 +585,18 @@
       "kind": "ray",
       "points": [
         {
-          "time": 1797931899.4926453,
-          "price": 0.5553029496396873
+          "time": 1797929280.9928894,
+          "price": 0.56311588728
         }
       ],
       "style": {
-        "color": "#d1d4dc",
+        "color": "#f5b041",
         "width": 1,
-        "dash": "solid",
+        "dash": "dashed",
         "showPrice": true
       },
-      "text": "",
-      "locked": false,
+      "text": "Entry",
+      "locked": true,
       "role": null
     }
   ],
@@ -668,9 +668,9 @@
       "fillOpacity": 0.05
     },
     "ray": {
-      "color": "#d1d4dc",
+      "color": "#f5b041",
       "width": 1,
-      "dash": "solid",
+      "dash": "dashed",
       "showPrice": true
     }
   },
