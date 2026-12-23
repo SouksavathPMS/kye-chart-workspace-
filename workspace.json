@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T13:39:53.475Z",
+  "exportedAt": "2026-12-23T13:40:08.205Z",
   "version": 2,
   "charts": [
     {
@@ -1269,11 +1269,11 @@
       "kind": "vprange",
       "points": [
         {
-          "time": 1797962547.7907581,
+          "time": 1797962575.8253396,
           "price": 0.5557534668917338
         },
         {
-          "time": 1798069621.542579,
+          "time": 1798069649.5771604,
           "price": 0.5963251375930154
         }
       ],
@@ -1281,6 +1281,30 @@
         "color": "#d1d4dc",
         "width": 1,
         "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "84ac22f5-0595-444b-8265-76da3de00ae7",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1797991572.1687868,
+          "price": 0.5534667959079422
+        },
+        {
+          "time": 1798068250.181844,
+          "price": 0.5578432235345226
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.11
       },
       "text": "",
       "locked": false,
