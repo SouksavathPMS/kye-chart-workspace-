@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T00:26:27.919Z",
+  "exportedAt": "2026-12-23T00:26:56.919Z",
   "version": 2,
   "charts": [
     {
@@ -561,12 +561,12 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1797884812.1289732,
-          "price": 0.5623185918915208
+          "time": 1797881584.272528,
+          "price": 0.562103624463
         },
         {
-          "time": 1798043353.5134926,
-          "price": 0.5661973625467994
+          "time": 1798040125.6570473,
+          "price": 0.565982395118
         }
       ],
       "style": {
@@ -717,7 +717,7 @@
     "ny": false
   },
   "volumeProfile": {
-    "enabled": true,
+    "enabled": false,
     "rows": 200,
     "valueAreaPct": 70,
     "widthPct": 22,
