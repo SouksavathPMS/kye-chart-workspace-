@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T12:30:17.693Z",
+  "exportedAt": "2026-12-23T12:30:58.494Z",
   "version": 2,
   "charts": [
     {
@@ -1182,44 +1182,6 @@
       "role": null
     },
     {
-      "id": "bb4b5fcc-8ff7-4b94-b282-b6408b6600b8",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1798431720.8541076,
-          "price": 0.512446303683
-        },
-        {
-          "time": 1797570777.9010775,
-          "price": 0.624098600189
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.09,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
-      "role": null
-    },
-    {
       "id": "9bfe7c5c-ea54-4a97-b7f7-b1159dba12b0",
       "symbol": "SUIUSDT",
       "kind": "ray",
@@ -1296,6 +1258,29 @@
           0.886,
           1
         ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "2c79e42c-916d-4630-9647-2673c1646591",
+      "symbol": "SUIUSDT",
+      "kind": "vprange",
+      "points": [
+        {
+          "time": 1797962547.7907581,
+          "price": 0.5557534668917338
+        },
+        {
+          "time": 1798069621.542579,
+          "price": 0.5963251375930154
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
       },
       "text": "",
       "locked": false,
@@ -1451,7 +1436,7 @@
     "ny": false
   },
   "volumeProfile": {
-    "enabled": true,
+    "enabled": false,
     "rows": 200,
     "valueAreaPct": 70,
     "widthPct": 22,
