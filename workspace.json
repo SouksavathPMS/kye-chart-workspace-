@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-23T12:29:32.402Z",
+  "exportedAt": "2026-12-23T12:29:58.842Z",
   "version": 2,
   "charts": [
     {
@@ -1300,6 +1300,29 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "816d5f35-c203-4b13-8051-36feba4f6c1e",
+      "symbol": "SUIUSDT",
+      "kind": "vprange",
+      "points": [
+        {
+          "time": 1797962285.363008,
+          "price": 0.5938732836996086
+        },
+        {
+          "time": 1798085113.972307,
+          "price": 0.5963559356022625
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -1413,7 +1436,8 @@
       "brush",
       "fib",
       "circle",
-      "trendline"
+      "trendline",
+      "vprange"
     ],
     "x": 0.5233918128654971,
     "y": 0.04449152542372881,
