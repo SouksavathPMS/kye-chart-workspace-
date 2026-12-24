@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-24T01:00:34.079Z",
+  "exportedAt": "2026-12-24T01:01:21.217Z",
   "version": 2,
   "charts": [
     {
@@ -548,12 +548,12 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1797991572.1687868,
-          "price": 0.5534667959079422
+          "time": 1797990980.5531883,
+          "price": 0.55266019265
         },
         {
-          "time": 1798068250.181844,
-          "price": 0.5578432235345226
+          "time": 1798067658.5662456,
+          "price": 0.557036620276
         }
       ],
       "style": {
@@ -585,7 +585,7 @@
         "width": 1,
         "dash": "dotted",
         "opacity": 0.7,
-        "fillOpacity": 0.09,
+        "fillOpacity": 0.12,
         "showBorder": true,
         "showEntryBand": true,
         "showGoldenZone": true,
@@ -623,7 +623,7 @@
       "width": 1,
       "dash": "dotted",
       "opacity": 0.7,
-      "fillOpacity": 0.09,
+      "fillOpacity": 0.12,
       "showBorder": true,
       "showEntryBand": true,
       "showGoldenZone": true,
