@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-25T10:53:28.620Z",
+  "exportedAt": "2026-12-25T10:54:12.555Z",
   "version": 2,
   "charts": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "symbol": "BTCUSDT",
-      "interval": "1h"
+      "interval": "30m"
     },
     {
       "symbol": "XRPUSDT",
@@ -548,8 +548,8 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1798220214.6359851,
-          "price": 0.5899584154459372
+          "time": 1798252375.000538,
+          "price": 0.5902692159932421
         },
         {
           "time": 1797976511.1359904,
