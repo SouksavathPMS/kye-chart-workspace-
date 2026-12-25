@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-25T10:54:23.594Z",
+  "exportedAt": "2026-12-25T10:54:52.229Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m"
+      "interval": "1h"
     },
     {
       "symbol": "BTCUSDT",
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -564,44 +564,6 @@
       },
       "text": "",
       "locked": false,
-      "role": null
-    },
-    {
-      "id": "f7dcf60e-d698-44d2-b37c-cddf55c5f798",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1797978093.3675625,
-          "price": 0.596339674874
-        },
-        {
-          "time": 1798129272.2353728,
-          "price": 0.544140738447
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.12,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
       "role": null
     },
     {
