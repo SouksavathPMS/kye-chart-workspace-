@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-26T06:41:17.462Z",
+  "exportedAt": "2026-12-26T06:41:41.433Z",
   "version": 2,
   "charts": [
     {
@@ -720,6 +720,44 @@
       "locked": false,
       "role": null,
       "templateId": "liquidity"
+    },
+    {
+      "id": "1b19cfdc-9089-4c62-926c-6e910f1f895e",
+      "symbol": "SUIUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1798304549.552605,
+          "price": 0.5678651423295795
+        },
+        {
+          "time": 1798153666.3593273,
+          "price": 0.6049993523361744
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.12,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
