@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:57:16.527Z",
+  "exportedAt": "2026-12-27T07:58:50.515Z",
   "version": 2,
   "charts": [
     {
@@ -1037,8 +1037,8 @@
     }
   ],
   "panel": {
-    "open": false,
-    "tab": "drawings",
+    "open": true,
+    "tab": "news",
     "width": 378
   },
   "stayInDrawingMode": false,
