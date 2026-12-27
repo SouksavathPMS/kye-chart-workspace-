@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:00:14.915Z",
+  "exportedAt": "2026-12-27T07:00:27.921Z",
   "version": 2,
   "charts": [
     {
@@ -870,10 +870,10 @@
       "trendline",
       "vprange"
     ],
-    "x": 0.4670116429495472,
-    "y": 0.05156537753222836,
+    "x": 0.0089736399326977,
+    "y": 0.16279069767441862,
     "vertical": true,
-    "shown": true
+    "shown": false
   },
   "orderFlowParts": {
     "footprints": true,
