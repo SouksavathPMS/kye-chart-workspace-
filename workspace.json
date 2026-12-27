@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:36:15.493Z",
+  "exportedAt": "2026-12-27T07:36:22.800Z",
   "version": 2,
   "charts": [
     {
@@ -45,9 +45,8 @@
     "ANTUSDT"
   ],
   "focus": [
-    "XAUUSDT",
     "BTCUSDT",
-    "BNBUSDT"
+    "SUIUSDT"
   ],
   "showAutoLevels": false,
   "showSpikes": false,
