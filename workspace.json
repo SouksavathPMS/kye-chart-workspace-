@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:18:04.089Z",
+  "exportedAt": "2026-12-27T07:18:29.363Z",
   "version": 2,
   "charts": [
     {
@@ -777,6 +777,45 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "9f07a0c5-614f-4521-9adc-28e1ec465eeb",
+      "symbol": "BTCUSDT",
+      "kind": "ewimpulse",
+      "points": [
+        {
+          "time": 1797406214.0475433,
+          "price": 42372.2521758
+        },
+        {
+          "time": 1797662277.5359097,
+          "price": 47394.8286274
+        },
+        {
+          "time": 1797919443.8288724,
+          "price": 44475.40990396071
+        },
+        {
+          "time": 1798161848.0181992,
+          "price": 50790.0804611
+        },
+        {
+          "time": 1798363158.2257135,
+          "price": 48547.6878647
+        },
+        {
+          "time": 1798568415.3128366,
+          "price": 53409.5560942
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -861,6 +900,11 @@
       "color": "#d1d4dc",
       "width": 1,
       "dash": "solid"
+    },
+    "ewimpulse": {
+      "color": "#d1d4dc",
+      "width": 1,
+      "dash": "dotted"
     }
   },
   "magnet": false,
