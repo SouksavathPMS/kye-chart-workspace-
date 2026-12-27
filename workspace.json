@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:19:47.528Z",
+  "exportedAt": "2026-12-27T07:20:24.088Z",
   "version": 2,
   "charts": [
     {
@@ -434,30 +434,6 @@
       "templateId": "liquidity"
     },
     {
-      "id": "f24efdb8-d410-4dfb-b035-3c1cd551357a",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798189434.59605,
-          "price": 0.605979636855
-        },
-        {
-          "time": 1798364220.9848793,
-          "price": 0.560203311152
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 1
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "9bcaeb30-9b06-47ea-92ed-8b0c59b2aad7",
       "symbol": "SUIUSDT",
       "kind": "trendline",
@@ -816,6 +792,37 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "e15d2692-1e3c-4ab8-bdb5-3c117fd39efb",
+      "symbol": "SUIUSDT",
+      "kind": "ewcorrect",
+      "points": [
+        {
+          "time": 1797667560.3204045,
+          "price": 0.621788734516
+        },
+        {
+          "time": 1797959212.997495,
+          "price": 0.544739693932
+        },
+        {
+          "time": 1798193112.1445646,
+          "price": 0.6029770606825489
+        },
+        {
+          "time": 1798392565.9216971,
+          "price": 0.5582345305341043
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 1,
+        "dash": "dashed"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -897,9 +904,9 @@
       "dash": "solid"
     },
     "ewcorrect": {
-      "color": "#d1d4dc",
+      "color": "#f5b041",
       "width": 1,
-      "dash": "solid"
+      "dash": "dashed"
     },
     "ewimpulse": {
       "color": "#26a69a",
