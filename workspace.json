@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:08:54.225Z",
+  "exportedAt": "2026-12-27T07:09:46.282Z",
   "version": 2,
   "charts": [
     {
@@ -472,16 +472,16 @@
       "kind": "rect",
       "points": [
         {
-          "time": 1797672358.0842097,
-          "price": 0.623296146703
+          "time": 1797672146.7358134,
+          "price": 0.622158715735
         },
         {
-          "time": 1799111730.900109,
-          "price": 0.6146560041293836
+          "time": 1799111519.5517128,
+          "price": 0.613518573162
         }
       ],
       "style": {
-        "color": "#d1d4dc",
+        "color": "#f5b041",
         "width": 1,
         "dash": "solid",
         "fillOpacity": 0.11
@@ -567,48 +567,8 @@
       "kind": "ray",
       "points": [
         {
-          "time": 1797775201.992702,
-          "price": 0.606293665684
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
-    },
-    {
-      "id": "90fe758c-2d37-4876-a258-4cb68cf85ab6",
-      "symbol": "SUIUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1797715040.6384845,
-          "price": 0.6118857660246034
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
-    },
-    {
-      "id": "be1d3c1f-9c98-4301-b37d-f2ee9cc4676c",
-      "symbol": "SUIUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1797669607.9083192,
-          "price": 0.624304339238
+          "time": 1797774920.1948404,
+          "price": 0.606009895458
         }
       ],
       "style": {
@@ -796,10 +756,10 @@
       "opacity": 1
     },
     "rect": {
-      "color": "#26a69a",
+      "color": "#f5b041",
       "width": 1,
       "dash": "solid",
-      "fillOpacity": 0.12
+      "fillOpacity": 0.11
     },
     "fib": {
       "color": "#d1d4dc",
