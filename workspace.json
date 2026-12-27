@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:43:09.331Z",
+  "exportedAt": "2026-12-27T07:43:32.759Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -1103,6 +1103,29 @@
     "showLabels": true,
     "pocColor": "#ef5350",
     "vaColor": "#2962ff"
+  },
+  "indicators": {
+    "ema1": false,
+    "ema1Period": 20,
+    "ema1Color": "#f5b041",
+    "ema2": false,
+    "ema2Period": 50,
+    "ema2Color": "#2962ff",
+    "sma": false,
+    "smaPeriod": 200,
+    "smaColor": "#ab47bc",
+    "vwap": false,
+    "vwapColor": "#26c6da",
+    "bb": false,
+    "bbPeriod": 20,
+    "bbMult": 2,
+    "bbColor": "#78909c",
+    "rsi": false,
+    "rsiPeriod": 14,
+    "rsiColor": "#ab47bc",
+    "atr": false,
+    "atrPeriod": 14,
+    "atrColor": "#26a69a"
   },
   "alertLog": [],
   "chartSettings": {
