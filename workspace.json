@@ -1,10 +1,10 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:14:52.762Z",
+  "exportedAt": "2026-12-27T07:15:09.726Z",
   "version": 2,
   "charts": [
     {
-      "symbol": "BNBUSDT",
+      "symbol": "SUIUSDT",
       "interval": "30m"
     },
     {
@@ -845,7 +845,7 @@
   "panel": {
     "open": true,
     "tab": "calculator",
-    "width": 337
+    "width": 378
   },
   "stayInDrawingMode": false,
   "toolbarSize": "large",
