@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:01:32.093Z",
+  "exportedAt": "2026-12-27T07:02:10.660Z",
   "version": 2,
   "charts": [
     {
@@ -562,54 +562,6 @@
       "role": null
     },
     {
-      "id": "2c0637f4-0135-426e-b0bb-7a8e6988c65f",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798048951.8038292,
-          "price": 0.5760456634345691
-        },
-        {
-          "time": 1798113505.5049102,
-          "price": 0.5760456634345691
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 1
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "09d8daf0-572d-4a81-a7eb-94fb8877f7f1",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798150577.1477423,
-          "price": 0.586135874019
-        },
-        {
-          "time": 1798191302.917972,
-          "price": 0.586135874019
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 1
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "1a369d1d-cf3e-41e4-8834-c4dbc8193151",
       "symbol": "SUIUSDT",
       "kind": "ray",
@@ -694,44 +646,6 @@
       "role": null
     },
     {
-      "id": "0b038954-efe3-4281-a5d9-9fceac1b3498",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1798385231.9032207,
-          "price": 0.544067365952
-        },
-        {
-          "time": 1797965990.5367322,
-          "price": 0.605081423368
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.12,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "9bcaeb30-9b06-47ea-92ed-8b0c59b2aad7",
       "symbol": "SUIUSDT",
       "kind": "trendline",
@@ -784,12 +698,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1798216888.6960506,
-          "price": 0.5784530915744286
+          "time": 1798216735.5980258,
+          "price": 0.577797627018
         },
         {
-          "time": 1798485533.1824214,
-          "price": 0.5784530915744286
+          "time": 1798535053.1520164,
+          "price": 0.577797627018
         }
       ],
       "style": {
@@ -798,7 +712,7 @@
         "dash": "dashed",
         "opacity": 1
       },
-      "text": "",
+      "text": "I should have close the position due to losing momentum",
       "locked": false,
       "role": null
     }
