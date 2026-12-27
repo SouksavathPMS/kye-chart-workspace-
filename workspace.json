@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:05:38.073Z",
+  "exportedAt": "2026-12-27T07:06:27.617Z",
   "version": 2,
   "charts": [
     {
@@ -627,12 +627,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1798190525.6264904,
-          "price": 0.6062519667177897
+          "time": 1798189434.59605,
+          "price": 0.605979636855
         },
         {
-          "time": 1798365312.0153196,
-          "price": 0.560475641015
+          "time": 1798364220.9848793,
+          "price": 0.560203311152
         }
       ],
       "style": {
@@ -762,6 +762,30 @@
       "text": "",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "227435e2-8286-4056-867a-830397acd5bd",
+      "symbol": "SUIUSDT",
+      "kind": "rect",
+      "points": [
+        {
+          "time": 1798266546.908498,
+          "price": 0.564006462376
+        },
+        {
+          "time": 1798496031.134487,
+          "price": 0.5612134998438588
+        }
+      ],
+      "style": {
+        "color": "#26a69a",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.12
+      },
+      "text": "Protected Low",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -772,10 +796,10 @@
       "opacity": 1
     },
     "rect": {
-      "color": "#f5b041",
+      "color": "#26a69a",
       "width": 1,
       "dash": "solid",
-      "fillOpacity": 0.04
+      "fillOpacity": 0.12
     },
     "fib": {
       "color": "#d1d4dc",
