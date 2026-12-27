@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:46:43.599Z",
+  "exportedAt": "2026-12-27T07:46:50.631Z",
   "version": 2,
   "charts": [
     {
@@ -21,14 +21,14 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 0,
+  "activeChart": 1,
   "linkSymbol": false,
   "dividers": {
     "3": {
       "x": 0.4715441342280756
     },
     "2-side": {
-      "x": 0.6798470872438818
+      "x": 0.5041673820224251
     }
   },
   "timeZone": "Asia/Vientiane",
