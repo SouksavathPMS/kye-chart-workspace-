@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:49:09.336Z",
+  "exportedAt": "2026-12-27T07:49:20.652Z",
   "version": 2,
   "charts": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "layout": "2-side",
-  "activeChart": 1,
+  "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
     "3": {
@@ -1037,7 +1037,7 @@
     }
   ],
   "panel": {
-    "open": true,
+    "open": false,
     "tab": "drawings",
     "width": 378
   },
