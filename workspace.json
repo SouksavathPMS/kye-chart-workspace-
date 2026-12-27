@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:02:42.520Z",
+  "exportedAt": "2026-12-27T07:02:56.729Z",
   "version": 2,
   "charts": [
     {
@@ -713,6 +713,30 @@
         "opacity": 1
       },
       "text": "I should have close the position due to losing momentum",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "9b1b2fc2-ff49-4f9f-b6dc-b0793db0c280",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1798306770.8710375,
+          "price": 0.57361208071
+        },
+        {
+          "time": 1798413369.294169,
+          "price": 0.57361208071
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dashed",
+        "opacity": 1
+      },
+      "text": "",
       "locked": false,
       "role": null
     }
