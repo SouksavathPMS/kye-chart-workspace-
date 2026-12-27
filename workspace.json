@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:04:46.817Z",
+  "exportedAt": "2026-12-27T07:05:38.073Z",
   "version": 2,
   "charts": [
     {
@@ -739,6 +739,29 @@
       "text": "Supply zone that have to look out",
       "locked": false,
       "role": null
+    },
+    {
+      "id": "6581149d-9464-4627-945d-bf31d3fef14d",
+      "symbol": "SUIUSDT",
+      "kind": "circle",
+      "points": [
+        {
+          "time": 1798124491.9694746,
+          "price": 0.59291541592
+        },
+        {
+          "time": 1798136922.410066,
+          "price": 0.592135801434
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
     }
   ],
   "drawingStyles": {
@@ -861,7 +884,7 @@
     "shown": false
   },
   "orderFlowParts": {
-    "footprints": true,
+    "footprints": false,
     "imbalances": true,
     "bigTrades": true,
     "deltaStrip": true,
