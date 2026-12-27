@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T03:38:36.454Z",
+  "exportedAt": "2026-12-27T03:39:03.162Z",
   "version": 2,
   "charts": [
     {
@@ -632,30 +632,6 @@
       "templateId": "liquidity"
     },
     {
-      "id": "d4350b92-64c8-498e-a38c-4902db10b770",
-      "symbol": "SUIUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1798055728.324345,
-          "price": 0.56925007142
-        },
-        {
-          "time": 1798363676.601499,
-          "price": 0.5652276332606077
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "f24efdb8-d410-4dfb-b035-3c1cd551357a",
       "symbol": "SUIUSDT",
       "kind": "trendline",
@@ -674,6 +650,44 @@
         "width": 1,
         "dash": "dashed",
         "opacity": 1
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "0b038954-efe3-4281-a5d9-9fceac1b3498",
+      "symbol": "SUIUSDT",
+      "kind": "fib",
+      "points": [
+        {
+          "time": 1798388005.6403315,
+          "price": 0.5441540484800084
+        },
+        {
+          "time": 1797968764.273843,
+          "price": 0.6051681058959519
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "dotted",
+        "opacity": 0.7,
+        "fillOpacity": 0.12,
+        "showBorder": true,
+        "showEntryBand": true,
+        "showGoldenZone": true,
+        "fibLevels": [
+          0,
+          0.236,
+          0.382,
+          0.5,
+          0.618,
+          0.786,
+          0.886,
+          1
+        ]
       },
       "text": "",
       "locked": false,
