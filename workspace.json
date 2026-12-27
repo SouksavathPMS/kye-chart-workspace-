@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-27T07:03:32.261Z",
+  "exportedAt": "2026-12-27T07:04:06.773Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m"
+      "interval": "2h"
     },
     {
       "symbol": "SUIUSDT",
@@ -731,12 +731,12 @@
         }
       ],
       "style": {
-        "color": "#d1d4dc",
+        "color": "#f5b041",
         "width": 1,
         "dash": "solid",
-        "fillOpacity": 0.11
+        "fillOpacity": 0.04
       },
-      "text": "",
+      "text": "Supply zone that have to look out",
       "locked": false,
       "role": null
     }
@@ -749,10 +749,10 @@
       "opacity": 1
     },
     "rect": {
-      "color": "#d1d4dc",
+      "color": "#f5b041",
       "width": 1,
       "dash": "solid",
-      "fillOpacity": 0.11
+      "fillOpacity": 0.04
     },
     "fib": {
       "color": "#d1d4dc",
