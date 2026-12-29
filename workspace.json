@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-29T03:03:10.567Z",
+  "exportedAt": "2026-12-29T03:03:37.209Z",
   "version": 2,
   "charts": [
     {
@@ -845,8 +845,8 @@
       "kind": "path",
       "points": [
         {
-          "time": 1798436320.0890946,
-          "price": 0.54173617844
+          "time": 1798437388.6270077,
+          "price": 0.5426264703726639
         },
         {
           "time": 1798466415.2510931,
@@ -870,7 +870,7 @@
         }
       ],
       "style": {
-        "color": "#26a69a",
+        "color": "#d1d4dc",
         "width": 1,
         "dash": "dotted"
       },
@@ -964,6 +964,45 @@
       ],
       "style": {
         "color": "#ef5350",
+        "width": 1,
+        "dash": "dotted"
+      },
+      "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "b4b674b3-0d51-43ec-b0d8-a8231699affa",
+      "symbol": "SUIUSDT",
+      "kind": "ewimpulse",
+      "points": [
+        {
+          "time": 1798190186.687053,
+          "price": 0.6041445472007168
+        },
+        {
+          "time": 1798225151.1200752,
+          "price": 0.5781688418908446
+        },
+        {
+          "time": 1798257380.7706864,
+          "price": 0.5909860324306194
+        },
+        {
+          "time": 1798339102.386325,
+          "price": 0.5618337655037171
+        },
+        {
+          "time": 1798392440.638896,
+          "price": 0.5783666236679657
+        },
+        {
+          "time": 1798488533.8559637,
+          "price": 0.5413118516075613
+        }
+      ],
+      "style": {
+        "color": "#26a69a",
         "width": 1,
         "dash": "dotted"
       },
@@ -1080,7 +1119,7 @@
       "fillOpacity": 0.09
     },
     "path": {
-      "color": "#ef5350",
+      "color": "#d1d4dc",
       "width": 1,
       "dash": "dotted"
     }
