@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-29T14:09:21.961Z",
+  "exportedAt": "2026-12-29T14:31:20.229Z",
   "version": 2,
   "charts": [
     {
@@ -1047,7 +1047,7 @@
       "text": "Alert",
       "locked": false,
       "role": null,
-      "alert": "armed"
+      "alert": "fired"
     }
   ],
   "drawingStyles": {
@@ -1270,7 +1270,14 @@
     "atrPeriod": 14,
     "atrColor": "#26a69a"
   },
-  "alertLog": [],
+  "alertLog": [
+    {
+      "at": 1798554670227,
+      "symbol": "SUIUSDT",
+      "kind": "line",
+      "price": 0.5563
+    }
+  ],
   "chartSettings": {
     "verticalGrid": false,
     "horizontalGrid": false,
