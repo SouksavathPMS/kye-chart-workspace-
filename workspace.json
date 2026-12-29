@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-29T03:01:27.207Z",
+  "exportedAt": "2026-12-29T03:02:09.268Z",
   "version": 2,
   "charts": [
     {
@@ -876,8 +876,8 @@
       "kind": "path",
       "points": [
         {
-          "time": 1798428681.8388944,
-          "price": 0.5435090920982649
+          "time": 1798436320.0890946,
+          "price": 0.5417520667264444
         },
         {
           "time": 1798466415.2510931,
@@ -901,9 +901,9 @@
         }
       ],
       "style": {
-        "color": "#d1d4dc",
+        "color": "#26a69a",
         "width": 1,
-        "dash": "solid"
+        "dash": "dotted"
       },
       "text": "",
       "locked": false,
@@ -932,6 +932,34 @@
         "textHAlign": "right"
       },
       "text": "Decision Zone",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "70eb4f6e-d965-4b6c-848c-bb8645e08a3e",
+      "symbol": "SUIUSDT",
+      "kind": "channel",
+      "points": [
+        {
+          "time": 1798584630.5333629,
+          "price": 0.524540395205
+        },
+        {
+          "time": 1798173740.5745838,
+          "price": 0.582840272147
+        },
+        {
+          "time": 1798431396.2853177,
+          "price": 0.573397972874
+        }
+      ],
+      "style": {
+        "color": "#d1d4dc",
+        "width": 1,
+        "dash": "solid",
+        "fillOpacity": 0.09
+      },
+      "text": "",
       "locked": false,
       "role": null
     }
@@ -1042,6 +1070,11 @@
       "width": 1,
       "dash": "solid",
       "fillOpacity": 0.09
+    },
+    "path": {
+      "color": "#26a69a",
+      "width": 1,
+      "dash": "dotted"
     }
   },
   "magnet": false,
