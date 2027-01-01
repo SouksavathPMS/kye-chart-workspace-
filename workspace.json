@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T10:12:54.952Z",
+  "exportedAt": "2027-01-01T10:13:21.805Z",
   "version": 2,
   "charts": [
     {
@@ -955,7 +955,7 @@
       "vprange",
       "path"
     ],
-    "x": 0.4338875692794933,
+    "x": 0.43547110055423593,
     "y": 0.046357615894039736,
     "vertical": false,
     "shown": true
