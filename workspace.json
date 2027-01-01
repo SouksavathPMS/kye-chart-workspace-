@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T10:09:03.504Z",
+  "exportedAt": "2027-01-01T10:09:24.080Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "30m"
+      "interval": "1h"
     },
     {
       "symbol": "BTCUSDT",
@@ -516,30 +516,6 @@
       "role": null
     },
     {
-      "id": "7a0fdb05-3e2b-4fbf-8f21-35bd9be458d8",
-      "symbol": "SUIUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1797672146.7358134,
-          "price": 0.622158715735
-        },
-        {
-          "time": 1799111519.5517128,
-          "price": 0.613518573162
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.11
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "84ac22f5-0595-444b-8265-76da3de00ae7",
       "symbol": "SUIUSDT",
       "kind": "rect",
@@ -609,26 +585,6 @@
       "text": "",
       "locked": false,
       "role": null
-    },
-    {
-      "id": "1a369d1d-cf3e-41e4-8834-c4dbc8193151",
-      "symbol": "SUIUSDT",
-      "kind": "ray",
-      "points": [
-        {
-          "time": 1797774920.1948404,
-          "price": 0.606009895458
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "solid"
-      },
-      "text": "Liquidity",
-      "locked": false,
-      "role": null,
-      "templateId": "liquidity"
     },
     {
       "id": "54f4f2bc-2e0c-402b-af63-1f8a2075d18c",
