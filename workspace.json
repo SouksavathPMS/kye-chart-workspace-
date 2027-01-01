@@ -1,11 +1,11 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2026-12-29T15:16:06.458Z",
+  "exportedAt": "2027-01-01T10:07:10.873Z",
   "version": 2,
   "charts": [
     {
       "symbol": "SUIUSDT",
-      "interval": "15m"
+      "interval": "30m"
     },
     {
       "symbol": "BTCUSDT",
@@ -20,7 +20,7 @@
       "interval": "5m"
     }
   ],
-  "layout": "2-side",
+  "layout": "1",
   "activeChart": 0,
   "linkSymbol": false,
   "dividers": {
@@ -678,54 +678,6 @@
       "role": null
     },
     {
-      "id": "9d928738-f06e-4853-abf6-a0825c2b5fb2",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798218070.343912,
-          "price": 0.578321904396
-        },
-        {
-          "time": 1798536387.8979025,
-          "price": 0.578321904396
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 1
-      },
-      "text": "I should have close the position due to losing momentum",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "12f6be8d-7c70-42a4-a394-3c0e2391f965",
-      "symbol": "SUIUSDT",
-      "kind": "rect",
-      "points": [
-        {
-          "time": 1798220073.4167583,
-          "price": 0.577905975908
-        },
-        {
-          "time": 1798669857.2136679,
-          "price": 0.5722518367554332
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.04
-      },
-      "text": "Supply zone that have to look out",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "6581149d-9464-4627-945d-bf31d3fef14d",
       "symbol": "SUIUSDT",
       "kind": "circle",
@@ -772,123 +724,6 @@
       "role": null
     },
     {
-      "id": "3ca99b0f-9206-4b48-b857-fc1fe522b749",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798297683.4077287,
-          "price": 0.5657925587061189
-        },
-        {
-          "time": 1798445853.8638756,
-          "price": 0.5657925587061189
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dashed",
-        "opacity": 1
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "42f6f235-79a1-40af-8800-bd7204487fdf",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798425332.91865,
-          "price": 0.552852963341
-        },
-        {
-          "time": 1798623494.1381087,
-          "price": 0.552852963341
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 2,
-        "dash": "dashed",
-        "opacity": 1,
-        "textVAlign": "top",
-        "textHAlign": "right"
-      },
-      "text": "Entry",
-      "locked": true,
-      "role": null
-    },
-    {
-      "id": "70eb4f6e-d965-4b6c-848c-bb8645e08a3e",
-      "symbol": "SUIUSDT",
-      "kind": "channel",
-      "points": [
-        {
-          "time": 1798613550.0942338,
-          "price": 0.523550311642
-        },
-        {
-          "time": 1798187506.3764675,
-          "price": 0.583718431962
-        },
-        {
-          "time": 1798445162.0872014,
-          "price": 0.574276132689
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "solid",
-        "fillOpacity": 0.09
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "9b9939f4-cc7a-4dc6-8613-6922770cf608",
-      "symbol": "SUIUSDT",
-      "kind": "path",
-      "points": [
-        {
-          "time": 1798516523.3328662,
-          "price": 0.566364551191
-        },
-        {
-          "time": 1798542389.7270293,
-          "price": 0.550963804561
-        },
-        {
-          "time": 1798555906.9331276,
-          "price": 0.558051913918
-        },
-        {
-          "time": 1798581260.240542,
-          "price": 0.5382004164361163
-        },
-        {
-          "time": 1798611147.671982,
-          "price": 0.54866442728593
-        },
-        {
-          "time": 1798651026.7063608,
-          "price": 0.5266745750819758
-        }
-      ],
-      "style": {
-        "color": "#ef5350",
-        "width": 1,
-        "dash": "dotted"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "b4b674b3-0d51-43ec-b0d8-a8231699affa",
       "symbol": "SUIUSDT",
       "kind": "ewimpulse",
@@ -925,44 +760,6 @@
       },
       "text": "",
       "locked": false,
-      "role": null
-    },
-    {
-      "id": "3f3618a7-7c44-4569-842e-ef27b124d26e",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1798662693.8606153,
-          "price": 0.5415012680221056
-        },
-        {
-          "time": 1798472891.8367376,
-          "price": 0.5660509584201278
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.16,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": true,
       "role": null
     }
   ],
@@ -1118,7 +915,7 @@
     "x": 0.463768115942029,
     "y": 0.02900763358778626,
     "vertical": false,
-    "shown": true
+    "shown": false
   },
   "orderFlowParts": {
     "footprints": false,
