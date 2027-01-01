@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T10:12:27.706Z",
+  "exportedAt": "2027-01-01T10:12:41.820Z",
   "version": 2,
   "charts": [
     {
@@ -935,7 +935,7 @@
     }
   ],
   "panel": {
-    "open": false,
+    "open": true,
     "tab": "news",
     "width": 378
   },
