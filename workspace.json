@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T10:10:54.719Z",
+  "exportedAt": "2027-01-01T10:11:17.359Z",
   "version": 2,
   "charts": [
     {
@@ -764,12 +764,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1798635029.2058752,
-          "price": 0.562392511681
+          "time": 1798776353.040002,
+          "price": 0.548895055412
         },
         {
-          "time": 1798684718.5749576,
-          "price": 0.562392511681
+          "time": 1798877703.5298283,
+          "price": 0.548895055412
         }
       ],
       "style": {
@@ -780,7 +780,7 @@
         "textVAlign": "top",
         "textHAlign": "right"
       },
-      "text": "",
+      "text": "Entry",
       "locked": false,
       "role": null
     }
