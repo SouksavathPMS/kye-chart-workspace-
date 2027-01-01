@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T10:08:24.262Z",
+  "exportedAt": "2027-01-01T10:08:34.818Z",
   "version": 2,
   "charts": [
     {
@@ -891,7 +891,7 @@
     "x": 0.463768115942029,
     "y": 0.02900763358778626,
     "vertical": false,
-    "shown": false
+    "shown": true
   },
   "orderFlowParts": {
     "footprints": false,
