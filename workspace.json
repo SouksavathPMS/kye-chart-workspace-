@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T18:09:52.649Z",
+  "exportedAt": "2027-01-01T18:10:40.480Z",
   "version": 2,
   "charts": [
     {
@@ -726,12 +726,12 @@
       "kind": "fib",
       "points": [
         {
-          "time": 1798685285.1230211,
-          "price": 0.5770585804233189
+          "time": 1798648315.2642193,
+          "price": 0.576817831072
         },
         {
-          "time": 1798836251.0447567,
-          "price": 0.5385152739829884
+          "time": 1798799281.1859548,
+          "price": 0.538274524632
         }
       ],
       "style": {
@@ -764,12 +764,12 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1798774600.7952385,
-          "price": 0.554374774246
+          "time": 1798783608.9536238,
+          "price": 0.556820500904
         },
         {
-          "time": 1798875951.2850647,
-          "price": 0.554374774246
+          "time": 1798884959.44345,
+          "price": 0.556820500904
         }
       ],
       "style": {
@@ -777,6 +777,8 @@
         "width": 2,
         "dash": "dashed",
         "opacity": 1,
+        "showLabel": true,
+        "showPrice": false,
         "textVAlign": "top",
         "textHAlign": "right"
       },
@@ -851,6 +853,8 @@
       "width": 2,
       "dash": "dashed",
       "opacity": 1,
+      "showLabel": true,
+      "showPrice": false,
       "textVAlign": "top",
       "textHAlign": "right"
     },
