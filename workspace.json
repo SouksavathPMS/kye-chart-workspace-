@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-02T05:46:56.236Z",
+  "exportedAt": "2027-01-02T08:05:31.130Z",
   "version": 2,
   "charts": [
     {
@@ -608,32 +608,6 @@
       "role": null
     },
     {
-      "id": "2ad1637e-778d-43f9-92eb-24a4022302b0",
-      "symbol": "SUIUSDT",
-      "kind": "trendline",
-      "points": [
-        {
-          "time": 1798628604.4683688,
-          "price": 0.5638127855564126
-        },
-        {
-          "time": 1798678293.8374512,
-          "price": 0.5638127855564126
-        }
-      ],
-      "style": {
-        "color": "#f5b041",
-        "width": 2,
-        "dash": "dashed",
-        "opacity": 1,
-        "textVAlign": "top",
-        "textHAlign": "right"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "06a600e1-b845-4838-8e79-f5f2d26d3a9b",
       "symbol": "SUIUSDT",
       "kind": "fib",
@@ -780,6 +754,34 @@
         "fillOpacity": 0.11
       },
       "text": "",
+      "locked": false,
+      "role": null
+    },
+    {
+      "id": "278e8854-082e-460c-b071-b867fb7df230",
+      "symbol": "SUIUSDT",
+      "kind": "trendline",
+      "points": [
+        {
+          "time": 1798798167.264216,
+          "price": 0.554086923918
+        },
+        {
+          "time": 1799070965.9108188,
+          "price": 0.554086923918
+        }
+      ],
+      "style": {
+        "color": "#f5b041",
+        "width": 2,
+        "dash": "dashed",
+        "opacity": 1,
+        "showLabel": true,
+        "showPrice": false,
+        "textVAlign": "top",
+        "textHAlign": "right"
+      },
+      "text": "Entry",
       "locked": false,
       "role": null
     }
