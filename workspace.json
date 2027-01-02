@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-01T18:26:31.410Z",
+  "exportedAt": "2027-01-02T03:19:00.008Z",
   "version": 2,
   "charts": [
     {
@@ -650,45 +650,6 @@
         "color": "#26a69a",
         "width": 1,
         "dash": "solid"
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
-      "id": "b4b674b3-0d51-43ec-b0d8-a8231699affa",
-      "symbol": "SUIUSDT",
-      "kind": "ewimpulse",
-      "points": [
-        {
-          "time": 1798175933.4888034,
-          "price": 0.6046411410645568
-        },
-        {
-          "time": 1798320366.377851,
-          "price": 0.5597421027505474
-        },
-        {
-          "time": 1798393872.1782017,
-          "price": 0.5817952321046477
-        },
-        {
-          "time": 1798488022.4554796,
-          "price": 0.5416991013966296
-        },
-        {
-          "time": 1798614287.8140619,
-          "price": 0.5644098802292207
-        },
-        {
-          "time": 1798663413.0781305,
-          "price": 0.5315175610196059
-        }
-      ],
-      "style": {
-        "color": "#26a69a",
-        "width": 1,
-        "dash": "dotted"
       },
       "text": "",
       "locked": false,
