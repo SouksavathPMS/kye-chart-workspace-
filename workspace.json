@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-02T08:06:26.984Z",
+  "exportedAt": "2027-01-02T08:06:51.836Z",
   "version": 2,
   "charts": [
     {
@@ -617,13 +617,13 @@
           "price": 0.556806222164
         },
         {
-          "time": 1799056407.6002266,
+          "time": 1799748492.5708838,
           "price": 0.556806222164
         }
       ],
       "style": {
         "color": "#f5b041",
-        "width": 2,
+        "width": 1,
         "dash": "dashed",
         "opacity": 1,
         "showLabel": true,
@@ -750,7 +750,7 @@
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#ef5350",
+      "color": "#f5b041",
       "width": 1,
       "dash": "dashed",
       "opacity": 1,
