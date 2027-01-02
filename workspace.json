@@ -1,6 +1,6 @@
 {
   "app": "kye-chart",
-  "exportedAt": "2027-01-02T08:05:42.509Z",
+  "exportedAt": "2027-01-02T08:06:26.984Z",
   "version": 2,
   "charts": [
     {
@@ -608,44 +608,6 @@
       "role": null
     },
     {
-      "id": "06a600e1-b845-4838-8e79-f5f2d26d3a9b",
-      "symbol": "SUIUSDT",
-      "kind": "fib",
-      "points": [
-        {
-          "time": 1798673795.5607488,
-          "price": 0.577336368136
-        },
-        {
-          "time": 1798824761.4824843,
-          "price": 0.538793061696
-        }
-      ],
-      "style": {
-        "color": "#d1d4dc",
-        "width": 1,
-        "dash": "dotted",
-        "opacity": 0.7,
-        "fillOpacity": 0.16,
-        "showBorder": true,
-        "showEntryBand": true,
-        "showGoldenZone": true,
-        "fibLevels": [
-          0,
-          0.236,
-          0.382,
-          0.5,
-          0.618,
-          0.786,
-          0.886,
-          1
-        ]
-      },
-      "text": "",
-      "locked": false,
-      "role": null
-    },
-    {
       "id": "efadd507-113a-4cf2-b671-11285ba7fe3e",
       "symbol": "SUIUSDT",
       "kind": "trendline",
@@ -763,17 +725,17 @@
       "kind": "trendline",
       "points": [
         {
-          "time": 1798770763.0038922,
+          "time": 1796362558.3118904,
           "price": 0.506404782698
         },
         {
-          "time": 1799043561.650495,
+          "time": 1799755280.3817465,
           "price": 0.506404782698
         }
       ],
       "style": {
-        "color": "#f5b041",
-        "width": 2,
+        "color": "#ef5350",
+        "width": 1,
         "dash": "dashed",
         "opacity": 1,
         "showLabel": true,
@@ -781,15 +743,15 @@
         "textVAlign": "top",
         "textHAlign": "right"
       },
-      "text": "Entry",
+      "text": "Liquidation Price",
       "locked": false,
       "role": null
     }
   ],
   "drawingStyles": {
     "trendline": {
-      "color": "#f5b041",
-      "width": 2,
+      "color": "#ef5350",
+      "width": 1,
       "dash": "dashed",
       "opacity": 1,
       "showLabel": true,
